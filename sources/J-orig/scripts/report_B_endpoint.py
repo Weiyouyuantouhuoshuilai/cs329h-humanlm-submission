@@ -85,34 +85,34 @@ def interval(values):
 def report(data):
     a = data['summaries']['A']['metrics']; b = data['summaries']['B']['metrics']
     r = data['B_minus_A_R']; s = data['B_minus_A_S_mean']
-    lines = ['# B相对A：500例结果解读与C／N实验含义', '', '2026-12-02。由 scripts/report_B_endpoint.py 从已保存汇总重建；解释文字是研究判断，数值表由脚本填入。', '',
-        '## 条件与证据范围', '',
-        'A和B均使用冻结的官方HumanLM-Opinion175，而非原始Qwen Base。A用官方eval_only response主体；B保留主体，追加已确认的六维预测state使用说明。第一阶段独立state预测thinking关闭；两组response thinking均开启。Judge固定gpt-oss-120b medium / Crusoe BF16，保留官方rubric与解析。', '',
-        '共同500例、384用户；3,000份H state预测与全部A评分复用。B新增500条回复、1,000项有效R/S评分，零缺失。没有训练或正式test。本轮不声称重现作者历史训练。', '',
-        '## 配对结果', '', '|指标|A|B|B−A|95%用户聚类区间|', '|---|---:|---:|---:|---|']
+    lines = ['# B versus A on the 500-example panel', '', 'December 2, 2026. This script rebuilds the tables from saved summaries.', '',
+        '## Evaluation protocol', '',
+        'A and B both use the frozen released HumanLM-Opinion step-175 model. A uses the official eval_only response prompt. B adds the approved instruction for using the six predicted states. The independent state predictions use thinking off, and both response stages use thinking on. The Judge is gpt-oss-120b medium on Crusoe BF16 with the official rubric and parser.', '',
+        'The paired panel has 500 examples from 384 users. We reused all A scores and the 3,000 H state predictions. B adds 500 replies and 1,000 valid R/S judgments, with no missing scores. The experiment required no training and used only validation.', '',
+        '## Paired results', '', '|Outcome|A|B|B−A|95% user-cluster interval|', '|---|---:|---:|---:|---|']
     for name, av, bv, item in [('R', a['response']['response']['mean'], b['response']['response']['mean'], r),
-            ('S均值', sum(a['response_states'][x]['mean'] for x in STATES)/6, sum(b['response_states'][x]['mean'] for x in STATES)/6, s)]:
+            ('Mean S', sum(a['response_states'][x]['mean'] for x in STATES)/6, sum(b['response_states'][x]['mean'] for x in STATES)/6, s)]:
         lines.append(f'|{name}|{av:.5f}|{bv:.5f}|{item["difference_left_minus_right"]:+.5f}|{interval(item["user_cluster_95_ci"])}|')
     for state in STATES:
         item = data['six_S_changes'][state]
-        lines.append(f'|S：{state}|{a["response_states"][state]["mean"]:.5f}|{b["response_states"][state]["mean"]:.5f}|{item["difference_left_minus_right"]:+.5f}|{interval(item["user_cluster_95_ci"])}|')
-    lines += ['', '区间为5,000次用户整组重采样的配对bootstrap，seed329。先在同一样本上求B−A，再重采样用户；不是两个模型各自均值的区间。', '',
-        '## 可以与不可以得出的结论', '',
-        'R及六维S点估计全部为正，支持继续验证，但所有用户聚类区间均跨零：尚不能确认稳定改善，也不能宣布没有效果或两组等效。value、goal的观察增幅最大，不代表已证实它们的收益大于其他维度；六维相关，不能视作六条独立证据，逐维结果为未作多重比较校正的探索性分析。', '',
-        'R帖子聚类区间为'+interval(r['post_cluster_95_ci'])+'，S均值为'+interval(s['post_cluster_95_ci'])+'。R证据对聚类单位敏感，不能只报告有利区间。这些区间不覆盖生成seed、训练seed或完整Judge重复测量的不确定性。', '',
-        'communication的S略升，但区间跨零。S衡量回复体现的状态；D衡量独立预测状态与观察到的人类回复的一致性。B沿用同一冻结预测器与缓存，不能说D得到改善，更不能称为真实心理状态准确率。', '',
-        '最终response平均长度A52.024词、B49.410词；无空回复，两组各5例达到生成上限。未见最终回复整体变长，但不能据此称第一阶段state冗长问题已修复。', '',
-        '两阶段链路和固定面板可用性已经验证。效果仍不能分离state内容与新增提示说明的作用，也没有证明模型忠实使用每一维state。', '',
-        '## 对RQ2及C／N的含义', '',
-        '保留C／N配对推进：不能因为B尚不显著就停下，也不能因为六维同向就省略N。当前草案两组均从官方175步模型初始化，以同一模型作KL reference；response-only GRPO、global batch32、group4、学习率1e-6、constant scheduler、50步horizon。C输入冻结H预测state，N不提供外部state；N也允许内部thinking。此研究实验不同于J-fix的276步任务。', '',
-        '|比较|回答的问题|', '|---|---|', '|B−A|无需训练，显式state输入方案的推理收益|', '|C−B|显式state条件下继续训练的增量|', '|N−A|普通response继续训练的增量|', '|C−N|训练后两个完整方案的差异|', '',
-        '另建议报告(C−B)−(N−A)：最终C−N可能仅保留B−A的起点优势；要判断训练是否放大收益，需比较两组的训练增量。用四组逐例分数联合配对bootstrap，不能相减两个置信区间；无需新增生成/Judge。这是分析建议，尚未增加到现有四对比workflow。', '',
-        'C／N仅优化response任务是主动设计：C通过条件输入利用state，不同时更新预测器或六维state reward。不能把它当完整七任务HumanLM再训练。', '',
-        '执行注意：固定A/B、预测器和prompt；训练集state cache与validation cache分开，C／N匹配样本顺序及更新预算。保留小规模真实更新与四候选组内Judge检查，B单候选评测不能替代组内reward验收。现有草案25步评100例、50步评500例；早期须与A/B对应同100例比较，最终用500例配对。所有这些是下一步建议，本次没有启动或更改训练。', '',
-        '## 费用与复现', '',
-        f'Judge账本结算US${data["budget"]["settled_with_fee_buffer"]:.8f}，含6%缓冲；US$10计算/存储项是预留，不是实际账单。原始请求、输出、评分及费用记录在Modal Volume cs329h-humanlm-training:/research/B500-statev1。', '',
-        '免费重建本文：PYTHONPATH=src .venv-local/bin/python scripts/report_B_endpoint.py。加 --replay-modal 可只读读取评分/分组，在内存重算并核对R、S、六维、用户/帖子区间；不启动云函数、不调用Judge、不下载权重或原始生成、不将数据集写入本地。Pod已有文件时可用 --run-dir /workspace/humanlm-cache/research/B500-statev1。', '',
-        '来源：artifacts/B500-statev1-summary.json；分析实现：src/humanlm_project/research_analysis.py。历史结果保存与复现边界另见 EVALUATION_ASSETS_AND_REPRODUCIBILITY_20261202_ZH.md。']
+        lines.append(f'|S: {state}|{a["response_states"][state]["mean"]:.5f}|{b["response_states"][state]["mean"]:.5f}|{item["difference_left_minus_right"]:+.5f}|{interval(item["user_cluster_95_ci"])}|')
+    lines += ['', 'The bootstrap uses 5,000 user-cluster draws with seed 329 and resamples the paired per-example B−A differences.', '',
+        '## Interpretation', '',
+        'R and all six S dimensions have positive point estimates. Every user-cluster interval crosses zero. Value and goal have the largest observed gains. Dimension-level intervals are exploratory and unadjusted for multiple comparisons.', '',
+        'Post-cluster intervals were '+interval(r['post_cluster_95_ci'])+' for R and '+interval(s['post_cluster_95_ci'])+' for mean S. The R result is sensitive to the clustering unit. The intervals condition on the draws used for generation, training and scoring.', '',
+        'Communication S rises slightly and its interval crosses zero. S measures states expressed in the response. D measures consistency of separate state predictions with the human reply. B reuses the frozen predictor and its cache.', '',
+        'Mean response length is 52.024 words for A and 49.410 for B. There were no empty replies and each arm reached the generation cap on five examples.', '',
+        'The two-stage pipeline ran on the fixed panel. The comparison combines the effects of the predicted content and the instruction added to the response prompt.', '',
+        '## Implications for the planned C/N comparison', '',
+        'The December 2 plan initializes both C and N from released step 175 and uses it as the KL reference. Both use response-only GRPO, global batch 32, group size 4, learning rate 1e-6, a constant schedule and 50 steps. C receives frozen H predictions. N omits external states and still allows response thinking.', '',
+        '|Comparison|Quantity|', '|---|---|', '|B−A|Inference-time change from explicit state input|', '|C−B|Training gain with explicit states|', '|N−A|Training gain without explicit states|', '|C−N|Difference between the trained conditions|', '',
+        'The proposed difference in gains is (C−B)−(N−A). Estimating it needs a paired bootstrap of all four saved scores together. That contrast was outside this script.', '',
+        'C and N each optimize the response objective. The predictor supplying C’s states remains frozen.', '',
+        'The proposed evaluations used 100 examples at step 25 and 500 at step 50. Match A/B to the corresponding subset and keep training caches separate from the validation cache. The training and four-candidate reward checks were planned separately.', '',
+        '## Cost and replay', '',
+        f'The Judge ledger recorded US${data["budget"]["settled_with_fee_buffer"]:.8f} including a 6% fee buffer. The US$10 compute and storage entry is reserved. The original requests, outputs and scores are in Modal Volume cs329h-humanlm-training:/research/B500-statev1.', '',
+        'Rebuild with PYTHONPATH=src .venv-local/bin/python scripts/report_B_endpoint.py. Use --replay-modal to read saved scores and recompute the metrics and clustered intervals. Use --run-dir /workspace/humanlm-cache/research/B500-statev1 for saved scores already on a pod. The replay issues no new Judge or GPU calls.', '',
+        'Source: artifacts/B500-statev1-summary.json. The analysis is in src/humanlm_project/research_analysis.py. The evaluation archive notes are in EVALUATION_ASSETS_AND_REPRODUCIBILITY_20261202_ZH.md.']
     return '\n'.join(lines) + '\n'
 
 

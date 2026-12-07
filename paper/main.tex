@@ -1,0 +1,602 @@
+
+\documentclass{article}
+
+\usepackage[preprint]{neurips_2025}
+\usepackage{pgfplots}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.18}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{subcaption}
+
+\title{From State Alignment to Response Fidelity: Revisiting User-State Learning in HumanLM}
+
+\author{
+  Rui Chen \\
+  e0659578@stanford.edu\\
+  Stanford University \\
+  CS329H: Machine Learning from Human Preferences
+}
+
+\begin{document}
+\raggedbottom
+\maketitle
+
+
+\begin{abstract}
+Personalized user simulation offers a scalable approach
+to evaluating interactive AI systems, but requires models
+to capture individual differences in behavior.
+HumanLM addresses this challenge through joint supervision
+of user states and responses. We investigate whether improved response fidelity
+during HumanLM training is accompanied by more reliable state
+predictions, and whether adaptive supervision or
+architectural separation can further improve user
+simulation.
+In our joint-training experiment, response alignment improves by 0.025 while direct state consistency declines by 0.092, as measured on 500 Humanual-Opinion validation
+examples.
+A similar divergence persists when training exclusively
+on state prediction tasks. Although adaptive curricula
+produce improvements in individual state dimensions,
+neither adaptive curriculum nor architectural separation
+establishes a consistent advantage in response alignment.
+Our findings suggest that the benefits of state-supervised
+learning should be distinguished from the reliability
+of explicitly elicited state representations.
+\end{abstract}
+
+
+
+
+\section{Introduction}
+  Understanding how individuals respond to different contexts is fundamental to designing human-centered AI systems. User simulation offers a scalable means of exploring potential user behaviors during system development and evaluation \citep{park2022social,naous2026userlm}. However, a plausible response is not necessarily faithful to a particular individual. Two users may react differently to the same situation due to differences in their underlying user states, such as beliefs, values, goals, and communication preferences. For example, a simulator that reproduces a user's communication style but misrepresents their stance or goals may provide misleading feedback when evaluating a personalized assistant.
+
+% Background and motivating observation.
+  HumanLM \citep{wu2026humanlm} addresses this challenge by incorporating explicit user-state supervision into reinforcement learning, rather than relying solely on response imitation. Its training framework jointly optimizes response alignment and the alignment of six psychologically motivated state dimensions: stance, emotion, belief, value, goal, and communication. However, the authors' subsequent analysis reveals heterogeneous learning trajectories across these dimensions \citep{choi2026evolution}. Some dimensions improve throughout training, whereas others plateau or regress, motivating an investigation into alternative supervision allocation strategies.
+
+  % Research gap.
+  These trajectories, however, tell us little about whether
+the model becomes better at predicting user states
+independently of response generation. It also remains
+unclear whether reallocating state supervision or
+separating state prediction from response generation
+can improve downstream response fidelity.
+
+% Research questions and intervention axes.
+The observations above motivate three research questions:
+
+\begin{itemize}
+    \item \textbf{RQ1 --- Learning dynamics:}
+    We examine how directly elicited state consistency, response-expressed state alignment, and overall response fidelity evolve during training.
+
+    \item \textbf{RQ2 --- Supervision allocation:}
+    We investigate whether adaptive curricula improve learning outcomes by reallocating supervision across HumanLM's seven joint training objectives.
+
+    \item \textbf{RQ3 --- Architectural separation:}
+    We evaluate whether decoupled optimization and dimension-level specialization improve state prediction and downstream response fidelity.
+\end{itemize}
+
+% Evaluation rationale and success criterion.
+We focus on the Reddit Opinion subset of the Humanual benchmark (Humanual-Opinion) \citep{wu2026humanlm}, which captures naturally occurring expressions of individual opinions and preferences through real Reddit discussions. Our primary measure of success is improved response alignment with held-out human responses relative to the corresponding baseline.
+
+% Main findings.
+Our experiments reveal that improvements in response alignment can coexist with substantial declines in directly elicited state consistency. Neither adaptive supervision allocation nor architectural separation establishes a consistent advantage in overall response fidelity under the evaluated configurations. These findings highlight the importance of distinguishing state supervision, explicit state prediction, and downstream behavior when designing preference-aware user simulators.
+
+
+
+
+\section{Related Work}
+\label{sec:related_work}
+
+
+\paragraph{User simulation and state alignment.}
+Recent advances in LLM-based user simulation have
+expanded its scope from prototyping social interactions
+\citep{park2022social} to modeling user behavior in
+multi-turn conversations \citep{naous2026userlm}.
+Beyond reproducing observable behavior, HumanLM
+\citep{wu2026humanlm} incorporates supervision over
+underlying user states to improve simulation fidelity.
+The heterogeneous state-alignment trajectories
+observed in its follow-up analysis
+\citep{choi2026evolution} motivate our investigation
+of how explicit state prediction evolves during
+training and relates to downstream response fidelity.
+
+
+\paragraph{Adaptive curriculum learning.}
+Recent work investigates how training opportunities
+should be allocated across heterogeneous objectives
+in multi-task reinforcement learning.
+PAC \citep{yu2026pac} combines advantage-derived
+learnability with recent reward progress to
+adaptively allocate rollout budgets.
+TAC \citep{yang2026tac} instead combines learnability with gradient-based estimates of cross-task transferability.
+While these approaches primarily investigate
+reasoning tasks with verifiable rewards, we examine
+their applicability to user simulation, where
+supervision relies on LLM-based alignment judgments
+and individual state dimensions exhibit different
+learning dynamics.
+
+\paragraph{Explicit user representations and personalization.}
+PLUS \citep{nam2026plus} learns textual
+representations of individual users that condition
+a personalized reward model, illustrating how
+explicit user representations can support
+downstream preference prediction.
+This motivates our investigation of separately
+optimized state predictors and response learners.
+Unlike PLUS, which predicts preferences over
+assistant responses, our objective is to simulate
+the responses that users themselves would produce.
+
+Conceptually, our study connects personalized
+preference modeling with feedback-based policy
+optimization, reward specification, and modular
+learning systems, corresponding to the topics
+of alignment and personalization covered in
+CS329H Lectures 8 and 9
+\citep{stanford2026cs329h}.
+Rather than assuming that improved intermediate
+representations necessarily improve behavior,
+we empirically investigate this relationship
+within HumanLM.
+
+\section{Methodology}
+\label{sec:methodology}
+\subsection{HumanLM: State-supervised User Simulation}
+\label{sec:humanlm}
+\paragraph{Task formulation.}
+Following HumanLM \citep{wu2026humanlm}, each example consists of a user profile $p$, interaction context $x$, and observed human response $y$. The simulator aims to predict how the user would respond given $p$ and $x$. Rather than relying solely on response imitation, HumanLM supervises six user-state dimensions $\mathcal{K}$: stance, emotion, belief, value, goal, and communication. Since these states are not directly observed, supervision is derived from the observed response. A shared policy generates either a response or a natural-language state description:
+\begin{equation}
+    \hat{y}\sim\pi_\theta(\cdot\mid p,x,t_r),\qquad
+    \hat{z}_k\sim\pi_\theta(\cdot\mid p,x,t_k),\quad k\in\mathcal{K},
+\end{equation}
+where $t_r$ and $t_k$ are task-specific instructions. Response generation includes reasoning about the user before producing the final reply.
+
+\paragraph{Alignment-based rewards.}
+An LLM judge extracts relevant key points from $y$ and evaluates generated outputs against them. The alignment rubric combines coverage and a penalty for unsupported, irrelevant, or conflicting content:
+\begin{equation}
+    a=\operatorname{clip}(C-P,0,1),\qquad C=\frac{1}{K}\sum_{j=1}^{K}m_j,
+\end{equation}
+where $m_j$ is the match score for key point $j$, $K$ the number of key points, and $P$ the penalty. The reward assesses overall alignment for response generation and dimension-specific alignment for state prediction. HumanLM updates its policy using GRPO \citep{shao2024deepseekmath} with these LLM-derived rewards, an instance of reinforcement learning from AI feedback (RLAIF). We denote our joint-learning baseline with approximately uniform sampling across all seven tasks as \textbf{J}.
+
+\paragraph{Evaluation of states and responses.}
+HumanLM primarily evaluates generated responses. To distinguish behavioral fidelity from explicit state prediction, we use three measures grounded in the same observed response $y$:
+\begin{itemize}
+    \item \textbf{Response alignment ($R$):} overall alignment of $\hat{y}$ with $y$.
+    \item \textbf{Response-expressed state alignment ($S$):} alignment of states expressed in $\hat{y}$ with those reflected in $y$, scored per dimension as $S_k$.
+    \item \textbf{Direct state consistency ($D_{\mathrm{dir}}$):} alignment of each independently predicted state $\hat{z}_k$ with the corresponding state reflected in $y$, scored as $D_k$.
+\end{itemize}
+We aggregate the state scores as $S=\frac{1}{6}\sum_{k\in\mathcal{K}}S_k$ and $D_{\mathrm{dir}}=\frac{1}{6}\sum_{k\in\mathcal{K}}D_k$. Although they share state definitions and scoring principles, $S$ and $D_{\mathrm{dir}}$ use different elicitation and evaluation protocols. We therefore compare their respective trajectories rather than interpret their absolute differences as a measure of state utilization.
+
+\subsection{Diagnosing Learning Dynamics (RQ1)}
+\label{sec:method_rq1}
+We first compare the released HumanLM-Opinion checkpoint (H) with its base model (Q)  to examine whether direct and response-expressed state alignment improve together. We then train J ourselves and evaluate successive checkpoints to examine how these differences emerge. Dimension-level scores, output lengths, and training reward judgments help characterize the observed dynamics, while rescoring identical Q/H outputs with alternative judges tests evaluator sensitivity.
+
+\subsection{Adaptive Supervision Allocation (RQ2)}
+\label{sec:method_rq2}
+Heterogeneous learning dynamics motivate adaptive supervision across the seven tasks $\mathcal{T}=\mathcal{K}\cup\{r\}$, where $r$ is the response task. We retain HumanLM's shared parameters and task-specific rewards, modifying only the training allocation policy and associated batching.
+
+\paragraph{Progress-augmented curriculum (J-PAC).}
+PAC \citep{yu2026pac} combines learnability $L_k$, estimated from absolute GRPO advantages, with progress derived from the recent reward slope $b_k$:
+\begin{equation}
+    U_k=L_k(1+P_k),\qquad P_k=\frac{b_k}{\sum_{j\in\mathcal{T}}|b_j|+\epsilon}.
+\end{equation}
+Using equations above, we update a Gaussian posterior for task utility and use Thompson sampling to allocate training opportunities. After a 50-step uniform warm-up matched to J's sample and task order, each batch contains 12 uniformly allocated and 20 adaptive prompt groups to maintain exposure to all objectives.
+
+\paragraph{Transfer-aware curriculum (J-TAC).}
+Whereas PAC considers a task's own progress, TAC \citep{yang2026tac} accounts for interactions between tasks. Let $\tilde{g}_k$ denote the exponential moving average of a task's projected gradients. Transferability $T_k$ is estimated through average cosine similarity to other tasks, and combined with learnability:
+\begin{align}
+    T_k&=\frac{1}{|\mathcal{T}|-1}\sum_{j\in\mathcal{T}\setminus\{k\}}\frac{\tilde{g}_k^\top\tilde{g}_j}{\|\tilde{g}_k\|\|\tilde{g}_j\|},\\
+    U_k&=\beta\,\mathrm{Norm}_L(L_k)+(1-\beta)\,\mathrm{Norm}_T(T_k).
+\end{align}
+Here, $\mathrm{Norm}_L$ and $\mathrm{Norm}_T$
+rescale the learnability and transferability signals before combining them. A bandit controller uses these utilities and visitation-based exploration bonuses to select tasks. The curriculum uses homogeneous-task batches throughout, beginning with a balanced 35-step warm-up to obtain task-specific gradients. Both curricula rely on training statistics rather than held-out scores.
+
+\subsection{Decoupled and Specialized Learning (RQ3)}
+\label{sec:method_rq3}
+Instead of reallocating supervision across shared parameters, we separate parameters at two levels: between state prediction and response generation, and across state dimensions.
+
+\paragraph{Objective-level decoupling (D).}
+We train D-S exclusively on the six state alignment objectives, then freeze its predictions as a six-dimensional bundle $\hat{\mathbf{z}}=(\hat{z}_k)_{k\in\mathcal{K}}$. An independently initialized responder D-R learns from response rewards alone, explicitly conditioning on the frozen state predictions:
+\begin{equation}
+    \hat{y}\sim\pi_{\theta_R}(\cdot\mid p,x,\hat{\mathbf{z}},t_r).
+\end{equation}
+This design separates state learning in the absence of response supervision from the subsequent use of predicted states.
+
+\paragraph{Dimension-level specialization (E).}
+We further partition state learning according to dimension-level alignment scores in HumanLM \citep{wu2026humanlm}: E1 learns stance, value, and goal, while E2 learns emotion, belief, and communication. Their predictions on the assigned dimensions form a complete state bundle, which conditions an independent response learner E-R using the same procedure as D-R. We evaluate the state learners on both state prediction and native response generation without explicit state conditioning. We then compare the conditioned responders before and after training,
+as well as against J. 
+
+\section{Experimental Setup}
+\label{sec:setup}
+\paragraph{Dataset.}
+Humanual-Opinion contains 37,791 training and 1,177 validation examples \citep{wu2026humanlm}. Following the public training recipe, we use a randomly selected 50\% training subset (18,895 examples) and a fixed validation panel of 500 examples spanning 384 users and 20 discussion posts. Recorded responses provide naturally occurring behavioral evidence without repeated human-subject studies, but are not ground-truth psychological state labels.
+
+\paragraph{Training and implementation.}
+All local learners use Qwen3-8B \citep{yang2025qwen3} as their initialization and reference policy, following the public HumanLM recipe on VERL \citep{sheng2025hybridflow}. Each receives 200 steps of full-parameter GRPO (6,400 prompt-task groups, 25,600 nominal rollouts). Table~\ref{tab:training_config} summarizes common settings. J-PAC uses a history window of 32, standard Gaussian prior, and variance inflation of 0.02; J-TAC uses $\beta=0.2$ and 4,096-dimensional projections from the last four model layers. Our training uses eight-GPU FSDP, primarily A100 80GB GPUs, where the software stack includes PyTorch 2.9.1, CUDA 12.9, and vLLM \citep{kwon2023vllm}. Detailed configurations and reproduction scripts accompany our code.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Common training and generation settings.}
+\label{tab:training_config}
+\begin{tabular}{@{}ll@{\qquad}ll@{}}
+\toprule
+Parameter & Setting & Parameter & Setting \\
+\midrule
+Steps / learner & 200 & Batch / group & 32 / 4 \\
+Mini-batch & 16 trajectories & Learning rate & $10^{-6}$ (constant) \\
+KL coefficient & 0.001 & Training seed & 0 \\
+Prompt / response budget & 5,120 / 1,024 & Train / eval. temp. & 0.8 / 0.4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Evaluation protocol.}
+We evaluate H (released step 175), Q, and local checkpoints at steps 0, 25, 75, 125, 175, and 200. GPT-5-mini (medium reasoning effort) provides training rewards \citep{openai2025gpt5mini}; Claude Haiku 4.5 provides evaluation scores \citep{anthropic2025haiku45}. We also rescore Q/H outputs using Qwen3-32B in thinking mode and gpt-oss-120b with medium reasoning effort \citep{yang2025qwen3,openai2025gptoss}.. Thinking is enabled for response generation and disabled for direct state prediction. Each full evaluation generates one response and six state descriptions. State macro-averages require valid scores for all relevant dimensions; missing scores are not imputed.
+
+\paragraph{Comparisons.}
+We assess improvements in $R$ relative to the corresponding baseline, using state scores as diagnostics. Paired mean differences use commonly valid examples, with nominal 95\% confidence intervals from 5,000 user-clustered bootstrap resamples; these quantify evaluation-sample uncertainty conditional on each training run. The curricula match J's step and rollout budget, but TAC changes batch composition. D and E require 400 and 600 learner-steps, respectively, and their conditioned responders have different eligible training pools. Local profile rendering also omits some target-user history markers, limiting comparability with the released-model evaluation.
+
+
+
+\section{Results and Analysis}
+\label{sec:results}
+
+\subsection{Learning Dynamics (RQ1)}
+\label{sec:results_rq1}
+
+The released HumanLM model (H) achieves higher response alignment than Q (0.240 vs. 0.204), but changes in aggregate $S$ and $D_{\mathrm{dir}}$ remain inconclusive (Table~\ref{tab:paired_results}). The estimated change in $D_{\mathrm{dir}}$ varies from $-0.011$ under Haiku to $+0.034$ under Qwen3-32B and $+0.062$ under GPT-OSS-120B. Communication provides a clearer example of divergent state performance: under Haiku, $S_k$ rises from 0.180 to 0.212 while $D_k$ falls from 0.346 to 0.209. This directional contrast holds across all three judges.
+
+The divergence becomes more pronounced over the course of joint training (Figure~\ref{fig:joint_trajectories}). By step 200, J improves both $R$ and $S$ by approximately 0.025, yet $D_{\mathrm{dir}}$ falls by 0.092. Most of this decline occurs after step 125 and is concentrated in belief, communication, and value; emotion instead improves by 0.024 (Figure~\ref{fig:state_diagnostics}, left). Longer training does not necessarily improve response alignment either: $R$ peaks at 0.238 at step 175 before falling to 0.224, and a separate run extended to 400 steps shows no sustained late-stage gain.
+
+Direct state consistency declines even as online training rewards generally increase. Over the same training period, state descriptions grow from an average of 16 to 154 words (Figure~\ref{fig:state_diagnostics}, middle and right). An examination of individual reward judgments suggests one possible explanation. In a communication task, a reply-like generation receives a reward of 0.867, whereas two explicit descriptions of the user's communication style receive zero. Such feedback may encourage the model to reproduce response content rather than describe communication style. However, other examples favor shorter outputs, and differences in training and evaluation judges and samples prevent us from attributing the decline to this mechanism alone.
+
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+ group style={group size=3 by 1,horizontal sep=0.86cm},
+ scale only axis,width=0.252\textwidth,height=2.45cm,
+ xmin=0,xmax=200,xtick={0,50,100,150,200},
+ xlabel={Training step},
+ tick label style={font=\scriptsize},label style={font=\scriptsize},
+ title style={font=\small},
+ yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2},
+ grid=major,grid style={gray!18},
+ axis line style={gray!70},every axis plot/.append style={line width=0.8pt,mark size=1.5pt},
+ legend style={draw=none,font=\scriptsize},
+ enlarge x limits=0.04]
+\nextgroupplot[title={Response ($R$)},ymin=0.185,ymax=0.25,ytick={0.19,0.21,0.23,0.25},legend to name=jointlegend,legend columns=4]
+\addplot+[black,solid,mark=*] coordinates {(0,0.19896) (25,0.21413) (75,0.22934) (125,0.22781) (175,0.23784) (200,0.22387)};
+\addlegendentry{J}
+\addplot+[blue!75!black,solid,mark=square*] coordinates {(0,0.19896) (25,0.20614) (75,0.23409) (125,0.22877) (175,0.22876) (200,0.23538)};
+\addlegendentry{J-PAC}
+\addplot+[orange!85!black,solid,mark=triangle*] coordinates {(0,0.19896) (25,0.20036) (75,0.21460) (125,0.19628) (175,0.23591) (200,0.23602)};
+\addlegendentry{J-TAC}
+\addplot+[teal!75!black,solid,mark=diamond*,dashed] coordinates {(0,0.19896) (25,0.20386) (75,0.21070) (125,0.23116) (175,0.23886) (200,0.23412)};
+\addlegendentry{D-S}
+\nextgroupplot[title={Expressed state ($S$)},ymin=0.28,ymax=0.36,ytick={0.28,0.30,0.32,0.34,0.36}]
+\addplot+[black,solid,mark=*] coordinates {(0,0.29969) (25,0.31372) (75,0.32661) (125,0.31373) (175,0.33338) (200,0.32439)};
+\addplot+[blue!75!black,solid,mark=square*] coordinates {(0,0.29969) (25,0.30393) (75,0.32033) (125,0.33384) (175,0.31005) (200,0.32925)};
+\addplot+[orange!85!black,solid,mark=triangle*] coordinates {(0,0.29969) (25,0.30716) (75,0.31875) (125,0.31791) (175,0.33210) (200,0.34506)};
+\addplot+[teal!75!black,solid,mark=diamond*,dashed] coordinates {(0,0.29969) (25,0.31220) (75,0.32076) (125,0.33568) (175,0.33736) (200,0.33137)};
+\nextgroupplot[title={Direct state ($D_{\mathrm{dir}}$)},ymin=0.16,ymax=0.32,ytick={0.16,0.20,0.24,0.28,0.32}]
+\addplot+[black,solid,mark=*] coordinates {(0,0.28665) (25,0.29345) (75,0.29337) (125,0.27923) (175,0.21302) (200,0.19487)};
+\addplot+[blue!75!black,solid,mark=square*] coordinates {(0,0.28665) (25,0.27236) (75,0.26238) (125,0.25626) (175,0.20815) (200,0.21125)};
+\addplot+[orange!85!black,solid,mark=triangle*] coordinates {(0,0.28665) (25,0.30675) (75,0.29126) (125,0.19232) (175,0.18974) (200,0.19279)};
+\addplot+[teal!75!black,solid,mark=diamond*,dashed] coordinates {(0,0.28665) (25,0.30082) (75,0.27577) (125,0.20520) (175,0.20858) (200,0.17960)};
+\end{groupplot}
+\end{tikzpicture}
+\par\smallskip
+\pgfplotslegendfromname{jointlegend}
+\caption{Held-out alignment trajectories for joint training (J), adaptive curricula (J-PAC and J-TAC), and state-only training (D-S).}
+\label{fig:joint_trajectories}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+ group style={group size=3 by 1,horizontal sep=0.86cm},
+ scale only axis,width=0.252\textwidth,height=2.65cm,
+ tick label style={font=\scriptsize},label style={font=\scriptsize},
+ title style={font=\small},
+ yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2},
+ grid=major,grid style={gray!18},axis line style={gray!70},
+ every axis plot/.append style={line width=0.75pt,mark size=1.4pt},
+ legend style={draw=none,font=\scriptsize}]
+\nextgroupplot[title={State-wise changes},xmin=0.5,xmax=6.5,xtick={1,2,3,4,5,6},xticklabels={St,Em,Be,Va,Go,Co},ymin=-0.23,ymax=0.09,ytick={-0.2,-0.1,0},legend to name=diagnostic_delta,legend columns=2]
+\addplot[gray!70,thin,forget plot] coordinates {(0.5,0) (6.5,0)};
+\addplot+[blue!75!black,only marks,mark=square*,error bars/.cd,y dir=both,y explicit] coordinates {(0.87,0.03478) += (0,0.02589) -= (0,0.02568) (1.87,0.02174) += (0,0.02554) -= (0,0.02558) (2.87,0.04011) += (0,0.02702) -= (0,0.02622) (3.87,0.04229) += (0,0.02541) -= (0,0.02468) (4.87,0.02521) += (0,0.02258) -= (0,0.02332) (5.87,-0.01486) += (0,0.01959) -= (0,0.01919)};
+\addlegendentry{$\Delta S$}
+\addplot+[orange!85!black,only marks,mark=triangle*,error bars/.cd,y dir=both,y explicit] coordinates {(1.13,-0.01417) += (0,0.02308) -= (0,0.02327) (2.13,0.02442) += (0,0.02136) -= (0,0.02091) (3.13,-0.17382) += (0,0.02487) -= (0,0.02475) (4.13,-0.11276) += (0,0.02865) -= (0,0.02804) (5.13,-0.08900) += (0,0.02441) -= (0,0.02378) (6.13,-0.18336) += (0,0.02556) -= (0,0.02640)};
+\addlegendentry{$\Delta D_{\mathrm{dir}}$}
+\nextgroupplot[title={State length (words)},xmin=0,xmax=200,xtick={0,100,200},xlabel={Training step},ymin=0,ymax=200,ytick={0,50,100,150,200},legend to name=statelegend,legend columns=6]
+\addplot+[blue!75!black,solid,mark=*] coordinates {(0,17.34000) (25,19.96400) (75,25.56600) (125,29.28800) (175,92.93000) (200,141.17000)};
+\addlegendentry{Stance}
+\addplot+[orange!85!black,solid,mark=square*] coordinates {(0,17.82600) (25,18.67400) (75,25.28400) (125,58.00600) (175,112.65200) (200,125.05200)};
+\addlegendentry{Emotion}
+\addplot+[teal!75!black,solid,mark=triangle*] coordinates {(0,17.01200) (25,19.14800) (75,31.58800) (125,39.97200) (175,146.38800) (200,184.31000)};
+\addlegendentry{Belief}
+\addplot+[violet!80!black,solid,mark=diamond*] coordinates {(0,15.64400) (25,29.45000) (75,80.06600) (125,98.51800) (175,142.98400) (200,165.21800)};
+\addlegendentry{Value}
+\addplot+[red!70!black,solid,mark=pentagon*] coordinates {(0,15.49000) (25,19.59600) (75,42.94600) (125,39.66200) (175,109.95000) (200,126.66800)};
+\addlegendentry{Goal}
+\addplot+[black,solid,mark=x] coordinates {(0,12.97200) (25,17.64400) (75,66.49000) (125,121.42600) (175,160.92600) (200,183.74200)};
+\addlegendentry{Communication}
+\nextgroupplot[title={Training reward},xmin=0.85,xmax=4.15,xtick={1,2,3,4},xticklabels={50,100,150,200},xlabel={Window end step},ymin=0.25,ymax=0.55,ytick={0.3,0.4,0.5}]
+\addplot+[blue!75!black,solid,mark=*] coordinates {(1,0.35693) (2,0.44139) (3,0.47170) (4,0.50152)};
+\addplot+[orange!85!black,solid,mark=square*] coordinates {(1,0.29152) (2,0.42738) (3,0.43843) (4,0.48227)};
+\addplot+[teal!75!black,solid,mark=triangle*] coordinates {(1,0.42125) (2,0.43475) (3,0.47304) (4,0.42319)};
+\addplot+[violet!80!black,solid,mark=diamond*] coordinates {(1,0.44065) (2,0.45122) (3,0.46291) (4,0.48958)};
+\addplot+[red!70!black,solid,mark=pentagon*] coordinates {(1,0.40019) (2,0.44332) (3,0.38611) (4,0.43482)};
+\addplot+[black,solid,mark=x] coordinates {(1,0.36765) (2,0.39853) (3,0.43903) (4,0.42062)};
+\end{groupplot}
+\end{tikzpicture}
+\par\smallskip
+\pgfplotslegendfromname{diagnostic_delta}\quad\pgfplotslegendfromname{statelegend}
+\caption{Diagnostics of joint training (J). Left: paired state-wise changes from step 0 to 200 with nominal 95\% user-clustered intervals (not multiplicity-adjusted). Middle: mean word counts of parsed direct state outputs. Right: mean effective training rewards in successive 50-step windows. Abbreviations: St, stance; Em, emotion; Be, belief; Va, value; Go, goal; Co, communication.}
+\label{fig:state_diagnostics}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Paired mean differences with nominal 95\% user-clustered bootstrap confidence intervals. Positive differences favor the first model; dashes denote metrics not reported for that comparison. Subscripts indicate learner steps; otherwise local comparisons use step 200.}
+\label{tab:paired_results}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Comparison & $\Delta R$ & $\Delta S$ & $\Delta D_{\mathrm{dir}}$ \\
+\midrule
+H $-$ Q & $+0.036$ [+0.018, +0.055] & $+0.016$ [-0.003, +0.036] & $-0.011$ [-0.023, +0.002] \\
+$J_{200}-J_0$ & $+0.025$ [+0.005, +0.045] & $+0.025$ [+0.007, +0.044] & $-0.092$ [-0.105, -0.078] \\
+\midrule
+J-PAC $-$ J & $+0.012$ [-0.008, +0.031] & $+0.005$ [-0.013, +0.023] & $+0.016$ [+0.007, +0.024] \\
+J-TAC $-$ J & $+0.012$ [-0.005, +0.030] & $+0.019$ [+0.001, +0.036] & $-0.003$ [-0.011, +0.006] \\
+\midrule
+D-S$_{200}$ $-$ D-S$_0$ & $+0.035$ [+0.017, +0.054] & $+0.031$ [+0.012, +0.048] & $-0.107$ [-0.119, -0.095] \\
+E bundle $-$ J & -- & -- & $+0.001$ [-0.007, +0.010] \\
+D-R$_{200}$ $-$ D-R$_0$ & $-0.001$ [-0.020, +0.018] & -- & -- \\
+E-R$_{200}$ $-$ E-R$_0$ & $+0.003$ [-0.014, +0.019] & -- & -- \\
+D-R $-$ J & $-0.018$ [-0.035, -0.0003] & -- & -- \\
+E-R $-$ J & $-0.015$ [-0.032, +0.003] & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Adaptive Supervision Allocation (RQ2)}
+\label{sec:results_rq2}
+
+Adaptive supervision changes state-level outcomes without establishing a corresponding advantage in response alignment. At step 200, J-PAC and J-TAC reach $R$ scores of 0.235 and 0.236, compared with 0.224 for J, but neither exceeds J's observed step-175 score, where their trajectories didn't differ much either. Furthermore, both J-PAC \& J-TAC still exhibit substantial declines in direct state consistency from initialization (Figure~\ref{fig:joint_trajectories}).
+
+The effects of reallocating supervision vary considerably across dimensions (Figure~\ref{fig:adaptive_diagnostics}). J-PAC, for instance, improves direct goal consistency by 0.083 relative to J while reducing emotion consistency by 0.039. Yet goal receives 65 fewer prompt groups than in J, while emotion receives 48 more. J-TAC, on the other hand, shows a different trade-off: improvements in expressed stance and value alignment coexist with declines in their direct-state scores. The two curricula therefore change which dimensions improve, but neither consistently reconciles direct and response-expressed state alignment. Moreover, the modest changes in J-PAC's realized allocation and incomplete J-TAC controller histories limit our ability to explain these outcomes.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+ group style={group size=3 by 1,horizontal sep=0.86cm},
+ scale only axis,width=0.252\textwidth,height=2.65cm,
+ tick label style={font=\scriptsize},label style={font=\scriptsize},
+ title style={font=\small},
+ yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2},
+ grid=major,grid style={gray!18},axis line style={gray!70},
+ every axis plot/.append style={line width=0.75pt,mark size=1.4pt},
+ legend style={draw=none,font=\scriptsize}]
+\nextgroupplot[title={Expressed-state $\Delta S$},xmin=0.5,xmax=6.5,xtick={1,2,3,4,5,6},xticklabels={St,Em,Be,Va,Go,Co},ymin=-0.07,ymax=0.08,ytick={-0.05,0,0.05},legend to name=adaptlegend,legend columns=2]
+\addplot[gray!70,thin,forget plot] coordinates {(0.5,0) (6.5,0)};
+\addplot+[blue!75!black,only marks,mark=square*,error bars/.cd,y dir=both,y explicit] coordinates {(0.87,0.00733) += (0,0.02635) -= (0,0.02640) (1.87,-0.00228) += (0,0.02642) -= (0,0.02636) (2.87,-0.00057) += (0,0.02740) -= (0,0.02752) (3.87,0.01158) += (0,0.02494) -= (0,0.02558) (4.87,0.00278) += (0,0.02169) -= (0,0.02138) (5.87,0.00850) += (0,0.01937) -= (0,0.01906)};
+\addlegendentry{J-PAC}
+\addplot+[orange!85!black,only marks,mark=triangle*,error bars/.cd,y dir=both,y explicit] coordinates {(1.13,0.02863) += (0,0.02460) -= (0,0.02563) (2.13,-0.00041) += (0,0.02693) -= (0,0.02569) (3.13,0.02023) += (0,0.02724) -= (0,0.02836) (4.13,0.03955) += (0,0.02378) -= (0,0.02414) (5.13,0.00936) += (0,0.01986) -= (0,0.02073) (6.13,0.01540) += (0,0.01763) -= (0,0.01752)};
+\addlegendentry{J-TAC}
+\nextgroupplot[title={Direct-state $\Delta D_{\mathrm{dir}}$},xmin=0.5,xmax=6.5,xtick={1,2,3,4,5,6},xticklabels={St,Em,Be,Va,Go,Co},ymin=-0.075,ymax=0.12,ytick={-0.05,0,0.05,0.10}]
+\addplot[gray!70,thin,forget plot] coordinates {(0.5,0) (6.5,0)};
+\addplot+[blue!75!black,only marks,mark=square*,error bars/.cd,y dir=both,y explicit] coordinates {(0.87,0.03579) += (0,0.02004) -= (0,0.01949) (1.87,-0.03890) += (0,0.01794) -= (0,0.01853) (2.87,0.03854) += (0,0.01963) -= (0,0.01895) (3.87,-0.03445) += (0,0.01954) -= (0,0.01907) (4.87,0.08336) += (0,0.02248) -= (0,0.02207) (5.87,0.01143) += (0,0.01634) -= (0,0.01628)};
+\addplot+[orange!85!black,only marks,mark=triangle*,error bars/.cd,y dir=both,y explicit] coordinates {(1.13,-0.03720) += (0,0.02060) -= (0,0.02064) (2.13,-0.00274) += (0,0.01698) -= (0,0.01744) (3.13,0.02456) += (0,0.01828) -= (0,0.01851) (4.13,-0.02068) += (0,0.01939) -= (0,0.01987) (5.13,0.00536) += (0,0.02071) -= (0,0.02028) (6.13,0.01611) += (0,0.01869) -= (0,0.01815)};
+\nextgroupplot[title={PAC exposure difference},xmin=0.5,xmax=4.5,ymin=0.5,ymax=7.5,y dir=reverse,xtick={1,2,3,4},xticklabels={50,100,150,200},ytick={1,2,3,4,5,6,7},yticklabels={St,Em,Be,Va,Go,Co,Re},xlabel={Window end step},grid=none,axis on top]
+\path[fill=orange!0,draw=white,line width=0.3pt] (axis cs:0.51,0.51) rectangle (axis cs:1.49,1.49);
+\node[font=\tiny] at (axis cs:1,1) {+0};
+\path[fill=blue!7,draw=white,line width=0.3pt] (axis cs:1.51,0.51) rectangle (axis cs:2.49,1.49);
+\node[font=\tiny] at (axis cs:2,1) {+7};
+\path[fill=orange!23,draw=white,line width=0.3pt] (axis cs:2.51,0.51) rectangle (axis cs:3.49,1.49);
+\node[font=\tiny] at (axis cs:3,1) {-23};
+\path[fill=orange!10,draw=white,line width=0.3pt] (axis cs:3.51,0.51) rectangle (axis cs:4.49,1.49);
+\node[font=\tiny] at (axis cs:4,1) {-10};
+\path[fill=orange!0,draw=white,line width=0.3pt] (axis cs:0.51,1.51) rectangle (axis cs:1.49,2.49);
+\node[font=\tiny] at (axis cs:1,2) {+0};
+\path[fill=blue!24,draw=white,line width=0.3pt] (axis cs:1.51,1.51) rectangle (axis cs:2.49,2.49);
+\node[font=\tiny] at (axis cs:2,2) {+24};
+\path[fill=orange!10,draw=white,line width=0.3pt] (axis cs:2.51,1.51) rectangle (axis cs:3.49,2.49);
+\node[font=\tiny] at (axis cs:3,2) {-10};
+\path[fill=blue!34,draw=white,line width=0.3pt] (axis cs:3.51,1.51) rectangle (axis cs:4.49,2.49);
+\node[font=\tiny] at (axis cs:4,2) {+34};
+\path[fill=orange!0,draw=white,line width=0.3pt] (axis cs:0.51,2.51) rectangle (axis cs:1.49,3.49);
+\node[font=\tiny] at (axis cs:1,3) {+0};
+\path[fill=orange!1,draw=white,line width=0.3pt] (axis cs:1.51,2.51) rectangle (axis cs:2.49,3.49);
+\node[font=\tiny] at (axis cs:2,3) {-1};
+\path[fill=blue!9,draw=white,line width=0.3pt] (axis cs:2.51,2.51) rectangle (axis cs:3.49,3.49);
+\node[font=\tiny] at (axis cs:3,3) {+9};
+\path[fill=orange!28,draw=white,line width=0.3pt] (axis cs:3.51,2.51) rectangle (axis cs:4.49,3.49);
+\node[font=\tiny] at (axis cs:4,3) {-28};
+\path[fill=orange!0,draw=white,line width=0.3pt] (axis cs:0.51,3.51) rectangle (axis cs:1.49,4.49);
+\node[font=\tiny] at (axis cs:1,4) {+0};
+\path[fill=blue!8,draw=white,line width=0.3pt] (axis cs:1.51,3.51) rectangle (axis cs:2.49,4.49);
+\node[font=\tiny] at (axis cs:2,4) {+8};
+\path[fill=orange!4,draw=white,line width=0.3pt] (axis cs:2.51,3.51) rectangle (axis cs:3.49,4.49);
+\node[font=\tiny] at (axis cs:3,4) {-4};
+\path[fill=blue!16,draw=white,line width=0.3pt] (axis cs:3.51,3.51) rectangle (axis cs:4.49,4.49);
+\node[font=\tiny] at (axis cs:4,4) {+16};
+\path[fill=orange!0,draw=white,line width=0.3pt] (axis cs:0.51,4.51) rectangle (axis cs:1.49,5.49);
+\node[font=\tiny] at (axis cs:1,5) {+0};
+\path[fill=orange!35,draw=white,line width=0.3pt] (axis cs:1.51,4.51) rectangle (axis cs:2.49,5.49);
+\node[font=\tiny] at (axis cs:2,5) {-35};
+\path[fill=orange!19,draw=white,line width=0.3pt] (axis cs:2.51,4.51) rectangle (axis cs:3.49,5.49);
+\node[font=\tiny] at (axis cs:3,5) {-19};
+\path[fill=orange!11,draw=white,line width=0.3pt] (axis cs:3.51,4.51) rectangle (axis cs:4.49,5.49);
+\node[font=\tiny] at (axis cs:4,5) {-11};
+\path[fill=orange!0,draw=white,line width=0.3pt] (axis cs:0.51,5.51) rectangle (axis cs:1.49,6.49);
+\node[font=\tiny] at (axis cs:1,6) {+0};
+\path[fill=orange!16,draw=white,line width=0.3pt] (axis cs:1.51,5.51) rectangle (axis cs:2.49,6.49);
+\node[font=\tiny] at (axis cs:2,6) {-16};
+\path[fill=blue!23,draw=white,line width=0.3pt] (axis cs:2.51,5.51) rectangle (axis cs:3.49,6.49);
+\node[font=\tiny] at (axis cs:3,6) {+23};
+\path[fill=orange!11,draw=white,line width=0.3pt] (axis cs:3.51,5.51) rectangle (axis cs:4.49,6.49);
+\node[font=\tiny] at (axis cs:4,6) {-11};
+\path[fill=orange!0,draw=white,line width=0.3pt] (axis cs:0.51,6.51) rectangle (axis cs:1.49,7.49);
+\node[font=\tiny] at (axis cs:1,7) {+0};
+\path[fill=blue!13,draw=white,line width=0.3pt] (axis cs:1.51,6.51) rectangle (axis cs:2.49,7.49);
+\node[font=\tiny] at (axis cs:2,7) {+13};
+\path[fill=blue!24,draw=white,line width=0.3pt] (axis cs:2.51,6.51) rectangle (axis cs:3.49,7.49);
+\node[font=\tiny] at (axis cs:3,7) {+24};
+\path[fill=blue!10,draw=white,line width=0.3pt] (axis cs:3.51,6.51) rectangle (axis cs:4.49,7.49);
+\node[font=\tiny] at (axis cs:4,7) {+10};
+\end{groupplot}
+\end{tikzpicture}
+\par\smallskip
+\pgfplotslegendfromname{adaptlegend}
+\caption{Adaptive supervision outcomes. Left and middle: paired dimension-wise differences against J at step 200, with nominal 95\% user-clustered intervals. Right: actual J-PAC minus J prompt-group counts within each 50-step window (blue: increase; orange: decrease). The first window matches by construction; each window contains 1,600 groups per run. Task exposure is descriptive, not causal. Abbreviations: St, stance; Em, emotion; Be, belief; Va, value; Go, goal; Co, communication; Re, response.}
+\label{fig:adaptive_diagnostics}
+\end{figure}
+
+\subsection{Decoupled and Specialized Learning (RQ3)}
+\label{sec:results_rq3}
+
+The deterioration in direct state consistency persists even without joint response optimization. Despite receiving no response reward, D-S improves native response alignment by 0.035 and response-expressed state alignment by 0.031, while its $D_{\mathrm{dir}}$ falls by 0.107 (Figure~\ref{fig:joint_trajectories}; Table~\ref{tab:paired_results}). The response objective is therefore not necessary for the divergence observed in J.
+
+Further state specialization does little to improve the quality of directly elicited states. Relative to J on their respective assigned dimensions, E1 and E2 gain only 0.0018 and 0.0016 in direct state consistency, with both confidence intervals including zero. Neither expert improves $S$ on its assigned dimensions at step 200 (Figure~\ref{fig:specialized_trajectories}). Combining their predictions yields a state bundle scoring 0.196, close to J's 0.195.
+
+Nor does further responder training yield a sustained improvement when conditioned on these predicted states. D-R and E-R start at $R$ scores of 0.208 and 0.206, respectively. Although E-R briefly reaches 0.230 at step 75, the final scores of 0.207 for D-R and 0.209 for E-R remain close to their respective starting points and below J's endpoint (Figure~\ref{fig:specialized_trajectories}, right; Table~\ref{tab:paired_results}). Neither architectural intervention establishes an advantage over joint learning in downstream response fidelity.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+ group style={group size=3 by 1,horizontal sep=0.86cm},
+ scale only axis,width=0.252\textwidth,height=2.45cm,
+ xmin=0,xmax=200,xtick={0,50,100,150,200},
+ xlabel={Training step},
+ tick label style={font=\scriptsize},label style={font=\scriptsize},
+ title style={font=\small},
+ yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2},
+ grid=major,grid style={gray!18},
+ axis line style={gray!70},every axis plot/.append style={line width=0.8pt,mark size=1.5pt},
+ legend style={draw=none,font=\scriptsize},
+ enlarge x limits=0.04]
+\nextgroupplot[title={Assigned-state $S$},ymin=0.20,ymax=0.44,ytick={0.20,0.28,0.36,0.44},legend to name=expertlegend,legend columns=4]
+\addplot+[blue!75!black,mark=square*] coordinates {(0,0.36842) (25,0.38096) (75,0.39338) (125,0.40953) (175,0.40593) (200,0.39887)};
+\addlegendentry{E1}
+\addplot+[blue!75!black,mark=square*,dashed,mark options={solid,fill=white}] coordinates {(0,0.36842) (25,0.38576) (75,0.40434) (125,0.39066) (175,0.41135) (200,0.40234)};
+\addlegendentry{J (E1 dims.)}
+\addplot+[orange!85!black,mark=triangle*] coordinates {(0,0.23096) (25,0.24157) (75,0.24896) (125,0.25801) (175,0.26591) (200,0.23423)};
+\addlegendentry{E2}
+\addplot+[orange!85!black,mark=triangle*,dashed,mark options={solid,fill=white}] coordinates {(0,0.23096) (25,0.24168) (75,0.24889) (125,0.23681) (175,0.25541) (200,0.24644)};
+\addlegendentry{J (E2 dims.)}
+\nextgroupplot[title={Assigned-state $D_{\mathrm{dir}}$},ymin=0.13,ymax=0.33,ytick={0.15,0.20,0.25,0.30}]
+\addplot+[blue!75!black,mark=square*] coordinates {(0,0.30537) (25,0.30538) (75,0.26928) (125,0.22095) (175,0.23699) (200,0.23533)};
+\addplot+[blue!75!black,mark=square*,dashed,mark options={solid,fill=white}] coordinates {(0,0.30537) (25,0.30569) (75,0.29527) (125,0.29315) (175,0.24625) (200,0.23303)};
+\addplot+[orange!85!black,mark=triangle*] coordinates {(0,0.26794) (25,0.28106) (75,0.25150) (125,0.19519) (175,0.18042) (200,0.15793)};
+\addplot+[orange!85!black,mark=triangle*,dashed,mark options={solid,fill=white}] coordinates {(0,0.26794) (25,0.28121) (75,0.29148) (125,0.26530) (175,0.17980) (200,0.15702)};
+\nextgroupplot[title={Response $R$},ymin=0.185,ymax=0.25,ytick={0.19,0.21,0.23,0.25},legend to name=resplegend,legend columns=3]
+\addplot+[black,solid,mark=*] coordinates {(0,0.19896) (25,0.21413) (75,0.22934) (125,0.22781) (175,0.23784) (200,0.22387)};
+\addlegendentry{J}
+\addplot+[blue!75!black,solid,mark=square*] coordinates {(0,0.20755) (25,0.21599) (75,0.20675) (125,0.22713) (175,0.21620) (200,0.20686)};
+\addlegendentry{D-R}
+\addplot+[orange!85!black,solid,mark=triangle*] coordinates {(0,0.20645) (25,0.21654) (75,0.22963) (125,0.21964) (175,0.20918) (200,0.20914)};
+\addlegendentry{E-R}
+\end{groupplot}
+\end{tikzpicture}
+\par\smallskip
+\pgfplotslegendfromname{expertlegend}\quad\pgfplotslegendfromname{resplegend}
+\caption{Specialization and downstream response learning. Left and middle: each expert is compared with J on the same three assigned dimensions (E1: stance, value, goal; E2: emotion, belief, communication), averaging examples with all three valid scores. Right: D-R and E-R condition on fixed predictions from their
+trained state learners throughout responder training; J generates responses without explicit state conditioning. The horizontal axis denotes the respective learner's training steps, not cumulative system cost.}
+\label{fig:specialized_trajectories}
+\end{figure}
+
+
+
+\section{Discussion and Limitations}
+\label{sec:discussion}
+
+% The role of state supervision in HumanLM.
+\paragraph{The Role of State supervision}
+Under state-only training, D-S improves response
+alignment even as the consistency of its independently
+elicited states declines. This suggests that state
+prediction can serve as a useful auxiliary learning task
+without necessarily producing reliable explicit state
+descriptions. The benefits of state supervision in HumanLM
+may therefore arise from broader capabilities acquired
+during training rather than improvements in explicit
+state prediction. Although our experiments do not
+establish this mechanism, they highlight an important
+distinction between using states to supervise a model
+and using its predicted states to interpret user behavior.
+
+% Why adaptive supervision may not resolve the problem.
+\paragraph{Limitations of adaptive supervision}
+This distinction also matters when deciding how to allocate supervision. Both PAC and TAC derive their allocation signals from the training rewards, yet the divergence between online rewards and held-out state consistency raises questions about what those signals capture. If a state-specific reward favors reproducing response content over describing the intended state, reallocating training opportunities may reinforce behavior that does not improve the desired capability. Refining and calibrating the alignment rewards may therefore be as important as improving the curriculum itself. Our experiments, however, could not isolate reward misspecification from generalization difficulties or limitations of the curricula.
+
+% Architectural separation and explicit state utilization.
+\paragraph{Architectural separation and explicit state utilization}
+Separating state prediction from response generation introduces a different challenge: the effectiveness of the responder now depends partly on the quality of an explicit intermediate representation. Since neither decoupling nor specialization establishes an advantage in direct state consistency, the resulting responders receive states whose reliability remains questionable. The absence of sustained response gains consequently leaves open whether better state predictions would make explicit conditioning more effective.
+
+
+\paragraph{Limitations.}
+Our alignment evaluations remain sensitive to the choice of LLM judge, which is inherited from HumanLM. Moreover, our experiments focus exclusively on Humanual-Opinion dataset itself, leaving generalization to other user interaction settings unexplored. 
+
+In addition, each configuration is evaluated using a single training run with a limited budget of 200 steps per learner. Further experiments are needed to assess whether our findings persist across training seeds and longer training schedules.
+
+
+
+\section{Conclusion and Future Work}
+\label{sec:conclusion}
+
+This study revisits the role of state supervision in HumanLM by examining learning dynamics, adaptive supervision allocation, and architectural separation. Our results show that state-supervised learning can
+improve response fidelity even as independently elicited state predictions deteriorate. However, neither adaptive curricula nor architectural separation
+establishes a consistent advantage in response alignment. These findings suggest that the usefulness of state supervision should be distinguished from the reliability of explicit state representations.
+
+Future work should first investigate whether
+state-specific rewards adequately capture the
+intended learning objectives, using human judgments to calibrate LLM-based evaluators. More reliable feedback could support curricula that prioritize tasks according to their contribution to downstream response fidelity. Comparing unconditioned generation with conditioning on states of varying quality could help distinguish limitations in state prediction from those in state utilization.
+
+
+\bibliographystyle{plainnat}
+\newpage
+\section*{Code Availability}
+The code and experimental configurations are available at
+\url{https://github.com/Weiyouyuantouhuoshuilai/cs329h-humanlm-submission}.
+
+\section*{Integrity Statement}
+This project builds on HumanLM and adapts curriculum learning methods from PAC and TAC. To avoid unattribbuted borrowing, I distinguish the original contributions of these works from my own research questions, experimental designs, and findings. 
+
+In order to avoid bias and inaccuracies. I treated AI-genereated explanations, code, and analyses as material requiring verification rather than as independent sources of evidence. In particular, I cross-checked methodological claims against the original papers and experimental records, so all AI-assisted analysis remain evidence grounded. I also examined the sensitivity of alignment scores to the choice of LLM judge by comparing alternative evaluators on the same model outputs. 
+
+Furthermroe, when the experimental results contradicted my initial hypotheses about adaptive supervision and architectural separation, I reported those findings rather than selectively presenting favorable results. Throughout the manuscript, I distinguish observed results from possible explanations and acknowledge the limitations of the evidence, including evaluator dependence and limited training budgets.
+
+
+\section*{Reflection}
+For AI usage, I used ChatGPT and Codex extensively throughout this project to explore relevant literature, develop experimental designs, implement and debug training pipelines, analyze results, and prepare the manuscript. These tools have greatly speeded up complex pipeline integrations, and have made it possible for me to investigate several approaches that would have been difficult to pursue individually within the quarter.
+
+However, as the experiments became more complex, I sometimes found that implementation was progressing faster than my understanding of the underlying code and experimental settings. I consequently spent considerable time reconstructing what had actually been implemented and how the resulting experiments addressed my research questions. This experience changed how I think about using AI for research, being able to run an experiment is not the same as understanding it, and cognitive offload is always something to be avoided when using AI to empower research. In future projects, I plan to establish clearer experimental specifications, review implementations at intermediate stages, setup more reliable cross-checkers and wrapper tests of implemented code, and reserve more time for independent analysis before expanding the scope of the work.
+
+\section*{Impact Statement}
+Personalized user simulation could make the evaluation of interactive AI systems more scalable while accounting for differences in individual preferences. However, the same capabilities could facilitate unauthorized impersonation, behavioral profiling, or targeted manipulation. Our findings suggest a further concern, that a simulator may reproduce aspects of a user's behavior while misrepresenting their beliefs, values, or goals. Its state predictions should therefore not be treated as psychological assessments or used to make consequential decisions about individuals without human validation. This study relies on the existing Humanual benchmark rather than collecting new participant data, where the dataset's usage of Reddit-derived data and external LLM judges warrants particular attention to privacy, dataset licensing, and API data-handling policies. Reinforcement learning also entails substantial computational costs (which is unfortunately painful to realize). We limited individual training budgets and reused model outputs across evaluators to reduce additional computation. Future work should consider these safeguards before deploying user simulators.
+
+
+\bibliography{references}
+
+\end{document}

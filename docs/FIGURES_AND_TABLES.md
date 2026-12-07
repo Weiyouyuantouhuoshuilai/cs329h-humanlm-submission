@@ -1,6 +1,23 @@
 # Figure and table index
 
-From the submission root, run `python replay/reproduce.py --output replay-output` after following the [README setup](../README.md). All entries below come from that command. Reference outputs are in [reproduced/](../reproduced/). The input files are `replay/input/scores.json.gz` and `replay/input/expected.json.gz`. [sources.json](../replay/input/sources.json) traces the scores to the saved evaluations.
+## Final manuscript
+
+Build [main.tex](../paper/main.tex) to render the final figures and tables. The TeX source contains the original PGFPlots coordinates and printed table values. After the [README setup](../README.md), run `python replay/reproduce.py --output replay-output` and `python paper/check_results.py --replay-output replay-output` from the repository root to verify those values against the sources below.
+
+| Item | Numeric source |
+|---|---|
+| Figure 1. Joint training trajectories | Per-checkpoint R, S and direct D for J, J-PAC, J-TAC and D-S from `table_rq_endpoints.csv`. |
+| Figure 2. State diagnostics | J step-200 minus step-0 paired S and D from `table_rq_paired.csv`, [direct state lengths](../paper/data/j_state_lengths.csv), and [effective training rewards](../paper/data/j_state_training_rewards.csv). |
+| Figure 3. Adaptive supervision diagnostics | Paired step-200 J-PAC and J-TAC contrasts with J from `table_rq_paired.csv` and [J-PAC group exposure](../paper/data/jpac_exposure.csv). |
+| Figure 4. Specialized learner trajectories | [Assigned-dimension means](../paper/data/expert_group_means.csv) for each expert and J on the same dimensions, plus J, D-R and E-R response R from `table_rq_endpoints.csv`. |
+| Table 1. Training configuration | Recorded [J-PAC run config](../run-configs/J-PAC/config.json) and [resolved settings](../run-configs/J-PAC/resolved.json). |
+| Table 2. Paired results | Q/H contrasts in `table_1.csv` and local endpoint contrasts in `table_rq_paired.csv`. |
+
+The state length and reward CSVs come from the archived J-orig per-task summaries. Length is the mean word count of generated state descriptions at each checkpoint. Reward is the mean effective training reward for each state task in each 50-step window. The exposure CSV counts actual J-orig prompt groups and sums J-PAC's recorded allocations, which were checked against committed groups. Each arm has 1,600 groups per window. The expert CSV averages the three assigned dimensions within each example, then averages across examples with all three valid. The original panel scores are in `replay/input/scores.json.gz`.
+
+## Earlier analysis replay
+
+Reference outputs are in [reproduced/](../reproduced/). The replay reads `replay/input/scores.json.gz` and `replay/input/expected.json.gz`. [sources.json](../replay/input/sources.json) traces the scores to the saved evaluations. The labels below follow the earlier four-question analysis.
 
 ## Numbered tables in the December 2 draft
 
@@ -12,9 +29,7 @@ From the submission root, run `python replay/reproduce.py --output replay-output
 | 4 · Judge calibration | [table_4.csv](../reproduced/table_4.csv) | Q/H contrasts on the common scored cases for each Judge and Haiku. |
 | 5 · API spending | [table_5.csv](../reproduced/table_5.csv) | Confirmed primary and repeat subtotals. |
 
-## Later RQ figures and supporting tables
-
-The draft above had no numbered figures. Use these output names when assigning figures in the final manuscript.
+## Supporting figures and tables
 
 | Result | Output | What the replay draws or computes |
 |---|---|---|

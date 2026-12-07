@@ -165,13 +165,13 @@ class EndpointBackend:
                 missing.extend(read_json(filename.parent/'missing.json') if (filename.parent/'missing.json').exists() else [])
             result['technical_scoring']={'requested_jobs':1600,'accepted_jobs':sum(map(len,rows.values())),'missing_jobs':len(missing),'replayed_error_reasons':errors,'missing_by_model_metric':[{ 'model':p['model_identity'],'metric':p['metric'],'reason':p['reason']} for p in missing]}
             write_json(root/'v100/endpoint_summary.json',result)
-            report=['# RQ1：公开Q/H历史前100例端点诊断','',f"同一历史面板，{len(samples)}例，{result['users']}名用户。Q为固定Qwen3-8B初始化，H为官方175步公开权重。",'',
-                '|指标|Q配对均值|H配对均值|H−Q|用户聚类95%区间|帖子聚类敏感性区间|配对数|','|---|---:|---:|---:|---|---|---:|']
-            def fmt(value):return '缺失' if value is None else f'{value:.5f}'
+            report=['# RQ1. Released Q/H endpoints on the first 100 historical examples','',f"The same historical panel includes {len(samples)} examples and {result['users']} users. Q is the pinned Qwen3-8B initialization. H is the released step-175 checkpoint.",'',
+                '|Outcome|Q paired mean|H paired mean|H−Q|95% user-cluster interval|Post-cluster sensitivity interval|Paired n|','|---|---:|---:|---:|---|---|---:|']
+            def fmt(value):return 'Missing' if value is None else f'{value:.5f}'
             for metric,v in result['metrics'].items():report.append('|'+metric+'|'+fmt(v['Q_paired_mean'])+'|'+fmt(v['H_paired_mean'])+'|'+fmt(v['difference_left_minus_right'])+'|'+str(v['user_cluster_95_ci'])+'|'+str(v.get('post_cluster_95_ci'))+'|'+str(v['paired_n'])+'|')
-            report+=['','## 解读边界','','R是整体回答alignment；S是回答体现的六维状态；D是单独预测六维状态与观察到的人类回答的一致性。D不是真实心理状态准确率。S/D均值只纳入对应六维完整样本，技术缺失不填零。','',
-                '这是一轮同协议的公开模型端点诊断，不能重建博客训练曲线、定位分化出现的步数或证明state到response的因果机制。Q未被证明是作者run的精确step0，作者D.10 penalty未知。区间描述样本不确定性，不覆盖训练seed；逐维区间与关联为探索性结果，不能把名义区间直接当多重比较校正后的显著性。','',
-                '各维Pearson/Spearman、变化量关联、缺失分母、输出长度/格式和GPU诊断均见同目录endpoint_summary.json；原始输出和Judge证据仅留在Modal。']
+            report+=['','## Interpretation','','R measures overall response alignment. S measures the six states expressed in the response. D measures whether separately predicted states are consistent with the observed human response. S and D means require all six scores. Missing scores are left missing. D measures consistency with a response, which is observable.',
+                'This comparison uses a common protocol at two public endpoints. The exact step-0 artifact and the D.10 penalty from the original run are unknown. The intervals describe sample uncertainty conditional on these runs. Per-dimension intervals and correlations are exploratory.',
+                'See endpoint_summary.json for correlations, paired changes, missingness, output length and format, and GPU diagnostics. Original outputs and Judge records remain on Modal.']
             (root/'v100/REPORT_ZH.md').write_text('\n'.join(report)+'\n');volume.commit();return result
         @self.app.function(image=image,cpu=1,memory=2048,timeout=90,retries=0,max_containers=1,scaledown_window=5,volumes={'/workspace/humanlm-cache':volume},serialized=True)
         def progress(spec):

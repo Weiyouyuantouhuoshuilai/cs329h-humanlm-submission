@@ -1,8 +1,18 @@
 # HumanLM-Opinion
 
+**Project documents:** [Final manuscript](paper/main.tex) · [Original pre-analysis plan (PDF)](pre_analysis.pdf)
+
 This repository contains the code and saved scores for our HumanLM-Opinion study. The analysis compares joint training, explicit state conditioning, state experts, and two adaptive task samplers. The common benchmark is [Humanual-Opinion](https://huggingface.co/datasets/snap-stanford/humanual-opinion), revision `26afa1a5cfbc2d4318be56ffe0851c29e1b38b81`.
 
-## Reproduce the figures and tables
+The final manuscript, *From State Alignment to Response Fidelity*, is in [paper/main.tex](paper/main.tex). It groups the experiments into three questions.
+
+| Final manuscript | Runs and diagnostics |
+|---|---|
+| RQ1. Learning dynamics | Released Q/H endpoints, the J-orig trajectory, and state length and reward diagnostics. The earlier run through step 400 is supporting evidence. |
+| RQ2. Supervision allocation | J-PAC and J-TAC compared with J-orig. Earlier repository figures filed these runs under RQ4. |
+| RQ3. Architectural separation | The D-S and D-R learners and the E1, E2, and E-R learners. Earlier repository figures placed D under RQ2 and E under RQ3. |
+
+## Build the paper and replay the analysis
 
 Use Python 3.12. Run these commands from the directory containing this README.
 
@@ -11,12 +21,21 @@ python -m venv .venv
 source .venv/bin/activate         # Windows PowerShell uses .\.venv\Scripts\Activate.ps1
 python -m pip install -r replay/requirements.txt
 python replay/reproduce.py --output replay-output
+python paper/check_results.py --replay-output replay-output
 ```
 
-The clean CPU replay took 47 seconds on our WSL machine. After dependency installation, it runs offline with the recorded numeric scores and needs no model, GPU, or API credentials. It writes four figures, seven CSV tables, and `verification.json`. The [figure and table index](docs/FIGURES_AND_TABLES.md) gives the files behind each result and identifies the December 2 draft tables separately from the later RQ figures. The [clean-run receipt](verification/handoff-clean-replay.json) records the checks and elapsed time.
+The replay runs on CPU using the bundled numeric scores. It writes seven CSVs, four supporting figures from the earlier analysis, and `verification.json`. The paper checker compares the final manuscript's four figures and two tables with the replay and the saved diagnostic aggregates. Neither command needs model weights, a GPU, or API credentials. The [figure and table index](docs/FIGURES_AND_TABLES.md) lists the inputs for each result.
+
+The final figures are drawn by PGFPlots in the manuscript. To build the PDF with Tectonic, run the following from the repository root. With TeX Live, `latexmk -pdf main.tex` in the same directory also builds the figures, tables, and bibliography.
+
+```sh
+cd paper
+tectonic main.tex
+```
 
 | Path | Use it to |
 |---|---|
+| `paper/` | Build the final manuscript and check its four figures and two tables. |
 | `replay/` | Run the analysis or inspect its pinned dependencies and numeric inputs. |
 | `reproduced/` | Read the reference CSVs and figures before running the replay. |
 | `run-configs/` | Check the configuration and evaluation records for a run. |
