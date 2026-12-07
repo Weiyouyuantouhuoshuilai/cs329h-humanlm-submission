@@ -1,0 +1,19 @@
+{
+  "deployment_source_files_verified": 2689,
+  "docstring_only_files": 50,
+  "evaluation_manifest_counts": {
+    "D-PAC": 8,
+    "D-R": 12,
+    "D-S": 6,
+    "D-TAC": 6,
+    "E": 23,
+    "J-orig": 6
+  },
+  "licenses": {
+    "licenses/humanlm/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/humanlm-release/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "licenses/tac-upstream/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/verl-humanlm/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/verl-humanlm/Notice.txt": "f40ed94400d2b9636afb1f8019ab817255b19892d426c40eebe0c60d4850a1c9"
+  }
+}

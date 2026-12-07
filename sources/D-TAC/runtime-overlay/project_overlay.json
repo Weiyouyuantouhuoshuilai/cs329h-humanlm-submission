@@ -1,0 +1,27 @@
+{
+  "verl_commit": "32705dc135c9a4a06f359361b3d394610ad07e0c",
+  "upstream_files_modified_only_in_copy": true,
+  "patched_sha256": {
+    "recipe/humanlm/reward_function.py": "f1255e8a87e2e9efc08cff40cbd5c75ea7a597e6ae01c3bebc01fbf0495bcc1b",
+    "recipe/humanlm/humanlm_agent_loop.py": "c6e4dbc7aa8befd7978aaa15c8211688f4c66096f8d425abbbde043d59256ae0",
+    "verl/trainer/ppo/ray_trainer.py": "1d9e8e2d45129d76a27bda7e2a049301a0aec860005e61e66dc55aea3158d4d0",
+    "recipe/humanlm/metrics/state_reward.py": "992f74434ad9f65550f417e6d66751ce54ef80a1429269ee8d1ff648f9f84a46",
+    "recipe/humanlm/train_rl_humanlm.sh": "8ede1ff4cb08e6b8e47c3978c012792e2405a47032da877c85c6b95b25ce5b1c",
+    "verl/trainer/main_ppo.py": "51b230464eaedc45ad9e23e736533bba8ef9df4554297ca9256d319280f7c1af",
+    "verl/workers/config/model.py": "0b534c00d759b5276fc0b4eed2795daa728c8f3a3db90bc54ae6a253f0912e64",
+    "verl/workers/fsdp_workers.py": "9795cf6721ee6df212db1128ce0f0832d13d71356463f605e38138985cb97552",
+    "verl/utils/tracking.py": "07a3a02a3c7ebc8599d7aa7b8573a8fc88818479beec67f77e3d34d0e2ddd50c",
+    "verl/workers/actor/dp_actor.py": "7595555afcc5f60fc9699ef01a3a068b36d52a2de28ce4127e2ab2f0d20c4d80"
+  },
+  "gpu_validation": "PENDING",
+  "evaluation_no_repeat_propagation": "PENDING runtime is_val kwarg check",
+  "recipe_commit": "6a7dbd3f143fc0a9af599ed7a458fc503341f846",
+  "research_adapter": true,
+  "runtime_profile": "weekend-v8",
+  "engine_max_tokens": null,
+  "native_response_length": 1024,
+  "penalty_hook": false,
+  "outer_reward_retries": 10,
+  "dp_sync_patch": false,
+  "tac_upstream": "26c4150db34c29255c8ce7c554c983f97f233aae"
+}

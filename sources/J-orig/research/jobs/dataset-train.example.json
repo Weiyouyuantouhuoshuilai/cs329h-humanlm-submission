@@ -1,0 +1,5 @@
+{
+  "project_root": "/workspace/cs329h-research",
+  "split": "train",
+  "output": "/workspace/humanlm-cache/research/raw-train"
+}

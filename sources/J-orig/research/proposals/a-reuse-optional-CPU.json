@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "scope": "A-cache-only",
+  "approved": false,
+  "cap_usd": 1,
+  "deadline_unix": null,
+  "judges_sha256": "ad61fe250b3d9bf666fd0bab11bd9a5c847e528d07aa00bdea0b774579c1e8ae",
+  "new_model_calls": 0,
+  "new_gpu_calls": 0,
+  "CPU": "Modal 1 CPU / 4GiB, max600s, retries0, one submission",
+  "B_status": "paused_pending_prompt_discussion",
+  "quote_checked": "2026-12-02",
+  "estimated_CPU_compute_usd_at_max_runtime": 0.013188,
+  "extra_Pod_required": false,
+  "notes": "Cap proposal, not approval. Local receives only aggregate summary. Existing source cache remains remote."
+}

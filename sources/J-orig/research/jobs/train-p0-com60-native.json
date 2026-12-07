@@ -1,0 +1,7 @@
+{
+  "project_root": "/workspace/cs329h-research",
+  "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+  "config_file": "/workspace/cs329h-research/research/configs/Com-native.json",
+  "bindings_file": "/workspace/cs329h-research/research/bindings/p0-com60-native.json",
+  "asset_receipt": "/workspace/humanlm-cache/research/runs/research-com-native60-ossm-v1/preflight.json"
+}

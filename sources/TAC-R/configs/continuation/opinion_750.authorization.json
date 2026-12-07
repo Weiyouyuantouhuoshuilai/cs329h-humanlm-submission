@@ -1,0 +1,9 @@
+{
+  "scope": "opinion-stretch-750",
+  "approved": false,
+  "config_sha256": "0198e6d4a0fc6292b5af3935ea32770e76b32a613ee248950a35577bb19632d3",
+  "cap_usd": 900,
+  "cumulative_cap_usd": 1500,
+  "new_stage_window_hours": 14,
+  "reason": "Updated scope10Modal fixed500 RQ1 panels plus full3364 terminal RQ1 test; awaiting explicit budget/time confirmation."
+}

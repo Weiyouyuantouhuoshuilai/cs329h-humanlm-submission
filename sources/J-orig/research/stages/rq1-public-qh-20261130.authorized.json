@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "stage_id": "rq1-public-qh-20261130",
+  "approved": true,
+  "purpose": "Public Q/H endpoint RQ1 evaluation; no training or test split",
+  "repository_root": "/home/ruich/workspace/repos/cs329h-research",
+  "backend": "modal-functions",
+  "volume": "cs329h-humanlm-training",
+  "local_payloads": false,
+  "models": {
+    "Q": {
+      "repository": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "cached_path": "/models/qwen3-8b"
+    },
+    "H": {
+      "repository": "snap-stanford/humanlm-opinion",
+      "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72",
+      "cached_path": "/models/released-humanlm-opinion"
+    }
+  },
+  "panel": {
+    "split": "validation",
+    "source_modal_path": "/data/opinion-50p/validation500.parquet",
+    "source_count": 500,
+    "selection": "preserve historical fixed500 rows; verify provenance remotely before generating",
+    "identity": "verified evaluation identity table; fail on unknown identity",
+    "eligibility": "freeze common eligibility for both tokenizers and all seven tasks; report all excluded rows; do not silently replace rows",
+    "initial_selection": "first100 in historical validation500.parquet row order, without reshuffling"
+  },
+  "protocol": {
+    "recipe": "6a7dbd3f143fc0a9af599ed7a458fc503341f846",
+    "response": "standalone-r",
+    "direct": "six official mixed task prompts",
+    "response_conditioning": false,
+    "decode": {
+      "temperature": 0.4,
+      "top_p": 1,
+      "top_k": -1,
+      "seed": 0,
+      "max_new_tokens": 1024,
+      "no_repeat_ngram_size": 4
+    },
+    "judge": {
+      "canonical_model": "anthropic/claude-4.5-haiku-20251001",
+      "transport": "anthropic_direct",
+      "temperature": 0,
+      "max_tokens": 4096
+    },
+    "penalty": null,
+    "cache_reuse": "exact verified request/generation/Judge identity only; historical results separate"
+  },
+  "scale": {
+    "models": 2,
+    "response_generations": 1000,
+    "direct_state_generations": 6000,
+    "nominal_judge_requests": 8000,
+    "metric_dimensions": 13,
+    "bounded_retry_attempts_per_job": 5,
+    "maximum_api_attempts": 10000
+  },
+  "resources": {
+    "gpu": "A100-80GB:1",
+    "gpu_concurrency": 1,
+    "gpu_cpu_cores": 4,
+    "gpu_memory_gib": 64,
+    "aggregate_gpu_container_hours_cap": 4,
+    "stage_wall_clock_hours_cap": 24,
+    "cpu_coordinator_required": true,
+    "no_runpod_lease": true
+  },
+  "budget_proposal_usd": {
+    "gpu_including_cpu_memory": 15,
+    "judge": 70,
+    "cpu_setup_scoring_analysis": 10,
+    "incremental_storage_transfer": 5,
+    "total": 100
+  },
+  "price_evidence": {
+    "a100_80_per_gpu_hour": 2.4984,
+    "cpu_per_core_hour": 0.04716,
+    "memory_per_gib_hour": 0.007992,
+    "a100_plus_4cpu_64gib_per_hour": 3.198528,
+    "volume_per_gib_month": 0.09,
+    "haiku_input_per_million": 1,
+    "haiku_output_per_million": 5,
+    "sources": [
+      "https://modal.com/pricing",
+      "https://platform.claude.com/docs/en/about-claude/pricing"
+    ]
+  },
+  "deliverables": [
+    "paired H minus Q for R, six S, six D and complete-six means",
+    "user-cluster bootstrap intervals and sample coverage",
+    "per-task word/token lengths, over15word proportion, format validity, finish and truncation reasons",
+    "exploratory within-model and paired-change associations; distinguish from causal or temporal claims",
+    "remote raw evidence and aggregate report; local code and small aggregate report only"
+  ],
+  "paid_launch_preconditions": [
+    "new explicit stage budget approval",
+    "complete narrow Modal CPU coordinator using existing pure request/scoring modules; retain RunPod training guards",
+    "remote CPU import/native parser and public model revision/hash validation",
+    "verified evaluation identity map restored remotely from pinned HF archive",
+    "historical panel provenance and common eligibility verified remotely",
+    "GPU reservation/deadline and shared API ledger established before calls"
+  ],
+  "limitations": [
+    "Q is fixed Qwen3-8B initialization, not an independently recovered author step0 checkpoint",
+    "public H endpoint comparison cannot establish intermediate training dynamics or identify old training failure cause",
+    "author D.10 length penalty remains unknown; no exact historical author-run reconstruction claim"
+  ],
+  "executed_this_turn": {
+    "metadata_listing_only": true,
+    "modal_remote_cpu_calls": 0,
+    "modal_gpu_calls": 0,
+    "judge_calls": 0,
+    "pod_changes": 0
+  },
+  "initial_panel_size": 100,
+  "maximum_panel_size": 500,
+  "extension_requires_evidence": true,
+  "authorized_at_unix": 1796063015.7418132,
+  "deadline_unix": 1796149415.7418144,
+  "authorization_note": "User approved USD100 total; start first100 historical rows, extend to500 only if evidence warrants; no training or formal test."
+}

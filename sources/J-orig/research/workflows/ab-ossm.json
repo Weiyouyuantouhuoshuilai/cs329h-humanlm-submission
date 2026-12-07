@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "workflow_id": "rq2-ab-ossm-v1-statev1",
+  "split": "validation",
+  "panel_size": 500,
+  "training_pool_rows": 2048,
+  "pool_status": "proposed_explicit_prefix_not_author_recipe",
+  "judges": {
+    "training": "openai/gpt-5-mini-2025-08-07",
+    "evaluation": "anthropic/claude-4.5-haiku-20251001"
+  },
+  "checkpoints": {
+    "C": [
+      2,
+      3,
+      5,
+      25,
+      50
+    ],
+    "N": [
+      2,
+      3,
+      5,
+      25,
+      50
+    ]
+  },
+  "export_steps": {
+    "C": [
+      2,
+      25,
+      50
+    ],
+    "N": [
+      25,
+      50
+    ]
+  },
+  "scope": "A/B validation500 only; no train pool, optimizer updates, D, P0 or J-fix; not spending authorization",
+  "evaluation_steps": {
+    "C": [
+      25,
+      50
+    ],
+    "N": [
+      25,
+      50
+    ]
+  },
+  "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+  "judge_protocol": "humanlm-research-gptoss120-medium-v1",
+  "conditions_scope": "AB",
+  "conditioning_prompt_status": "approved_20261202",
+  "conditioning_prompt": {
+    "version": "humanlm-explicit-state-guidance-v1",
+    "instructions_sha256": "975ef0d9e0b57c775f80bc344cccec739346b963b13a5c3a494ac91f3e1b4e3e",
+    "placement": "append_to_original_system_prompt",
+    "serialization": "json.ensure_ascii_false.sort_keys_true",
+    "fields": [
+      "belief",
+      "communication",
+      "emotion",
+      "goal",
+      "stance",
+      "value"
+    ],
+    "approval_date": "2026-12-02"
+  },
+  "D_design_status": "C_final_to_D_new_run_unresolved_predictor_and_horizons",
+  "D_contract": "research/experiments/rq2/D.json"
+}

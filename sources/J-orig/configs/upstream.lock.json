@@ -1,0 +1,46 @@
+{
+  "humanlm": {
+    "repository": "https://github.com/zou-group/humanlm",
+    "commit": "6faaf072b14b3efb4d434237d6d2af13f7a91d00"
+  },
+  "recipe": {
+    "repository": "https://github.com/ehejin/verl-recipe-humanlm",
+    "commit": "6a7dbd3f143fc0a9af599ed7a458fc503341f846"
+  },
+  "model": {
+    "repository": "snap-stanford/humanlm-opinion",
+    "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+  },
+  "dataset": {
+    "repository": "snap-stanford/humanual-opinion",
+    "revision": "26afa1a5cfbc2d4318be56ffe0851c29e1b38b81"
+  },
+  "assets_sha256": {
+    "sebvgcr_goal.txt": "6e1fce7a8dea5d62303fb82719da13377390b5085374995114bf06e8bf18dc0c",
+    "sebvgcr.json": "3ecec5d87208aea86f065e43ceef908442380a0a478eee76c326d9d4d69449db",
+    "sebvgcr_emotion.txt": "9f732467b747cecf8ecc5a43c8d5d0da16add47d53cf7c3f170e64a1adb9d0a4",
+    "state_reward_on_response.txt": "e0c43975a62de137d021cbfa901a903f08cab845e37ddb7c786be27400fc7266",
+    "sebvgcr_stance.txt": "f4fe7cb5ed6ac690f9a5dfcbb4fa8f6cb400a7f8769fdf4fb295d7b655de600b",
+    "sebvgcr_value.txt": "56b31f6713b3ab8ff13c11587a3f65ed438be4d17e4ede22bb6e7678c6f846e0",
+    "qwen3_multi_role_template_think.jinja": "621f4c849ed5b3abf1b06066ba3c1ea2613a8dd89e12aa2f439605e3009f5560",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "sebvgcr_belief.txt": "05d8d5a6e5c2f94664686733177c693e1736873fed2bb7e782aba570aa4e0049",
+    "state_reward.txt": "3fee955e3ac240cfd115805b0891e2b569f4c251b295f9f17441cafe5bf83967",
+    "sebvgcr_response.txt": "d81c65d567e477056f3d050986b680a148c7122207660f53502174d05ee6bfa6",
+    "sebvgcr_communication.txt": "0e36728231e8771ff76861ceccc6b73b50ddb418848523b855fd8492eb1c3c78"
+  },
+  "verl_candidate": {
+    "repository": "https://github.com/verl-project/verl",
+    "commit": "94625d9e371cba4db9be1598bc5da6418763cd61",
+    "status": "historical_not_selected"
+  },
+  "verl": {
+    "repository": "https://github.com/verl-project/verl",
+    "commit": "32705dc135c9a4a06f359361b3d394610ad07e0c",
+    "status": "active_run_selected_version"
+  },
+  "initial_model": {
+    "repository": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+  }
+}

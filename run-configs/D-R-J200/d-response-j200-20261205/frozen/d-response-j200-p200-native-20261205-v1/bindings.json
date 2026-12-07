@@ -1,0 +1,21 @@
+{
+  "runtime_root": "/workspace/cs329h-weekend/runtime",
+  "project_root": "/workspace/cs329h-d-response-j200-20261205",
+  "model_path": "/workspace/humanlm-cache/research/weekend/runs/j-original8-weekend-20261204-v1/export_step_200",
+  "train_file": "/workspace/humanlm-cache/research/d-response-j200-20261205/data/d-response-j200-p200-native-20261205-v1/train.parquet",
+  "val_file": "/workspace/humanlm-cache/research/d-response-j200-20261205/data/d-response-j200-p200-native-20261205-v1/validation500.parquet",
+  "validation_size": 500,
+  "ray_cpus": 32,
+  "object_store_bytes": 12884901888,
+  "ray_ports": {
+    "head": 19179,
+    "node_manager": 19201,
+    "object_manager": 19202,
+    "dashboard": 19203,
+    "metrics": 19204,
+    "worker_min": 19300,
+    "worker_max": 19499
+  },
+  "checkpoint_frequency": 25,
+  "checkpoint_keep": 1
+}

@@ -1,0 +1,1730 @@
+{
+  "e-core200-v3/endpoints/e1/evaluations/E1_0/manifest.json": {
+    "target": "Jorig0",
+    "model": {
+      "repository": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "path": "/workspace/humanlm-cache/models/Qwen3-8B-jorig-20261204-v1"
+    },
+    "model_identity": "f7e08ea690e49902f07a0f42ed74ebeac0c81e7cedff2a93894cbb6a9f31d39d",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "0f20b623ce91186b93c4c982412a3d229fc9afcc24da350bf2716e03f8383a5b",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "e-core200-v3/endpoints/e1/evaluations/E1_125/manifest.json": {
+    "target": "E1_125",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-e1-q0-core200-v3",
+      "step": 125,
+      "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+      "weights_manifest_sha256": "a3938414d0aa886d49f7d96a429709b505f17b2289a0b08386372459a72fc697",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e1-q0-core200-v3/export_step_125"
+    },
+    "model_identity": "58710a826367039fea408f2f2cb14c883c8f8dbf59a732ee3f205407297f23e3",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "1164c26271236feac4dfce38b91869e0449e598a8fd28db17a117a30881d58d6",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "e-core200-v3/endpoints/e1/evaluations/E1_175/manifest.json": {
+    "target": "E1_175",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-e1-q0-core200-v3",
+      "step": 175,
+      "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+      "weights_manifest_sha256": "8ffc35334fc2e4010e9d13644bbaa6e49dd8d33b41ff22ea4fd8b2fec557e70c",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e1-q0-core200-v3/export_step_175"
+    },
+    "model_identity": "339e97c88e5e8076a37e8ddf09b18f7f3d6f33c182ca580e0a650f6030be1417",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "c9b5b0770109668de8720c13370796835e63559f1cc9ceaa3c8d5aa675e94cab",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "e-core200-v3/endpoints/e1/evaluations/E1_200/manifest.json": {
+    "target": "E1_200",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-e1-q0-core200-v3",
+      "step": 200,
+      "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+      "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e1-q0-core200-v3/export_step_200"
+    },
+    "model_identity": "8395eeb1cfeb50729105648479387e4b5e88a37aa258ae16269eb0c20ea93678",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "3fcc28db9e6a10b09a1c03375122ec0af53d7d2d895ca74299e9b11c57af06ed",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "e-core200-v3/endpoints/e1/evaluations/E1_25/manifest.json": {
+    "target": "E1_25",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-e1-q0-core200-v3",
+      "step": 25,
+      "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+      "weights_manifest_sha256": "cac6d03cb2007beb730bf4258a04f037d22404758cd71f37c242ed9255bc316e",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e1-q0-core200-v3/export_step_25"
+    },
+    "model_identity": "d5fcecd6cf5dad8ee3e7eadb242a840546294d0d81e67b0c139cd1dabfb78443",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "358e3e4b7a7a8762dcc43c9f7f8e6a2948362f734e2a4e12d7742bb5f18811aa",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "e-core200-v3/endpoints/e1/evaluations/E1_75/manifest.json": {
+    "target": "E1_75",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-e1-q0-core200-v3",
+      "step": 75,
+      "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+      "weights_manifest_sha256": "0b8c964724090824be4b8666ee72c17fb4cd6577fbaf0df32c0bc3fb8746f0d3",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e1-q0-core200-v3/export_step_75"
+    },
+    "model_identity": "c0e2e258e9afc63326c504b67373c26e8ec6f615666201d27b811abbad95f5ac",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "f16220764f4360cc7db263dd0d37938c76ca24aa8c17bcbc4b768030f60a1b58",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "e-core200-v3/endpoints/e2/evaluations/E2_0/manifest.json": {
+    "target": "Jorig0",
+    "model": {
+      "repository": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "path": "/workspace/humanlm-cache/models/Qwen3-8B-jorig-20261204-v1"
+    },
+    "model_identity": "f7e08ea690e49902f07a0f42ed74ebeac0c81e7cedff2a93894cbb6a9f31d39d",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "0f20b623ce91186b93c4c982412a3d229fc9afcc24da350bf2716e03f8383a5b",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "e-core200-v3/endpoints/e2/evaluations/E2_125/manifest.json": {
+    "target": "E2_125",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-e2-q0-core200-v3",
+      "step": 125,
+      "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+      "weights_manifest_sha256": "35a46a5af16b61e713332466947ed3f8f9c0cb1e82656f984906cb0a5c3617dd",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e2-q0-core200-v3/export_step_125"
+    },
+    "model_identity": "27e3b2e7d68642b6ae4f90241d5f949b3dfc77ffc9c427619da117a7e5b195a8",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "6da6bff6d5b80bacf87c16a730817b18fb7f0570fc79fb83f8ad431b3f477e42",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "e-core200-v3/endpoints/e2/evaluations/E2_175/manifest.json": {
+    "target": "E2_175",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-e2-q0-core200-v3",
+      "step": 175,
+      "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+      "weights_manifest_sha256": "b36655f70108878e8d28ee24adc295d6cb04365fe80df7957b706dd58a096736",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e2-q0-core200-v3/export_step_175"
+    },
+    "model_identity": "d05374f8b66a870ab5c101e0985939f26e9a93d7dbe73a2727dcad7d52404335",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "073e214450996a968a5ee9f9a1362313506f4acc555ef245d9906c42752099c4",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "e-core200-v3/endpoints/e2/evaluations/E2_200/manifest.json": {
+    "target": "E2_200",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-e2-q0-core200-v3",
+      "step": 200,
+      "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+      "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e2-q0-core200-v3/export_step_200"
+    },
+    "model_identity": "8ee14a4fbbed14557fd34b9aa244ef44544ba118a8a29d7b2e99e9d3ad566031",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "1df83c0529a8a75f8397dc755962e3a20cd1bfc08376cbe131650efcf0c3ce83",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "e-core200-v3/endpoints/e2/evaluations/E2_25/manifest.json": {
+    "target": "E2_25",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-e2-q0-core200-v3",
+      "step": 25,
+      "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+      "weights_manifest_sha256": "67c6707520c5d0cc8f387e184af08bedaf37f42f6de3e2a8ad403add9478ca4c",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e2-q0-core200-v3/export_step_25"
+    },
+    "model_identity": "5eaee4a39d5ae167153ca74b9ad4125866434fa45ee6af5506f5822b4f32820b",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "07f721acbfdca2d75b5e30f314d5f3089a6807efc72fef64f8775dd5586a612e",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "e-core200-v3/endpoints/e2/evaluations/E2_75/manifest.json": {
+    "target": "E2_75",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-e2-q0-core200-v3",
+      "step": 75,
+      "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+      "weights_manifest_sha256": "fe1ebc92c3c699b46c9a18d052be80f7bfab82d37158fab61ef175df540e3e3b",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e2-q0-core200-v3/export_step_75"
+    },
+    "model_identity": "5dcd80f61dd88e0f65233a006fc9461010c7b6e61844a9e0009d2e62b0a30b88",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "69ee3acfc74d7c52825730b7196d2dd4ef35dd546e4bdfe8d78a4d23f3a35c4f",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "e-core200-v3/responder-preparation/endpoints/evaluations/ERQ_0/manifest.json": {
+    "target": "ERQ_0",
+    "model": {
+      "repository": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "path": "/workspace/humanlm-cache/models/Qwen3-8B-rq3-responder-j0-b968826"
+    },
+    "model_identity": "f777cb93aa6c47729d39959c7c598f43787177ea4c6ed238d13e0739fff3eb1a",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response"
+      ],
+      "conditioning": true,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": {
+        "predictor": {
+          "kind": "dimension_routed",
+          "dimensions": {
+            "stance": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "emotion": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            },
+            "belief": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            },
+            "value": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "goal": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "communication": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            }
+          }
+        },
+        "prompt_sha256": "802676cb80bfbdda7388c75a9172c9362fd1faa49c34529998d967ff283ac0cf",
+        "decoding": {
+          "temperature": 0.4,
+          "top_p": 1.0,
+          "top_k": -1,
+          "n": 1,
+          "max_new_tokens": 1024,
+          "seed": 0,
+          "no_repeat_ngram_size": 4
+        },
+        "parser": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c"
+      },
+      "conditioning_bundle_manifest_sha256": "1ec65d95294c3f2a7a4462570ef771ee21ae8f4bf670f357023254a3e8019187",
+      "conditioning_prompt": {
+        "version": "humanlm-explicit-state-guidance-v1",
+        "instructions_sha256": "975ef0d9e0b57c775f80bc344cccec739346b963b13a5c3a494ac91f3e1b4e3e",
+        "placement": "append_to_original_system_prompt",
+        "serialization": "json.ensure_ascii_false.sort_keys_true",
+        "fields": [
+          "belief",
+          "communication",
+          "emotion",
+          "goal",
+          "stance",
+          "value"
+        ],
+        "approval_date": "2026-12-02"
+      }
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 500,
+    "sample_count": 500,
+    "requests_sha256": "0159be6562b04102bf0538957667c0cb005b99ad39585cf44cbea0a5ae00d617",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": "8b96ebeb77c64f5555b23bd4b4dfaca0064dad3c970175717f440143040a1102"
+  },
+  "e-core200-v3/responder-preparation/endpoints/evaluations/ERQ_125/manifest.json": {
+    "target": "ERQ_125",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-responder-q0-core-v3",
+      "step": 125,
+      "source_science_sha256": "54d1ed47b3be1c29d28ba99b875d589b965a44843a297e79b8cdaac42da2a95a",
+      "weights_manifest_sha256": "19a5d118cf99eb70c5987650ac165b5f4459968ac08a4c6a7c91268f0f77dcfe",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/export_step_125"
+    },
+    "model_identity": "ee6a51a0cf937ed779e5e66f45a0f2298415f19da89cfd6a1f878fdf759743ab",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response"
+      ],
+      "conditioning": true,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": {
+        "predictor": {
+          "kind": "dimension_routed",
+          "dimensions": {
+            "stance": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "emotion": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            },
+            "belief": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            },
+            "value": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "goal": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "communication": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            }
+          }
+        },
+        "prompt_sha256": "802676cb80bfbdda7388c75a9172c9362fd1faa49c34529998d967ff283ac0cf",
+        "decoding": {
+          "temperature": 0.4,
+          "top_p": 1.0,
+          "top_k": -1,
+          "n": 1,
+          "max_new_tokens": 1024,
+          "seed": 0,
+          "no_repeat_ngram_size": 4
+        },
+        "parser": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c"
+      },
+      "conditioning_bundle_manifest_sha256": "1ec65d95294c3f2a7a4462570ef771ee21ae8f4bf670f357023254a3e8019187",
+      "conditioning_prompt": {
+        "version": "humanlm-explicit-state-guidance-v1",
+        "instructions_sha256": "975ef0d9e0b57c775f80bc344cccec739346b963b13a5c3a494ac91f3e1b4e3e",
+        "placement": "append_to_original_system_prompt",
+        "serialization": "json.ensure_ascii_false.sort_keys_true",
+        "fields": [
+          "belief",
+          "communication",
+          "emotion",
+          "goal",
+          "stance",
+          "value"
+        ],
+        "approval_date": "2026-12-02"
+      }
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 500,
+    "sample_count": 500,
+    "requests_sha256": "e56e2ac38778e6e120e00e9a982f31a2aa9a1792aec98ac56f3e648a8328c143",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": "8b96ebeb77c64f5555b23bd4b4dfaca0064dad3c970175717f440143040a1102"
+  },
+  "e-core200-v3/responder-preparation/endpoints/evaluations/ERQ_125_D/manifest.json": {
+    "target": "ERQ_125_D",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-responder-q0-core-v3",
+      "step": 125,
+      "source_science_sha256": "54d1ed47b3be1c29d28ba99b875d589b965a44843a297e79b8cdaac42da2a95a",
+      "weights_manifest_sha256": "19a5d118cf99eb70c5987650ac165b5f4459968ac08a4c6a7c91268f0f77dcfe",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/export_step_125"
+    },
+    "model_identity": "ee6a51a0cf937ed779e5e66f45a0f2298415f19da89cfd6a1f878fdf759743ab",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3000,
+    "sample_count": 500,
+    "requests_sha256": "ed6fa3327e6fb2a189d2c3960ba03574f5bc8d16cb509efedafc94ea14cb3b47",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": "8b96ebeb77c64f5555b23bd4b4dfaca0064dad3c970175717f440143040a1102"
+  },
+  "e-core200-v3/responder-preparation/endpoints/evaluations/ERQ_175/manifest.json": {
+    "target": "ERQ_175",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-responder-q0-core-v3",
+      "step": 175,
+      "source_science_sha256": "54d1ed47b3be1c29d28ba99b875d589b965a44843a297e79b8cdaac42da2a95a",
+      "weights_manifest_sha256": "37236fe66858822fbd2f56713a3440f3f8aae241d8ff16c56812a31a552c2c84",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/export_step_175"
+    },
+    "model_identity": "9f1a529161329f48b0f9c9faef158e181c87b7e9cb381e6859d75094edf75ee5",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response"
+      ],
+      "conditioning": true,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": {
+        "predictor": {
+          "kind": "dimension_routed",
+          "dimensions": {
+            "stance": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "emotion": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            },
+            "belief": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            },
+            "value": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "goal": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "communication": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            }
+          }
+        },
+        "prompt_sha256": "802676cb80bfbdda7388c75a9172c9362fd1faa49c34529998d967ff283ac0cf",
+        "decoding": {
+          "temperature": 0.4,
+          "top_p": 1.0,
+          "top_k": -1,
+          "n": 1,
+          "max_new_tokens": 1024,
+          "seed": 0,
+          "no_repeat_ngram_size": 4
+        },
+        "parser": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c"
+      },
+      "conditioning_bundle_manifest_sha256": "1ec65d95294c3f2a7a4462570ef771ee21ae8f4bf670f357023254a3e8019187",
+      "conditioning_prompt": {
+        "version": "humanlm-explicit-state-guidance-v1",
+        "instructions_sha256": "975ef0d9e0b57c775f80bc344cccec739346b963b13a5c3a494ac91f3e1b4e3e",
+        "placement": "append_to_original_system_prompt",
+        "serialization": "json.ensure_ascii_false.sort_keys_true",
+        "fields": [
+          "belief",
+          "communication",
+          "emotion",
+          "goal",
+          "stance",
+          "value"
+        ],
+        "approval_date": "2026-12-02"
+      }
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 500,
+    "sample_count": 500,
+    "requests_sha256": "7e4194e38eb636caf1debd80ee38567ba44bbe7636c3d789ec28156feca0f5b3",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": "8b96ebeb77c64f5555b23bd4b4dfaca0064dad3c970175717f440143040a1102"
+  },
+  "e-core200-v3/responder-preparation/endpoints/evaluations/ERQ_175_D/manifest.json": {
+    "target": "ERQ_175_D",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-responder-q0-core-v3",
+      "step": 175,
+      "source_science_sha256": "54d1ed47b3be1c29d28ba99b875d589b965a44843a297e79b8cdaac42da2a95a",
+      "weights_manifest_sha256": "37236fe66858822fbd2f56713a3440f3f8aae241d8ff16c56812a31a552c2c84",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/export_step_175"
+    },
+    "model_identity": "9f1a529161329f48b0f9c9faef158e181c87b7e9cb381e6859d75094edf75ee5",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3000,
+    "sample_count": 500,
+    "requests_sha256": "5c2e721ac9547910cfb264c364e076f74efce6a8830302935f5ccca3411ef9da",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": "8b96ebeb77c64f5555b23bd4b4dfaca0064dad3c970175717f440143040a1102"
+  },
+  "e-core200-v3/responder-preparation/endpoints/evaluations/ERQ_200/manifest.json": {
+    "target": "ERQ_200",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-responder-q0-core-v3",
+      "step": 200,
+      "source_science_sha256": "54d1ed47b3be1c29d28ba99b875d589b965a44843a297e79b8cdaac42da2a95a",
+      "weights_manifest_sha256": "2200ac0ecfd10c192fe46e881dd286f9cd02d8e506c9aa9d625f343659f7809a",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/export_step_200"
+    },
+    "model_identity": "fb4970302cb7e65fc3e657e5031346dedf0ffa1ed2130755df8b423101e4f700",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response"
+      ],
+      "conditioning": true,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": {
+        "predictor": {
+          "kind": "dimension_routed",
+          "dimensions": {
+            "stance": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "emotion": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            },
+            "belief": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            },
+            "value": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "goal": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "communication": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            }
+          }
+        },
+        "prompt_sha256": "802676cb80bfbdda7388c75a9172c9362fd1faa49c34529998d967ff283ac0cf",
+        "decoding": {
+          "temperature": 0.4,
+          "top_p": 1.0,
+          "top_k": -1,
+          "n": 1,
+          "max_new_tokens": 1024,
+          "seed": 0,
+          "no_repeat_ngram_size": 4
+        },
+        "parser": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c"
+      },
+      "conditioning_bundle_manifest_sha256": "1ec65d95294c3f2a7a4462570ef771ee21ae8f4bf670f357023254a3e8019187",
+      "conditioning_prompt": {
+        "version": "humanlm-explicit-state-guidance-v1",
+        "instructions_sha256": "975ef0d9e0b57c775f80bc344cccec739346b963b13a5c3a494ac91f3e1b4e3e",
+        "placement": "append_to_original_system_prompt",
+        "serialization": "json.ensure_ascii_false.sort_keys_true",
+        "fields": [
+          "belief",
+          "communication",
+          "emotion",
+          "goal",
+          "stance",
+          "value"
+        ],
+        "approval_date": "2026-12-02"
+      }
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 500,
+    "sample_count": 500,
+    "requests_sha256": "4ceb81ae62e500a8e4bd3adfe4394b0dc8799ecca2d205fdf1b257656e1d1fa6",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": "8b96ebeb77c64f5555b23bd4b4dfaca0064dad3c970175717f440143040a1102"
+  },
+  "e-core200-v3/responder-preparation/endpoints/evaluations/ERQ_200_D/manifest.json": {
+    "target": "ERQ_200_D",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-responder-q0-core-v3",
+      "step": 200,
+      "source_science_sha256": "54d1ed47b3be1c29d28ba99b875d589b965a44843a297e79b8cdaac42da2a95a",
+      "weights_manifest_sha256": "2200ac0ecfd10c192fe46e881dd286f9cd02d8e506c9aa9d625f343659f7809a",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/export_step_200"
+    },
+    "model_identity": "fb4970302cb7e65fc3e657e5031346dedf0ffa1ed2130755df8b423101e4f700",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3000,
+    "sample_count": 500,
+    "requests_sha256": "34b526334e58db9f0414e888d33dccdc7566092ecd857a2820b674e092ba5b60",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": "8b96ebeb77c64f5555b23bd4b4dfaca0064dad3c970175717f440143040a1102"
+  },
+  "e-core200-v3/responder-preparation/endpoints/evaluations/ERQ_25/manifest.json": {
+    "target": "ERQ_25",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-responder-q0-core-v3",
+      "step": 25,
+      "source_science_sha256": "54d1ed47b3be1c29d28ba99b875d589b965a44843a297e79b8cdaac42da2a95a",
+      "weights_manifest_sha256": "512fb3b46608b048072671a943acce400fb89460ca3be2db06c160132f9b06b0",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/export_step_25"
+    },
+    "model_identity": "64a0293a1926b1e4d774fdce625d5a708ae4ae6ff6e2e5812d6d5ae7a1320e98",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response"
+      ],
+      "conditioning": true,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": {
+        "predictor": {
+          "kind": "dimension_routed",
+          "dimensions": {
+            "stance": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "emotion": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            },
+            "belief": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            },
+            "value": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "goal": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "communication": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            }
+          }
+        },
+        "prompt_sha256": "802676cb80bfbdda7388c75a9172c9362fd1faa49c34529998d967ff283ac0cf",
+        "decoding": {
+          "temperature": 0.4,
+          "top_p": 1.0,
+          "top_k": -1,
+          "n": 1,
+          "max_new_tokens": 1024,
+          "seed": 0,
+          "no_repeat_ngram_size": 4
+        },
+        "parser": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c"
+      },
+      "conditioning_bundle_manifest_sha256": "1ec65d95294c3f2a7a4462570ef771ee21ae8f4bf670f357023254a3e8019187",
+      "conditioning_prompt": {
+        "version": "humanlm-explicit-state-guidance-v1",
+        "instructions_sha256": "975ef0d9e0b57c775f80bc344cccec739346b963b13a5c3a494ac91f3e1b4e3e",
+        "placement": "append_to_original_system_prompt",
+        "serialization": "json.ensure_ascii_false.sort_keys_true",
+        "fields": [
+          "belief",
+          "communication",
+          "emotion",
+          "goal",
+          "stance",
+          "value"
+        ],
+        "approval_date": "2026-12-02"
+      }
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 500,
+    "sample_count": 500,
+    "requests_sha256": "0f8fc0938654199849a88fa1d8b76887b96e781732da05e5ad0d64f13703db82",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": "8b96ebeb77c64f5555b23bd4b4dfaca0064dad3c970175717f440143040a1102"
+  },
+  "e-core200-v3/responder-preparation/endpoints/evaluations/ERQ_25_D/manifest.json": {
+    "target": "ERQ_25_D",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-responder-q0-core-v3",
+      "step": 25,
+      "source_science_sha256": "54d1ed47b3be1c29d28ba99b875d589b965a44843a297e79b8cdaac42da2a95a",
+      "weights_manifest_sha256": "512fb3b46608b048072671a943acce400fb89460ca3be2db06c160132f9b06b0",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/export_step_25"
+    },
+    "model_identity": "64a0293a1926b1e4d774fdce625d5a708ae4ae6ff6e2e5812d6d5ae7a1320e98",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3000,
+    "sample_count": 500,
+    "requests_sha256": "7ce74e4993992aa97c57482e558fd6062113e9681ff12d76aa1d2a2945165fea",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": "8b96ebeb77c64f5555b23bd4b4dfaca0064dad3c970175717f440143040a1102"
+  },
+  "e-core200-v3/responder-preparation/endpoints/evaluations/ERQ_75/manifest.json": {
+    "target": "ERQ_75",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-responder-q0-core-v3",
+      "step": 75,
+      "source_science_sha256": "54d1ed47b3be1c29d28ba99b875d589b965a44843a297e79b8cdaac42da2a95a",
+      "weights_manifest_sha256": "30c2fee3e9e7b13f3ed77507130061308748fa9647b37e65369b079a0b21ef8d",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/export_step_75"
+    },
+    "model_identity": "c4109e0e7dfbb2107f39a13f18ea151285bdb44a89ca22e98ee05fd6af44c133",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response"
+      ],
+      "conditioning": true,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": {
+        "predictor": {
+          "kind": "dimension_routed",
+          "dimensions": {
+            "stance": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "emotion": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            },
+            "belief": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            },
+            "value": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "goal": {
+              "kind": "training_export",
+              "run_id": "rq3-e1-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "d5017c95426e1d8203677255f63e2fe91be89d9075623fad47debde871fe8ae2",
+              "weights_manifest_sha256": "60dd5672e3b6b314d577fc469c92c9d8faa7e898e17f2d2ce9ade42f6212d0b2"
+            },
+            "communication": {
+              "kind": "training_export",
+              "run_id": "rq3-e2-q0-core200-v3",
+              "step": 200,
+              "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+              "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71"
+            }
+          }
+        },
+        "prompt_sha256": "802676cb80bfbdda7388c75a9172c9362fd1faa49c34529998d967ff283ac0cf",
+        "decoding": {
+          "temperature": 0.4,
+          "top_p": 1.0,
+          "top_k": -1,
+          "n": 1,
+          "max_new_tokens": 1024,
+          "seed": 0,
+          "no_repeat_ngram_size": 4
+        },
+        "parser": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c"
+      },
+      "conditioning_bundle_manifest_sha256": "1ec65d95294c3f2a7a4462570ef771ee21ae8f4bf670f357023254a3e8019187",
+      "conditioning_prompt": {
+        "version": "humanlm-explicit-state-guidance-v1",
+        "instructions_sha256": "975ef0d9e0b57c775f80bc344cccec739346b963b13a5c3a494ac91f3e1b4e3e",
+        "placement": "append_to_original_system_prompt",
+        "serialization": "json.ensure_ascii_false.sort_keys_true",
+        "fields": [
+          "belief",
+          "communication",
+          "emotion",
+          "goal",
+          "stance",
+          "value"
+        ],
+        "approval_date": "2026-12-02"
+      }
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 500,
+    "sample_count": 500,
+    "requests_sha256": "b6e487b197f12c0ee25c28c8338db193962bd7596c65199e0661c0df9c38c0c3",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": "8b96ebeb77c64f5555b23bd4b4dfaca0064dad3c970175717f440143040a1102"
+  },
+  "e-core200-v3/responder-preparation/endpoints/evaluations/ERQ_75_D/manifest.json": {
+    "target": "ERQ_75_D",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq3-responder-q0-core-v3",
+      "step": 75,
+      "source_science_sha256": "54d1ed47b3be1c29d28ba99b875d589b965a44843a297e79b8cdaac42da2a95a",
+      "weights_manifest_sha256": "30c2fee3e9e7b13f3ed77507130061308748fa9647b37e65369b079a0b21ef8d",
+      "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/export_step_75"
+    },
+    "model_identity": "c4109e0e7dfbb2107f39a13f18ea151285bdb44a89ca22e98ee05fd6af44c133",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3000,
+    "sample_count": 500,
+    "requests_sha256": "c2970cc61c37ac384b62366a2e4dd2b94ef04342fd3eaaab13b07f65c2c01a40",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": "8b96ebeb77c64f5555b23bd4b4dfaca0064dad3c970175717f440143040a1102"
+  }
+}

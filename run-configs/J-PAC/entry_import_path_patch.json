@@ -1,0 +1,7 @@
+{
+  "time": 1796510137.6472106,
+  "path": "/workspace/cs329h-j-pac7-v1/research/experiments/rq4/j_pac7/entry.py",
+  "before_sha256": "693811f0e80846ec88a63eb4cce99da8202fca4fdd4fc8e4b9c308497dceda09",
+  "after_sha256": "7a75c67e4909709fff7ea97aa00b57c838e2c3efd583659d0c2cdfd435af8c8f",
+  "scope": "CLI import path only; trainer process, src/runtime/scientific configuration unchanged"
+}

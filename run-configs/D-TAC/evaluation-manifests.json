@@ -1,0 +1,347 @@
+{
+  "d-tac-20261204/endpoints/evaluations/TAC_0/manifest.json": {
+    "target": "Jorig0",
+    "model": {
+      "repository": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "path": "/workspace/humanlm-cache/models/Qwen3-8B-jorig-20261204-v1"
+    },
+    "model_identity": "f7e08ea690e49902f07a0f42ed74ebeac0c81e7cedff2a93894cbb6a9f31d39d",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "0f20b623ce91186b93c4c982412a3d229fc9afcc24da350bf2716e03f8383a5b",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "d-tac-20261204/endpoints/evaluations/TAC_125/manifest.json": {
+    "target": "TAC_125",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq4-tac-q-native-v1",
+      "step": 125,
+      "source_science_sha256": "10582eb5f0079a6bf07c2e72cea38417651fd9898576a7af869b02c517f132ee",
+      "weights_manifest_sha256": "1aeb0f12d015000a5d395ddcae0aa9941d3bb485f56085e1407153a0b8623f26",
+      "path": "/workspace/humanlm-cache/research/rq4-tac-v1/runs/rq4-tac-q-native-v1/export_step_125"
+    },
+    "model_identity": "b18da287347e4ffe9dd6ec3bdff03c7a618ebf348fd0947e11a476eb2716aa93",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "dd7f877cc5a16174e09d5894d61e1d61e88be9fea7bb979d0ca1ba2a0ff43528",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "d-tac-20261204/endpoints/evaluations/TAC_175/manifest.json": {
+    "target": "TAC_175",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq4-tac-q-native-v1",
+      "step": 175,
+      "source_science_sha256": "10582eb5f0079a6bf07c2e72cea38417651fd9898576a7af869b02c517f132ee",
+      "weights_manifest_sha256": "8a7d1ce7105e84d0cc31685856f799634d8ca4f2e4c5133455c06084eaccc089",
+      "path": "/workspace/humanlm-cache/research/rq4-tac-v1/runs/rq4-tac-q-native-v1/export_step_175"
+    },
+    "model_identity": "1b5bb61693713692d23de79e132d78c8acc50dedf92116fc693d939caf211981",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "d8d2243b6b4a6994f3f509cef3d722fa24fefa4e06f78025e6b9ff93775e0909",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "d-tac-20261204/endpoints/evaluations/TAC_200/manifest.json": {
+    "target": "TAC_200",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq4-tac-q-native-v1",
+      "step": 200,
+      "source_science_sha256": "10582eb5f0079a6bf07c2e72cea38417651fd9898576a7af869b02c517f132ee",
+      "weights_manifest_sha256": "b5bb13fe4af115564d0aacfe871d407dd9c25cb81e9dba391eead0f4bb2335d5",
+      "path": "/workspace/humanlm-cache/research/rq4-tac-v1/runs/rq4-tac-q-native-v1/export_step_200"
+    },
+    "model_identity": "4be12404968ed89dea61e3a90cbfd760edd983a2be7d9d091fc410b5465a3381",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "8c4fa58f90006a5774336614fd038e248360d74bc33bab558cf0ad2d75adcc9b",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "d-tac-20261204/endpoints/evaluations/TAC_25/manifest.json": {
+    "target": "TAC_25",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq4-tac-q-native-v1",
+      "step": 25,
+      "source_science_sha256": "10582eb5f0079a6bf07c2e72cea38417651fd9898576a7af869b02c517f132ee",
+      "weights_manifest_sha256": "b44f03b4859f6bebea62ab64a3245306ee38e529512e71ce30db0c275746f729",
+      "path": "/workspace/humanlm-cache/research/rq4-tac-v1/runs/rq4-tac-q-native-v1/export_step_25"
+    },
+    "model_identity": "5a1da9740addcedf6e21318c8fc43281418a89cb18d16695aac342ebb702b8c0",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "dd77db1e98b6517c41428538699d94afb8c8104e7f85ac3bfb43af2b4ddb7450",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  },
+  "d-tac-20261204/endpoints/evaluations/TAC_75/manifest.json": {
+    "target": "TAC_75",
+    "model": {
+      "kind": "training_export",
+      "run_id": "rq4-tac-q-native-v1",
+      "step": 75,
+      "source_science_sha256": "10582eb5f0079a6bf07c2e72cea38417651fd9898576a7af869b02c517f132ee",
+      "weights_manifest_sha256": "137313ca5cf019b7d0236d11c7a40b86ecddb23db0fc92955b1b246614729323",
+      "path": "/workspace/humanlm-cache/research/rq4-tac-v1/runs/rq4-tac-q-native-v1/export_step_75"
+    },
+    "model_identity": "cf6fd365ffe0730a98303d1297a412fa4155ce85f80930b7d71a93a3538a6895",
+    "protocol": {
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "split": "validation",
+      "tasks": [
+        "response",
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "conditioning_cache_protocol": null,
+      "conditioning_bundle_manifest_sha256": null
+    },
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "request_count": 3500,
+    "sample_count": 500,
+    "requests_sha256": "721a07b34c60102659bdac5a733ecfc832b2a6589513e0d72afbf981e96b5dfc",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "panel_source_count": 500,
+    "input_eligibility_sha256": null
+  }
+}

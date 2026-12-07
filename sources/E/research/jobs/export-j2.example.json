@@ -1,0 +1,7 @@
+{
+  "project_root": "/workspace/cs329h-research",
+  "config_file": "/workspace/cs329h-research/research/configs/J-fix.json",
+  "bindings_file": "/workspace/cs329h-research/research/bindings/slot-a.example.json",
+  "step": 2,
+  "output": "/workspace/humanlm-cache/research/runs/research-j-fix/export_step_2"
+}

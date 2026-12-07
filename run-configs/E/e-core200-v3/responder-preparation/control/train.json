@@ -1,0 +1,9 @@
+{
+  "project_root": "/workspace/cs329h-rq3",
+  "recipe": "/workspace/cs329h-rq3/runtime/recipe/humanlm",
+  "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+  "identity_fix": false,
+  "config_file": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/frozen/config-stop-200.json",
+  "bindings_file": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/frozen/bindings.json",
+  "asset_receipt": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/preflight.json"
+}

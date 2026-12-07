@@ -1,0 +1,14 @@
+{
+  "time": 1796512064.6439466,
+  "failure": "Reused evaluation target skipped prepare_eval setup; fresh process defaulted to identity_fix=True",
+  "fix": "CLI explicitly initializes declared J-orig identity_fix=False before launch import",
+  "entry_before_sha256": "7a75c67e4909709fff7ea97aa00b57c838e2c3efd583659d0c2cdfd435af8c8f",
+  "entry_after_sha256": "4226570fd56dfb933fb3bcd2673da8dadf48ee44a0f9a24d297e701af1725cb0",
+  "scientific_src_runtime_unchanged": true,
+  "training_restarted": false,
+  "generation_rerun": false,
+  "new_GPU_calls_for_fix": 0,
+  "budget_clock_reset": false,
+  "previous_watcher_pid": 692594,
+  "new_watcher_pid": 702639
+}

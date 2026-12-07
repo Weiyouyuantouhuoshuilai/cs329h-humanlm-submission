@@ -1,0 +1,38 @@
+{
+  "offline_only": true,
+  "cpu_tests_passed": 26,
+  "new_model_calls": 0,
+  "new_Judge_calls": 0,
+  "new_GPU_calls": 0,
+  "scientific_source_equal_to_weekend_v8": {
+    "recipe/humanlm/humanlm_agent_loop.py": true,
+    "recipe/humanlm/state_dataset.py": true,
+    "verl/workers/actor/dp_actor.py": true,
+    "verl/trainer/ppo/core_algos.py": true
+  },
+  "actual_new_pod_gpu_acceptance": "not_run",
+  "run_budget_approved": false,
+  "test_results": [
+    {
+      "pattern": "test_rq3.py",
+      "returncode": 0,
+      "report": "----------------------------------------------------------------------\nRan 23 tests in 5.822s\n\nOK\n"
+    },
+    {
+      "pattern": "test_e_core200.py",
+      "returncode": 0,
+      "report": "----------------------------------------------------------------------\nRan 3 tests in 0.028s\n\nOK\n"
+    }
+  ],
+  "source_sha256": {
+    "src/humanlm_project/rq3/core200.py": "9b0d46caf130f747d3325269113e71e4fb104a38102824df18d34f3812d92066",
+    "src/humanlm_project/rq3/config.py": "4275f611b10e2ee559ac6d504ff74bcfe9ed091df0048506d2a6f8f3ae765870",
+    "src/humanlm_project/rq3/jobs.py": "7009c1f3adf3e17f4f29ec6a2827f1654000e48819820afbe63fd50f48a87cc8",
+    "src/humanlm_project/rq3/analysis.py": "02ebd29664df26eb0490523eafaf8f64543ffcdcd237a48b8ba1fbf7f6915018",
+    "scripts/watch_e_core.py": "644e6e566cfe1f43e2accfa6acc3d411c5c7b1d90a48ec12111697bea8292928",
+    "scripts/analyze_e_endpoints.py": "5a1f2dc9cac7d1c94a5137651e6f0894e4acc602d6f73e62b930566ec3d5b80e",
+    "scripts/jcn_common.py": "ac24a9258212b03b77a96367113f7523fd7a2ba55b2ba869c5aa92d463339918",
+    "scripts/checkpoint_export_protection.py": "87bbfe580208ff4037f16a00f096e9391b4f15b2e23ba9c154a7c7c49ca0c0f6",
+    "configs/training_judges.json": "24ca5583615660a33fd95ea6e1fdd67a7f3ebb747157543a3975a509966ace1e"
+  }
+}

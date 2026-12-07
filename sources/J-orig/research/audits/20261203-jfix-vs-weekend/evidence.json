@@ -1,0 +1,368 @@
+{
+  "scope": "Local archived files and frozen source; not a new live Pod inspection",
+  "old_actual_resolved_config": {
+    "path": "/home/ruich/workspace/repos/cs329h-runpod/artifacts/runpod-bootstrap/resolved_config.json",
+    "sha256": "0c2e80d8db7361e0b7984eaf82dc0139811107bf4fc36bb0ce0bfdc00c688276"
+  },
+  "new_saved_resolved_config": {
+    "path": "/home/ruich/workspace/repos/cs329h-research/research/closed_jcn_20261203/control/J-fix.resolved.json",
+    "sha256": "42092002408f7c613fd146b5271784c960105b898b2534842acabf9734779122"
+  },
+  "resolved_difference_count": 26,
+  "resolved_differences": [
+    {
+      "key": "actor_rollout_ref.actor.optim.lr_warmup_steps",
+      "weekend": -1,
+      "Jfix": 0
+    },
+    {
+      "key": "actor_rollout_ref.model.path",
+      "weekend": "/workspace/humanlm-cache/models/qwen3-8b",
+      "Jfix": "/workspace/humanlm-cache/models/Qwen3-8B"
+    },
+    {
+      "key": "actor_rollout_ref.rollout.prometheus.served_model_name",
+      "weekend": "/workspace/humanlm-cache/models/qwen3-8b",
+      "Jfix": "/workspace/humanlm-cache/models/Qwen3-8B"
+    },
+    {
+      "key": "critic.model.tokenizer_path",
+      "weekend": "/workspace/humanlm-cache/models/qwen3-8b",
+      "Jfix": "/workspace/humanlm-cache/models/Qwen3-8B"
+    },
+    {
+      "key": "data.cache_dir",
+      "weekend": "/workspace/humanlm-cache/verl_cache",
+      "Jfix": "/workspace/humanlm-cache/research/verl_cache"
+    },
+    {
+      "key": "data.custom_cls.name",
+      "weekend": "StateDataset",
+      "Jfix": "ResearchStateDataset"
+    },
+    {
+      "key": "data.custom_cls.path",
+      "weekend": "./recipe/humanlm/state_dataset.py",
+      "Jfix": "/workspace/cs329h-research-closed-dpsync-20261203/src/humanlm_project/research_dataset.py"
+    },
+    {
+      "key": "data.research.active_tasks",
+      "weekend": "<ABSENT>",
+      "Jfix": [
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication",
+        "response"
+      ]
+    },
+    {
+      "key": "data.research.conditioning",
+      "weekend": "<ABSENT>",
+      "Jfix": false
+    },
+    {
+      "key": "data.train_files",
+      "weekend": "/workspace/humanlm-cache/data/opinion-50p/train.parquet",
+      "Jfix": "/workspace/humanlm-cache/research/data/jfix-20261203/train.parquet"
+    },
+    {
+      "key": "data.val_files",
+      "weekend": "/workspace/humanlm-cache/data/opinion-50p/validation500.parquet",
+      "Jfix": "/workspace/humanlm-cache/research/data/jfix-20261203/validation100.parquet"
+    },
+    {
+      "key": "data.val_size",
+      "weekend": 500,
+      "Jfix": 100
+    },
+    {
+      "key": "ray_kwargs.ray_init.address",
+      "weekend": "<ABSENT>",
+      "Jfix": "127.0.0.1:16379"
+    },
+    {
+      "key": "reward_model.reward_kwargs.val_metrics.response.state_reward_on_response.kwargs.config_path",
+      "weekend": "./recipe/humanlm/state_config/sebvgc.json",
+      "Jfix": "<ABSENT>"
+    },
+    {
+      "key": "reward_model.reward_kwargs.val_metrics.response.state_reward_on_response.kwargs.model",
+      "weekend": "anthropic/claude-haiku-4-5",
+      "Jfix": "<ABSENT>"
+    },
+    {
+      "key": "reward_model.reward_kwargs.val_metrics.response.state_reward_on_response.kwargs.temperature",
+      "weekend": 0,
+      "Jfix": "<ABSENT>"
+    },
+    {
+      "key": "reward_model.reward_kwargs.val_metrics.response.state_reward_on_response.weight",
+      "weekend": 0.0,
+      "Jfix": "<ABSENT>"
+    },
+    {
+      "key": "trainer.checkpoint_steps",
+      "weekend": [
+        25,
+        75,
+        125,
+        175,
+        200,
+        225,
+        276
+      ],
+      "Jfix": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "key": "trainer.default_local_dir",
+      "weekend": "/workspace/humanlm-cache/runs/opinion-joint-276-runpod-20261128",
+      "Jfix": "/workspace/humanlm-cache/research/runs/closed-jfix276-20261203-v1"
+    },
+    {
+      "key": "trainer.evaluation_steps",
+      "weekend": [],
+      "Jfix": "<ABSENT>"
+    },
+    {
+      "key": "trainer.experiment_name",
+      "weekend": "opinion-joint-276-runpod-20261128",
+      "Jfix": "closed-jfix276-20261203-v1"
+    },
+    {
+      "key": "trainer.max_actor_ckpt_to_keep",
+      "weekend": null,
+      "Jfix": 1
+    },
+    {
+      "key": "trainer.n_gpus_per_node",
+      "weekend": 8,
+      "Jfix": 4
+    },
+    {
+      "key": "trainer.resume_from_path",
+      "weekend": "/workspace/humanlm-cache/runs/opinion-joint-276-runpod-20261128/global_step_2",
+      "Jfix": ""
+    },
+    {
+      "key": "trainer.resume_mode",
+      "weekend": "resume_path",
+      "Jfix": "disable"
+    },
+    {
+      "key": "trainer.validation_data_dir",
+      "weekend": "/workspace/humanlm-cache/runs/opinion-joint-276-runpod-20261128/validation",
+      "Jfix": null
+    }
+  ],
+  "algorithm_config_equal": true,
+  "training_reward_config_equal": true,
+  "overlay_file_comparisons": [
+    {
+      "path": "recipe/humanlm/humanlm_agent_loop.py",
+      "old_present": true,
+      "new_sha256": "c96465f01bab23556c7e43ffee8d1a66a3c94e4ec85d29a414153da5c2886355",
+      "old_sha256": "c6e4dbc7aa8befd7978aaa15c8211688f4c66096f8d425abbbde043d59256ae0",
+      "equal": false
+    },
+    {
+      "path": "recipe/humanlm/metrics/state_reward.py",
+      "old_present": true,
+      "new_sha256": "992f74434ad9f65550f417e6d66751ce54ef80a1429269ee8d1ff648f9f84a46",
+      "old_sha256": "992f74434ad9f65550f417e6d66751ce54ef80a1429269ee8d1ff648f9f84a46",
+      "equal": true
+    },
+    {
+      "path": "recipe/humanlm/reward_function.py",
+      "old_present": true,
+      "new_sha256": "d2bbfe26b708de51f0521d68d51d41da68b29ecb66e38b40f6a6b58dd63252a6",
+      "old_sha256": "8ca528a7afdd8d4a25cde12648cb47c46df834633e1dc19bfc5d2f0d73eac0c8",
+      "equal": false
+    },
+    {
+      "path": "recipe/humanlm/train_rl_humanlm.sh",
+      "old_present": true,
+      "new_sha256": "8ede1ff4cb08e6b8e47c3978c012792e2405a47032da877c85c6b95b25ce5b1c",
+      "old_sha256": "8ede1ff4cb08e6b8e47c3978c012792e2405a47032da877c85c6b95b25ce5b1c",
+      "equal": true
+    },
+    {
+      "path": "verl/trainer/main_ppo.py",
+      "old_present": true,
+      "new_sha256": "51b230464eaedc45ad9e23e736533bba8ef9df4554297ca9256d319280f7c1af",
+      "old_sha256": "51b230464eaedc45ad9e23e736533bba8ef9df4554297ca9256d319280f7c1af",
+      "equal": true
+    },
+    {
+      "path": "verl/trainer/ppo/ray_trainer.py",
+      "old_present": true,
+      "new_sha256": "96e27b8ddf35a80ebc7e05ac71f0e29fd0d6c62d3ed062ed2a6a95fedf9b37d7",
+      "old_sha256": "939e99cf8141a5283c762a925c437aae9a38f3a2dec7f82cfd6fac6ab1664bc4",
+      "equal": false
+    },
+    {
+      "path": "verl/utils/tracking.py",
+      "old_present": true,
+      "new_sha256": "07a3a02a3c7ebc8599d7aa7b8573a8fc88818479beec67f77e3d34d0e2ddd50c",
+      "old_sha256": "2e41d41cfd911a35bd8cb3e009a422521c4a206aaf119520d6b4883bf25b739f",
+      "equal": false
+    },
+    {
+      "path": "verl/workers/actor/dp_actor.py",
+      "old_present": true,
+      "new_sha256": "524a1755fc85eea4e95dcb46f66204a8d7382e4e8ab85bfe846acd0cacb2bdfe",
+      "old_sha256": "1a7d0d5551d5422b61068868062b013c968fc28ce605e9240708a13e3e625793",
+      "equal": false
+    },
+    {
+      "path": "verl/workers/config/model.py",
+      "old_present": true,
+      "new_sha256": "0b534c00d759b5276fc0b4eed2795daa728c8f3a3db90bc54ae6a253f0912e64",
+      "old_sha256": "0b534c00d759b5276fc0b4eed2795daa728c8f3a3db90bc54ae6a253f0912e64",
+      "equal": true
+    },
+    {
+      "path": "verl/workers/fsdp_workers.py",
+      "old_present": true,
+      "new_sha256": "9795cf6721ee6df212db1128ce0f0832d13d71356463f605e38138985cb97552",
+      "old_sha256": "9795cf6721ee6df212db1128ce0f0832d13d71356463f605e38138985cb97552",
+      "equal": true
+    }
+  ],
+  "changed_overlay_files": [
+    "recipe/humanlm/humanlm_agent_loop.py",
+    "recipe/humanlm/reward_function.py",
+    "verl/trainer/ppo/ray_trainer.py",
+    "verl/utils/tracking.py",
+    "verl/workers/actor/dp_actor.py"
+  ],
+  "asset_comparisons": [
+    {
+      "path": "assets/state_reward.txt",
+      "old_sha256": "3fee955e3ac240cfd115805b0891e2b569f4c251b295f9f17441cafe5bf83967",
+      "new_sha256": "3fee955e3ac240cfd115805b0891e2b569f4c251b295f9f17441cafe5bf83967",
+      "equal": true
+    },
+    {
+      "path": "assets/state_reward_on_response.txt",
+      "old_sha256": "e0c43975a62de137d021cbfa901a903f08cab845e37ddb7c786be27400fc7266",
+      "new_sha256": "e0c43975a62de137d021cbfa901a903f08cab845e37ddb7c786be27400fc7266",
+      "equal": true
+    },
+    {
+      "path": "assets/sebvgcr.json",
+      "old_sha256": "3ecec5d87208aea86f065e43ceef908442380a0a478eee76c326d9d4d69449db",
+      "new_sha256": "3ecec5d87208aea86f065e43ceef908442380a0a478eee76c326d9d4d69449db",
+      "equal": true
+    },
+    {
+      "path": "official_persona.py",
+      "old_sha256": "1e04fb197780d193a7071a27e9a8b05c5fc367a1950aa7bd4c86142c49c3f5db",
+      "new_sha256": "1e04fb197780d193a7071a27e9a8b05c5fc367a1950aa7bd4c86142c49c3f5db",
+      "equal": true
+    }
+  ],
+  "function_ast_equality": {
+    "group_prompt": true,
+    "parse_group": true,
+    "_official_metric_call": true
+  },
+  "old_training_request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "SAME LOCAL DIAGNOSTIC INPUT; NO API REQUEST"
+      }
+    ],
+    "max_tokens": 4096,
+    "stream": false,
+    "transforms": [],
+    "provider": {
+      "only": [
+        "OpenAI"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "max_price": {
+        "prompt": 0.25,
+        "completion": 2
+      }
+    },
+    "reasoning": {
+      "effort": "medium"
+    }
+  },
+  "new_training_request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "SAME LOCAL DIAGNOSTIC INPUT; NO API REQUEST"
+      }
+    ],
+    "max_tokens": 4096,
+    "stream": false,
+    "transforms": [],
+    "provider": {
+      "only": [
+        "openai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "max_price": {
+        "prompt": 0.25,
+        "completion": 2
+      }
+    },
+    "reasoning": {
+      "effort": "medium"
+    }
+  },
+  "request_equal_except_provider_selector_case": true,
+  "normalized_fit_diff_lines": 14,
+  "runtime_handoff_at28": {
+    "unix_time": 1796324007.960309,
+    "step": 28,
+    "from_identity": {
+      "science_sha256": "c9fdf9f3a57226e0126002e091075a38c70e4ae2a9c2b7a89a0e3cf44baf3fea",
+      "runtime_sha256": "39a5bfeab8357b0b817c2bdad3564dda3f9f9e2e4e57503459357b337a719bc0",
+      "world_size": 4
+    },
+    "to_identity": {
+      "science_sha256": "c9fdf9f3a57226e0126002e091075a38c70e4ae2a9c2b7a89a0e3cf44baf3fea",
+      "runtime_sha256": "5cf4515b296f3c28ff501e3878606e36b856a5048168c20f5621993322406431",
+      "world_size": 4
+    },
+    "runtime_patch": {
+      "scope": "validated TP1/SP1 pure FSDP data parallel workers",
+      "before_sha256": "1a7d0d5551d5422b61068868062b013c968fc28ce605e9240708a13e3e625793",
+      "after_sha256": "524a1755fc85eea4e95dcb46f66204a8d7382e4e8ab85bfe846acd0cacb2bdfe",
+      "changed_calls": 2,
+      "batch_group_lr_reward_unchanged": true
+    },
+    "checkpoint_created_under_original_runtime": true,
+    "same_models_optimizer_RNG_dataloader": true,
+    "source_checkpoint_receipt": "/workspace/humanlm-cache/research/runs/closed-jfix276-20261203-v1/latest_recovery_receipt.json",
+    "no_checkpoint_bytes_rewritten": true
+  },
+  "remaining_unknowns": [
+    "Actual new training-row IDs/order and exact old-vs-new mapped rows: new Pod manifest not mirrored locally.",
+    "Original fresh-model tensor identity versus current fresh-model tensor identity: revisions match in settings, local weights deliberately absent.",
+    "Exact stochastic trajectory/RNG continuity across all restarts is not established by matching settings.",
+    "Exact historical endpoint input identities and actual Judge return distribution are not proved by static source matching.",
+    "Final J227/N7 recovery receipt hashes and shutdown status were not copied locally before user chose to stop Pod.",
+    "No single cause of the J177 regression has been established."
+  ],
+  "new_model_calls": 0,
+  "new_Judge_calls": 0,
+  "Pod_calls": 0,
+  "training_configs_modified": false
+}

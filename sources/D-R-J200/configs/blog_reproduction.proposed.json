@@ -1,0 +1,51 @@
+{
+  "run_id": "blog-opinion-four-gpu-20261128",
+  "status": "four_gpu_selected_budget_pending",
+  "dataset_candidate": "opinion-50p",
+  "seed": 0,
+  "gpu_type": "A100-80GB",
+  "gpu_count": 4,
+  "initial_model": "Qwen/Qwen3-8B",
+  "initial_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "initial_model_local": "/cache/models/qwen3-8b",
+  "schedule_horizon_steps": 276,
+  "execution_stop_step": 225,
+  "timeout_seconds": 28800,
+  "api_cap_usd": 100,
+  "max_remote_invocations": 8,
+  "methodology_pending": [
+    "Independent public-recipe reproduction: exact author init revision/subset/selection criterion remain unresolved",
+    "Author confirms complete Opinion run276steps and released checkpoint175; this Blog proposal covers public figure window through225 only",
+    "Constant scheduler/warmup0 follows public recipe; author resolved LR scheduler not separately published",
+    "Paid formal training requires separate blog-reproduction authorization"
+  ],
+  "budget_request": {
+    "total_cap_usd": 225,
+    "gpu_max_seconds": 34200,
+    "gpu_upper_usd": 95,
+    "api_usd": 100,
+    "cpu_ram_build_usd": 15,
+    "storage_usd": 8,
+    "safety_usd": 7
+  },
+  "authorization_file": "configs/blog_reproduction.authorization.json",
+  "retention_policy": "Keep six verified inference exports at25/75/125/175/200/225 and latest2 complete resumable states. Never prune a comparison state before its export is verified. Incremental storage budget covers7days.",
+  "startup_failure_reserved_gpu_seconds": 0,
+  "authorization_scope": "blog-reproduction",
+  "runtime_overlay": "artifacts/training-bootstrap/runtime-v7",
+  "validation_filename": "validation500.parquet",
+  "validation_size": 500,
+  "comparison_steps": [
+    25,
+    75,
+    125,
+    175,
+    200,
+    225
+  ],
+  "preflight_dir": "artifacts/blog-bootstrap",
+  "max_actor_ckpt_to_keep": null,
+  "storage_retention_days": 7,
+  "author_full_training_steps": 276,
+  "author_full_run_source": "https://github.com/zou-group/humanlm/issues/1#issuecomment-4306103521"
+}

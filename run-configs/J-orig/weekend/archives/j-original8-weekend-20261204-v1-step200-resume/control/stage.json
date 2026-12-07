@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "scope": "humanlm-research-stage",
+  "stage_id": "j_original8_20261204",
+  "approved": true,
+  "total_cap_usd": 200.0,
+  "started_unix": 1796382712.8037012,
+  "deadline_unix": 1796411512.8037012,
+  "max_api_requests": 60000,
+  "pod_lease_excluded_from_cap": true,
+  "storage_ceiling_usd": 2.0,
+  "ledger_path": "/workspace/humanlm-cache/research/weekend/shared/j_original8_20261204_total_budget.json",
+  "rate_state_path": "/workspace/humanlm-cache/research/weekend-original/shared/j_original8_api_rate.json",
+  "modal_volume_name": "cs329h-humanlm-training",
+  "evaluation_rpm": 600,
+  "actions": {
+    "train/j-original8-weekend-20261204-v1": "b0bef5b22742e733d03e92911a36576ea74e0083c839ee2535cb63f6bd7d29de",
+    "preflight/j-original8-weekend-20261204-v1": "b0bef5b22742e733d03e92911a36576ea74e0083c839ee2535cb63f6bd7d29de",
+    "export/j-original8-weekend-20261204-v1": "b0bef5b22742e733d03e92911a36576ea74e0083c839ee2535cb63f6bd7d29de",
+    "eval/Jorig0": "5e6d52ecbc0af7baf6aacd7ae8f25956754d80dadb3742a3862c6443d42ff8f8",
+    "score/Jorig0": "5e6d52ecbc0af7baf6aacd7ae8f25956754d80dadb3742a3862c6443d42ff8f8",
+    "eval/Jorig25": "42f4a0064d71c34496aaa5fe109cdc6473a1ced0916fbb1f7c07fa0ce99b5586",
+    "score/Jorig25": "42f4a0064d71c34496aaa5fe109cdc6473a1ced0916fbb1f7c07fa0ce99b5586",
+    "eval/Jorig75": "182ebbb607a74561f4f44a25c7db0cc5cce3b74e0bbf89e5609e053eae02ad9d",
+    "score/Jorig75": "182ebbb607a74561f4f44a25c7db0cc5cce3b74e0bbf89e5609e053eae02ad9d",
+    "eval/Jorig125": "86494652303b8f39743723865776472cd9e4bfb027f2f3eb457b9c5209c761d6",
+    "score/Jorig125": "86494652303b8f39743723865776472cd9e4bfb027f2f3eb457b9c5209c761d6",
+    "eval/Jorig175": "45331751372b922cf4514c1c73f24e98bcdc5306b15da8a5c1f9ff0419fa45d5",
+    "score/Jorig175": "45331751372b922cf4514c1c73f24e98bcdc5306b15da8a5c1f9ff0419fa45d5"
+  },
+  "training_stop_ceiling_by_run": {
+    "j-original8-weekend-20261204-v1": 200
+  },
+  "export_steps_by_run": {
+    "j-original8-weekend-20261204-v1": [
+      25,
+      75,
+      125,
+      175,
+      200
+    ]
+  },
+  "evaluation_compute_ceiling_by_target": {
+    "Jorig0": 6.0,
+    "Jorig25": 6.0,
+    "Jorig75": 6.0,
+    "Jorig125": 6.0,
+    "Jorig175": 6.0
+  },
+  "authorization_note": "User explicitly approved NEW US$200/8h excluding Pod for native-identity J-orig through200 plus fixed500 nodes; prior J175/J200 continue under their prior unchanged ledger/clock.",
+  "evaluation_workers": 32
+}

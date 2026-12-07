@@ -1,0 +1,19 @@
+{
+  "config_files": {
+    "5": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/frozen/config-stop-5.json",
+    "25": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/frozen/config-stop-25.json",
+    "75": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/frozen/config-stop-75.json",
+    "125": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/frozen/config-stop-125.json",
+    "175": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/frozen/config-stop-175.json",
+    "200": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/frozen/config-stop-200.json"
+  },
+  "bindings_file": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-responder-q0-core-v3/frozen/bindings.json",
+  "science_sha256": "54d1ed47b3be1c29d28ba99b875d589b965a44843a297e79b8cdaac42da2a95a",
+  "training_manifest_sha256": "72333275bf6cb15ed605373796c575ff9bd5518db1b317b63d78a70b5a830ea9",
+  "sample_order_sha256": "d3e90389a8b86949a2bb716d96d43c58a9b59f187902655bfba9c389cff4c5a4",
+  "exposure_sha256": "95c48753ec7cb2dafa3d0a0501a87c2061ecb52496c5df430b94bdeda773cfe9",
+  "training_batches_per_epoch": 255,
+  "formal_horizon": 200,
+  "optimizer_updates": 1600,
+  "actual_gpu_validation": "pending"
+}

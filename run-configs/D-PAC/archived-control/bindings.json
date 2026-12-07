@@ -1,0 +1,22 @@
+{
+  "runtime_root": "/workspace/cs329h-rq4-dpac-20261204/runtime",
+  "project_root": "/workspace/cs329h-rq4-dpac-20261204",
+  "model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+  "train_file": "/workspace/humanlm-cache/research/d-native-20261204/data/d-state-q-native-20261204-v1/train.parquet",
+  "val_file": "/workspace/humanlm-cache/research/d-native-20261204/data/d-state-q-native-20261204-v1/validation500.parquet",
+  "validation_size": 500,
+  "ray_cpus": 32,
+  "object_store_bytes": 12884901888,
+  "ray_ports": {
+    "head": 17379,
+    "node_manager": 17401,
+    "object_manager": 17402,
+    "dashboard": 17403,
+    "metrics": 17404,
+    "worker_min": 17500,
+    "worker_max": 17699
+  },
+  "checkpoint_frequency": 25,
+  "checkpoint_keep": 1,
+  "pac_bundle": "/workspace/rq4-dpac-after-d-response-control-20261204/sampler.json"
+}

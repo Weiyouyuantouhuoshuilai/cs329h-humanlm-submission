@@ -1,0 +1,109 @@
+{
+  "config": {
+    "schema": 1,
+    "run_id": "d-response-q-p200-native-20261204-v1",
+    "condition": "D-response",
+    "science": {
+      "initial_model": {
+        "repository": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "reference_model": {
+        "repository": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "conditioning_prompt": {
+        "version": "humanlm-explicit-state-guidance-v1",
+        "instructions_sha256": "975ef0d9e0b57c775f80bc344cccec739346b963b13a5c3a494ac91f3e1b4e3e",
+        "placement": "append_to_original_system_prompt",
+        "serialization": "json.ensure_ascii_false.sort_keys_true",
+        "fields": [
+          "belief",
+          "communication",
+          "emotion",
+          "goal",
+          "stance",
+          "value"
+        ],
+        "approval_date": "2026-12-02"
+      },
+      "recipe_revision": "6a7dbd3f143fc0a9af599ed7a458fc503341f846",
+      "verl_revision": "32705dc135c9a4a06f359361b3d394610ad07e0c",
+      "active_tasks": [
+        "response"
+      ],
+      "conditioning": true,
+      "batch_size": 32,
+      "group_size": 4,
+      "global_mini_trajectories": 16,
+      "horizon": 276,
+      "seed": 0,
+      "learning_rate": 1e-06,
+      "warmup_steps": 0,
+      "scheduler": "constant",
+      "runtime_profile": "weekend-v8",
+      "engine_max_tokens": null,
+      "identity_fix": false,
+      "penalty": null,
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "identity_manifest_sha256": "863fe18f32070bb9b8f3d009367303a3e4915047e8cf638814bc09a6700a8e5d",
+      "training_manifest_sha256": "5c294f5425506617636bc589f47dcb38bfc178065372e53b91b577507f373e61",
+      "state_cache_sha256": "6f95734cd4c16b8f26b4e405f832cfcf0c1e40ee1b1ef8fa7636edd7851ac44b"
+    },
+    "resources": {
+      "gpu_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tensor_parallel": 1,
+      "sequence_parallel": 1,
+      "evaluation_backend": "modal",
+      "storage_root": "/workspace/humanlm-cache/research/d-response-native-20261204"
+    },
+    "execution": {
+      "execute": false,
+      "stop_step": 200
+    },
+    "experiment_family": "rq2-D",
+    "response_selection": {
+      "initialization": "Q",
+      "choices": [
+        "C-50",
+        "C-100",
+        "Q"
+      ],
+      "optimizer_policy": "fresh"
+    }
+  },
+  "bindings": {
+    "runtime_root": "/workspace/cs329h-weekend/runtime",
+    "project_root": "/workspace/cs329h-d-response-20261204",
+    "model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+    "train_file": "/workspace/humanlm-cache/research/d-response-native-20261204/data/d-response-q-p200-native-20261204-v1/train.parquet",
+    "val_file": "/workspace/humanlm-cache/research/d-response-native-20261204/data/d-response-q-p200-native-20261204-v1/validation500.parquet",
+    "validation_size": 500,
+    "ray_cpus": 32,
+    "object_store_bytes": 12884901888,
+    "ray_ports": {
+      "head": 16779,
+      "node_manager": 16801,
+      "object_manager": 16802,
+      "dashboard": 16803,
+      "metrics": 16804,
+      "worker_min": 16900,
+      "worker_max": 17099
+    },
+    "checkpoint_frequency": 25,
+    "checkpoint_keep": 2
+  },
+  "resume": null,
+  "started_unix": 1796434264.6028101,
+  "stage_id": "d_response_q_p200_native_20261204"
+}

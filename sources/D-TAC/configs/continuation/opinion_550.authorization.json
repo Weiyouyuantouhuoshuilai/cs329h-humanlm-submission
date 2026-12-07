@@ -1,0 +1,10 @@
+{
+  "scope": "opinion-stretch-550",
+  "approved": true,
+  "config_sha256": "509b5caeda94ed5231ca230af0bc1d75c78b67ea04dcaa3ff40c8ee018bdc0af",
+  "cap_usd": 650,
+  "cumulative_cap_usd": 1250,
+  "new_stage_window_hours": 10,
+  "approved_at_utc": "2026-11-29T10:39:06.189745+00:00",
+  "authorization_source": "User approved proposed950USD increment/1500 cumulative/900stage14h but requested training stop550. Reduced internal limits650stage1250cumulative10h are below approved ceilings. Scope six fixed500 RQ1 panels and terminal550 full3364test RQ1."
+}

@@ -1,0 +1,61 @@
+{
+  "target": "JTAC75",
+  "model": {
+    "kind": "training_export",
+    "run_id": "rq4-jtac-q-native-v1",
+    "step": 75,
+    "source_science_sha256": "3a834ff5f66d9bf7585e6d10ef562a7bcff42c5cc51854ade9f18a8dd1c04918",
+    "weights_manifest_sha256": "c26ca628e787e1b71b2c6441d657a24bdbffc853b0a63389288d1d240e5028e4",
+    "path": "/workspace/humanlm-cache/research/rq4-jtac-v1/runs/rq4-jtac-q-native-v1/export_step_75"
+  },
+  "model_identity": "316858d60b97e62c5e1bc655729ba24b251fd43fb34c6f3703ccb12ad1d428f3",
+  "protocol": {
+    "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+    "response_prompt": "standalone_r",
+    "r_config_sha256": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+    "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+    "native_parser_sha256": "c14680944ac80cca6350894a73b612d343b806849c015d38cf46d88de663629c",
+    "decoding": {
+      "temperature": 0.4,
+      "top_p": 1.0,
+      "top_k": -1,
+      "n": 1,
+      "max_new_tokens": 1024,
+      "seed": 0,
+      "no_repeat_ngram_size": 4
+    },
+    "split": "validation",
+    "tasks": [
+      "response",
+      "stance",
+      "emotion",
+      "belief",
+      "value",
+      "goal",
+      "communication"
+    ],
+    "conditioning": false,
+    "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+    "conditioning_cache_protocol": null,
+    "conditioning_bundle_manifest_sha256": null
+  },
+  "decoding": {
+    "temperature": 0.4,
+    "top_p": 1.0,
+    "top_k": -1,
+    "n": 1,
+    "max_new_tokens": 1024,
+    "seed": 0,
+    "no_repeat_ngram_size": 4
+  },
+  "request_count": 3500,
+  "sample_count": 500,
+  "requests_sha256": "a9c36efa0d99df2d74537bb03979c862852d3443b815bd2c5b5861e3247744fc",
+  "deadline_unix": 1796551713.7704315,
+  "evaluation_backend": "modal",
+  "judge_calls_on_gpu": 0,
+  "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+  "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+  "panel_source_count": 500,
+  "input_eligibility_sha256": null
+}

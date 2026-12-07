@@ -1,0 +1,99 @@
+{
+  "config": {
+    "schema": 1,
+    "run_id": "rq3-e2-q0-core200-v3",
+    "condition": "E2",
+    "science": {
+      "initial_model": {
+        "repository": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "reference_model": {
+        "repository": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "recipe_revision": "6a7dbd3f143fc0a9af599ed7a458fc503341f846",
+      "verl_revision": "32705dc135c9a4a06f359361b3d394610ad07e0c",
+      "active_tasks": [
+        "emotion",
+        "belief",
+        "communication"
+      ],
+      "conditioning": false,
+      "batch_size": 32,
+      "group_size": 4,
+      "global_mini_trajectories": 16,
+      "horizon": 276,
+      "seed": 0,
+      "learning_rate": 1e-06,
+      "warmup_steps": 0,
+      "scheduler": "constant",
+      "runtime_profile": "weekend-v8",
+      "engine_max_tokens": null,
+      "identity_fix": false,
+      "penalty": null,
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "identity_manifest_sha256": "863fe18f32070bb9b8f3d009367303a3e4915047e8cf638814bc09a6700a8e5d",
+      "training_manifest_sha256": "a55d60f41bb2b1aa13d8769cf5a75010a653cc38b285d88257b9abe40d6951cc",
+      "state_cache_sha256": null,
+      "kl_coefficient": 0.001,
+      "train_temperature": 0.8
+    },
+    "resources": {
+      "gpu_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tensor_parallel": 1,
+      "sequence_parallel": 1,
+      "evaluation_backend": "modal",
+      "storage_root": "/workspace/humanlm-cache/research/e-core200-v3"
+    },
+    "execution": {
+      "execute": false,
+      "stop_step": 200
+    },
+    "experiment_family": "rq3",
+    "design_version": "3.0",
+    "checkpoints": {
+      "export_steps": [
+        25,
+        75,
+        125,
+        175,
+        200,
+        276
+      ],
+      "keep_latest_full": 2
+    }
+  },
+  "bindings": {
+    "runtime_root": "/workspace/cs329h-rq3/runtime",
+    "project_root": "/workspace/cs329h-rq3",
+    "model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+    "train_file": "/workspace/humanlm-cache/research/e-core200-v3/data/e2/train.parquet",
+    "val_file": "/workspace/humanlm-cache/research/e-core200-v3/data/e2/validation500.parquet",
+    "validation_size": 500,
+    "ray_cpus": 32,
+    "object_store_bytes": 12884901888,
+    "ray_ports": {
+      "head": 16379,
+      "node_manager": 16401,
+      "object_manager": 16402,
+      "dashboard": 16403,
+      "metrics": 16404,
+      "worker_min": 16500,
+      "worker_max": 16699
+    }
+  },
+  "resume": null,
+  "started_unix": 1796425585.2543745,
+  "stage_id": "e_core200_h100_20261204_v1"
+}

@@ -1,0 +1,39 @@
+{
+  "schema": 2,
+  "protocol_id": "humanlm-research-closed-weekend-20261203-v1",
+  "scope": [
+    "RQ1",
+    "RQ2",
+    "RQ3"
+  ],
+  "rubrics": "pinned_official_unchanged",
+  "status": "User directed closed Judge rerun 2026-12-03; original GPT5mini training and Haiku evaluation, no group schema",
+  "training": {
+    "model": "openai/gpt-5-mini",
+    "canonical_model": "openai/gpt-5-mini-2025-08-07",
+    "upstream_provider": "OpenAI",
+    "reasoning_effort": "medium",
+    "max_tokens": 4096,
+    "input_usd_per_million": 0.25,
+    "output_usd_per_million": 2,
+    "temperature": 1,
+    "transport": "openrouter",
+    "allow_fallbacks": false,
+    "fee_buffer": 1.06,
+    "timeout_seconds": 90
+  },
+  "evaluation": {
+    "model": "anthropic/claude-haiku-4.5",
+    "canonical_model": "anthropic/claude-4.5-haiku-20251001",
+    "upstream_provider": "Anthropic",
+    "max_tokens": 4096,
+    "input_usd_per_million": 1,
+    "output_usd_per_million": 5,
+    "temperature": 0,
+    "transport": "anthropic_direct",
+    "allow_fallbacks": false,
+    "fee_buffer": 1.06,
+    "timeout_seconds": 180,
+    "provider_slug": "anthropic"
+  }
+}

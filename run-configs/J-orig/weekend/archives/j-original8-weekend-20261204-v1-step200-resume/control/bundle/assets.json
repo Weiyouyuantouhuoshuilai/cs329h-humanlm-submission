@@ -1,0 +1,9 @@
+{
+  "train_samples": "/workspace/humanlm-cache/research/weekend/inputs/train-source/samples.json",
+  "train_source_manifest": "/workspace/humanlm-cache/research/weekend/inputs/train-source/source_manifest.json",
+  "validation_samples": "/workspace/humanlm-cache/research/weekend/inputs/validation500/samples.json",
+  "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+  "weekend_training_manifest": "/workspace/research-recovered/reference_original/data/training/opinion-50p/manifest.json",
+  "model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+  "model_receipt": "/workspace/humanlm-cache/models/Qwen3-8B.export_receipt.json"
+}

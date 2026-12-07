@@ -1,0 +1,88 @@
+{
+  "status": "passed",
+  "manuscript_tables": 5,
+  "draft_numeric_checks": 154,
+  "archived_metric_checks": 2030,
+  "figures": [
+    "figure_rq1_joint_trajectories.png",
+    "figure_rq2_conditioning.png",
+    "figure_rq3_expert_comparison.png",
+    "figure_rq4_allocation.png"
+  ],
+  "bootstrap_replicates": 5000,
+  "seed": 329,
+  "elapsed_seconds": 150.59,
+  "mode": "Isolated copy of the replay folder, CPU with pinned dependencies",
+  "output_sha256": {
+    "figure_rq1_joint_trajectories.png": "f9a628f2ede9068d1cd7207f1da7b70e2701f9e2dcc477fd2742bc5aec648c4b",
+    "figure_rq2_conditioning.png": "f46abbd767ba59e3ed90c0477f5855902624a5adf5bf97bbccbde83b7573aac9",
+    "figure_rq3_expert_comparison.png": "de2364b199778627cdcac47637f8a2f8f2480bcfc0b937f43fc93b8445f8e2f1",
+    "figure_rq4_allocation.png": "4b6be5485c3310927d85b1b48407e1f1e1fd2821708fbff0b4b333b7c50d304b",
+    "table_1.csv": "7933970b0ff842414b2d9cd4798c4b3139df16859c356f2b58ec815afb972bc7",
+    "table_2.csv": "498828fc9ab7aeaac3ba9f54e19d6e6b2db7c5f8d704c61555db6ba0ed2c75e6",
+    "table_3.csv": "0935901f4118f6b6e790d723ac12dbc2ff7b5982d0c7dbfa923bf0326d54bc74",
+    "table_4.csv": "ad72d146463c744da450cc8df6539ba7184c4d75bd875cc167931778327d7a46",
+    "table_5.csv": "300306ad3fa1d0a79ca948ef1bededad1144bfeb2b245e518dd4a929859f9b51",
+    "table_rq_endpoints.csv": "cfd94f76fba12fc29fd626d2b4744580b409f33dd53ce420695f3d6c23ef7e5f",
+    "table_rq_paired.csv": "5fa4b0b99bf3e3e1072860728e41d434060e8afb7683ed519be8ded7ba94b719"
+  },
+  "byte_identical_to_pre_final_TAC_replay": [
+    "figure_rq1_joint_trajectories.png",
+    "figure_rq2_conditioning.png",
+    "figure_rq3_expert_comparison.png",
+    "table_1.csv",
+    "table_2.csv",
+    "table_3.csv",
+    "table_4.csv",
+    "table_5.csv"
+  ],
+  "updated_for_final_TAC": [
+    "figure_rq4_allocation.png",
+    "table_rq_endpoints.csv",
+    "table_rq_paired.csv"
+  ],
+  "tac200_score_jobs": {
+    "requested_score_jobs": 4000,
+    "accepted_score_jobs": 3995,
+    "missing_counts_by_job": {
+      "response_states": 4,
+      "response": 1
+    },
+    "valid_samples": {
+      "R": 499,
+      "S": 496,
+      "D": 500
+    }
+  },
+  "new_reported_comparisons": {
+    "same_step_j_pac_vs_j_orig": {
+      "steps": [
+        0,
+        25,
+        75,
+        125,
+        175,
+        200
+      ],
+      "metrics_per_step": 15
+    },
+    "f1_responder_vs_d_responder_200": 15,
+    "fixed_h_d_pac_vs_d_s_input": 8
+  },
+  "final_TAC_comparisons": {
+    "same_step_j_tac_vs_j_orig": {
+      "steps": [
+        0,
+        25,
+        75,
+        125,
+        175,
+        200
+      ],
+      "metrics_per_step": 15
+    },
+    "d_tac_responder_vs_d_responder_200": 15,
+    "d_tac_responder_200_vs_own_0": 15
+  },
+  "older_endpoint_and_comparison_rows_identical": true
+}

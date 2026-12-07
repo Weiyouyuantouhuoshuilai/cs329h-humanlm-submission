@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "name": "sequential-four-card-candidate",
+  "slots": {
+    "primary": {
+      "ray_cpus": 8,
+      "object_store_bytes": 12884901888,
+      "ray_ports": {
+        "head": 16379,
+        "node_manager": 16401,
+        "object_manager": 16402,
+        "dashboard": 16403,
+        "metrics": 16404,
+        "worker_min": 16500,
+        "worker_max": 16699
+      },
+      "gpu_ids": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "assignments": {
+    "C": "primary",
+    "N": "primary"
+  },
+  "hardware_validated": false
+}

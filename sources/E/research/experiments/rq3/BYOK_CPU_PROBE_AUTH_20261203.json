@@ -1,0 +1,41 @@
+{
+  "status": "completed_passed",
+  "date": "2026-12-03",
+  "authorization": "User approved Cerebras BYOK CPU throughput validation after setup, total <=US$2, before new Pod",
+  "total_cap_usd": 2.0,
+  "gpu_calls": 0,
+  "new_pods": 0,
+  "training_steps": 0,
+  "openrouter_key_env": "OPENROUTER_API_KEY_BYOK",
+  "cerebras_key_env": "CEREBRAS_API_KEY",
+  "preserve_existing_key_env": "OPENROUTER_API_KEY",
+  "inference_route": "OpenRouter / user Cerebras BYOK / gpt-oss-120b medium",
+  "no_fallback": true,
+  "cost_scope": [
+    "actual Cerebras inference",
+    "OpenRouter fee if applicable",
+    "incremental CPU"
+  ],
+  "do_not_use_gateway_cost_alone_for_BYOK_budget": true,
+  "corpus": "distinct remote recent JCN four-candidate requests; no local raw copy",
+  "target_groups": [
+    300,
+    500
+  ],
+  "target_sustained_minutes": [
+    5,
+    10
+  ],
+  "execution_started": true,
+  "completed_attempts": 1,
+  "confirmed_actual_inference_spend_usd": 0.8612884000000003,
+  "conservative_committed_usd": 0.916030588,
+  "probe_passed": true,
+  "shared_ledger_remote": "/workspace/humanlm-cache/research/rq3/byok-probe-20261203-v1/budget.json",
+  "current_attempt": "v3",
+  "first_BYOK_request_confirmed": true,
+  "prior_successful_requests_reused": 11,
+  "validation_fix": "Use explicit completion.usage BYOK and upstream cost instead of requiring immediately indexed generation log",
+  "accepted_unique_BYOK_groups": 500,
+  "remote_report": "/workspace/humanlm-cache/research/rq3/byok-probe-20261203-v3/REPORT_ZH.md"
+}

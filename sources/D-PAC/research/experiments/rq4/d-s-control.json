@@ -1,0 +1,106 @@
+{
+  "config": {
+    "schema": 1,
+    "run_id": "d-state-q-native-20261204-v1",
+    "condition": "D-state",
+    "science": {
+      "initial_model": {
+        "repository": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "reference_model": {
+        "repository": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "recipe_revision": "6a7dbd3f143fc0a9af599ed7a458fc503341f846",
+      "verl_revision": "32705dc135c9a4a06f359361b3d394610ad07e0c",
+      "active_tasks": [
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "batch_size": 32,
+      "group_size": 4,
+      "global_mini_trajectories": 16,
+      "horizon": 276,
+      "seed": 0,
+      "learning_rate": 1e-06,
+      "warmup_steps": 0,
+      "scheduler": "constant",
+      "runtime_profile": "weekend-v8",
+      "engine_max_tokens": null,
+      "identity_fix": false,
+      "penalty": null,
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "identity_manifest_sha256": "863fe18f32070bb9b8f3d009367303a3e4915047e8cf638814bc09a6700a8e5d",
+      "training_manifest_sha256": "088c99014c2365a0caa8ca1199c20cde51d51dc98c651de1cf4061442e4b4f98",
+      "state_cache_sha256": null
+    },
+    "resources": {
+      "gpu_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tensor_parallel": 1,
+      "sequence_parallel": 1,
+      "evaluation_backend": "modal",
+      "storage_root": "/workspace/humanlm-cache/research/d-native-20261204"
+    },
+    "execution": {
+      "execute": false,
+      "stop_step": 200
+    },
+    "experiment_family": "rq2-D"
+  },
+  "bindings": {
+    "runtime_root": "/workspace/cs329h-weekend/runtime",
+    "project_root": "/workspace/cs329h-d-state-20261204",
+    "model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+    "train_file": "/workspace/humanlm-cache/research/d-native-20261204/data/d-state-q-native-20261204-v1/train.parquet",
+    "val_file": "/workspace/humanlm-cache/research/d-native-20261204/data/d-state-q-native-20261204-v1/validation500.parquet",
+    "validation_size": 500,
+    "ray_cpus": 32,
+    "object_store_bytes": 12884901888,
+    "ray_ports": {
+      "head": 16379,
+      "node_manager": 16401,
+      "object_manager": 16402,
+      "dashboard": 16403,
+      "metrics": 16404,
+      "worker_min": 16500,
+      "worker_max": 16699
+    },
+    "checkpoint_frequency": 25,
+    "checkpoint_keep": 2
+  },
+  "assets": {
+    "Q_model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+    "Q_model_receipt": "/workspace/humanlm-cache/models/Qwen3-8B.export_receipt.json",
+    "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+    "train_samples": "/workspace/humanlm-cache/research/weekend/inputs/train-source/samples.json",
+    "train_source_manifest": "/workspace/humanlm-cache/research/weekend/inputs/train-source/source_manifest.json",
+    "weekend_training_manifest": "/workspace/research-recovered/reference_original/data/training/opinion-50p/manifest.json",
+    "validation_samples": "/workspace/humanlm-cache/research/weekend/inputs/validation500/samples.json",
+    "base_eval": "/workspace/humanlm-cache/research/weekend-original/evaluations/Jorig0"
+  },
+  "sampling": {
+    "manifest_file_sha256": "c7ae720e509e7f174b7e1e5ca85f05b5d9287020fea75fbf696dff42129b2583",
+    "warm_batch_membership_sha256": "79075b5d6ca3448245d8ec46d4e5dec047df419e5416c13e097e4101ace4491a",
+    "warm_order_sha256": "77608781c0fb2659b801d239d99051af2d7ae3d851bba3bd61bbaa0f296edfa7",
+    "permutation_sha256": "9618772ed76f8b0d3fe39019e25b4b807a7e4df325628e52ec323b222f62fd10",
+    "control_run_id": "d-state-q-native-20261204-v1",
+    "pytorch": "2.9.1+cu129",
+    "torchdata": "0.11.0+cpu"
+  }
+}

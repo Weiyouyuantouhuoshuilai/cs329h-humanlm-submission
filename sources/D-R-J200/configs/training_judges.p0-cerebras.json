@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "protocol_id": "humanlm-p0-gptoss120-medium-cerebras-fp16-v1",
+  "status": "User approved matched P0 from identical Q initialization; no mixed-provider resume",
+  "scope": [
+    "P0"
+  ],
+  "rubrics": "pinned_official_unchanged",
+  "training": {
+    "model": "openai/gpt-oss-120b",
+    "canonical_model": "openai/gpt-oss-120b",
+    "transport": "openrouter",
+    "upstream_provider": "Cerebras",
+    "provider_slug": "cerebras",
+    "quantization": "fp16",
+    "reasoning_effort": "medium",
+    "require_reasoning_evidence": true,
+    "max_tokens": 16384,
+    "input_usd_per_million": 0.35,
+    "output_usd_per_million": 0.75,
+    "temperature": 0,
+    "allow_fallbacks": false,
+    "fee_buffer": 1.06,
+    "timeout_seconds": 90
+  },
+  "evaluation": {
+    "model": "openai/gpt-oss-120b",
+    "canonical_model": "openai/gpt-oss-120b",
+    "transport": "openrouter",
+    "upstream_provider": "Cerebras",
+    "provider_slug": "cerebras",
+    "quantization": "fp16",
+    "reasoning_effort": "medium",
+    "require_reasoning_evidence": true,
+    "max_tokens": 16384,
+    "input_usd_per_million": 0.35,
+    "output_usd_per_million": 0.75,
+    "temperature": 0,
+    "allow_fallbacks": false,
+    "fee_buffer": 1.06,
+    "timeout_seconds": 90
+  }
+}

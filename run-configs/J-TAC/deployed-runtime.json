@@ -1,0 +1,9 @@
+{
+  "old_runtime_sha256": "fcb7ad97777ebc05c131dc2e90d8ecdfe1492573be7e882a8d8fd8de4d523ae3",
+  "actual_runtime_sha256": "88ee3990f308a33383f01e33634778ca5252734077fefba215b59a38b32fbbe3",
+  "science_sha256": "3a834ff5f66d9bf7585e6d10ef562a7bcff42c5cc51854ade9f18a8dd1c04918",
+  "patched_file": "verl/workers/actor/dp_actor.py",
+  "changes": "Synchronize the dynamic microbatch count across the full eight-rank FSDP group using the existing data-parallel path.",
+  "applied_before_step0": true,
+  "resolved_configuration_unchanged": true
+}

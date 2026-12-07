@@ -1,0 +1,207 @@
+{
+  "checked_unix": 1796527019.5148141,
+  "checks_passed": true,
+  "errors": [],
+  "counts": {
+    "diagnostic_steps": 200,
+    "candidate_trajectories": 25600,
+    "groups": 6400,
+    "uniform_groups": 3400,
+    "adaptive_groups": 3000,
+    "task_step_rows": 1400,
+    "Thompson_draws": 3000,
+    "health_metric_steps": 200
+  },
+  "groups_by_task": {
+    "stance": 880,
+    "emotion": 938,
+    "belief": 875,
+    "value": 935,
+    "goal": 870,
+    "communication": 940,
+    "response": 962
+  },
+  "duplicate_sample_task_pairs": 0,
+  "recorded_field_coverage": {
+    "response_tokens": 25600,
+    "raw_token_score": 25600,
+    "effective_reward": 25600,
+    "signed_advantage_mean": 25600,
+    "abs_advantage_mean": 25600,
+    "raw_words": 25600,
+    "raw_response": 25600,
+    "response_token_ids": 25600,
+    "full_response_tensor_ids": 25600,
+    "policy_response_mask": 25600,
+    "response_attention_mask": 25600,
+    "generated_token_ids": 25600,
+    "task/reward": 1400,
+    "task/abs_adv": 1400,
+    "task/zero_variance_rate": 1400,
+    "task/progress": 1400,
+    "task/utility": 1400,
+    "task/prior": 1400,
+    "task/posterior": 1400,
+    "task/evidence": 1400,
+    "task/cumulative": 1400,
+    "task/cumulative_uniform": 1400,
+    "task/cumulative_adaptive": 1400
+  },
+  "GPU_samples_per_card": {
+    "0": 2919,
+    "1": 2919,
+    "2": 2919,
+    "3": 2919,
+    "4": 2919,
+    "5": 2919,
+    "6": 2919,
+    "7": 2919
+  },
+  "diagnostics_input_sha256": "8139ba0923e06e6371a5e795fc725e14e16f0de21089c52d61a305566a1b6767",
+  "fixed500_canonical_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+  "evaluation_panels": {
+    "0": {
+      "requested_examples": 500,
+      "generation_requests": 3500,
+      "status": "scoring_complete",
+      "accepted": 3994,
+      "missing": 6,
+      "macro": {
+        "R": {
+          "mean": 0.19896,
+          "n": 500
+        },
+        "S": {
+          "mean": 0.29969197031039135,
+          "n": 494
+        },
+        "D": {
+          "mean": 0.2866516666666667,
+          "n": 500
+        }
+      }
+    },
+    "25": {
+      "requested_examples": 500,
+      "generation_requests": 3500,
+      "status": "scoring_complete",
+      "accepted": 3995,
+      "missing": 5,
+      "macro": {
+        "R": {
+          "mean": 0.20614,
+          "n": 500
+        },
+        "S": {
+          "mean": 0.30392996632996633,
+          "n": 495
+        },
+        "D": {
+          "mean": 0.2723566666666667,
+          "n": 500
+        }
+      }
+    },
+    "75": {
+      "requested_examples": 500,
+      "generation_requests": 3500,
+      "status": "scoring_complete",
+      "accepted": 3996,
+      "missing": 4,
+      "macro": {
+        "R": {
+          "mean": 0.23409,
+          "n": 500
+        },
+        "S": {
+          "mean": 0.32032997311827954,
+          "n": 496
+        },
+        "D": {
+          "mean": 0.26237666666666665,
+          "n": 500
+        }
+      }
+    },
+    "125": {
+      "requested_examples": 500,
+      "generation_requests": 3500,
+      "status": "scoring_complete",
+      "accepted": 3994,
+      "missing": 6,
+      "macro": {
+        "R": {
+          "mean": 0.228766,
+          "n": 500
+        },
+        "S": {
+          "mean": 0.3338410931174089,
+          "n": 494
+        },
+        "D": {
+          "mean": 0.25626,
+          "n": 500
+        }
+      }
+    },
+    "175": {
+      "requested_examples": 500,
+      "generation_requests": 3500,
+      "status": "scoring_complete",
+      "accepted": 3996,
+      "missing": 4,
+      "macro": {
+        "R": {
+          "mean": 0.22876,
+          "n": 500
+        },
+        "S": {
+          "mean": 0.310051978537894,
+          "n": 497
+        },
+        "D": {
+          "mean": 0.20814629258517034,
+          "n": 499
+        }
+      }
+    },
+    "200": {
+      "requested_examples": 500,
+      "generation_requests": 3500,
+      "status": "scoring_complete",
+      "accepted": 3999,
+      "missing": 1,
+      "macro": {
+        "R": {
+          "mean": 0.23538,
+          "n": 500
+        },
+        "S": {
+          "mean": 0.329246492985972,
+          "n": 499
+        },
+        "D": {
+          "mean": 0.21124833333333334,
+          "n": 500
+        }
+      }
+    }
+  },
+  "new_model_or_Judge_calls": 0,
+  "additional_paid_measurements_required_for_this_stage_report": false,
+  "report_ready_now": [
+    "Methods/configuration",
+    "Training health and efficiency",
+    "Realized PAC allocation, decision signals, exposure and output-length diagnostics",
+    "Completed fixed-panel outcomes at all available planned nodes"
+  ],
+  "pending": [],
+  "limits": [
+    "One training run per condition; case-bootstrap is not training-seed uncertainty",
+    "Matched warmup sample/task order is not a shared-weight checkpoint fork; differences already exist at25",
+    "Realized quotas are not exact marginal propensities",
+    "Training raw response words include thinking; validation parsed response words exclude it",
+    "Repeated validation500, not a formal held-out test",
+    "No claim of identical private author recipe; frozen public J-orig control used"
+  ]
+}

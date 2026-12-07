@@ -1,0 +1,111 @@
+{
+  "original_research": {
+    "repo_id": "moziwang/cs329h-humanlm-research-archive",
+    "revision": "42d9d4b321aacfb57ced2040f839d3fdd70f9bb0",
+    "restart_assets_sha256": "aa8f20b0c420021be5af5072327bbf929bc1103ba3bfc116b3b630ce37a3f5a6"
+  },
+  "models": {
+    "175": {
+      "repo_id": "moziwang/cs329h-humanlm-opinion-step175",
+      "revision": "6e4cd4b2a5c47a4c6f5dd55f388a9d0a73631a2e",
+      "private": true,
+      "step": 175,
+      "optimizer_included": false
+    },
+    "403": {
+      "repo_id": "moziwang/cs329h-humanlm-opinion-latest",
+      "revision": "771806bc1c37e6451d0b97deda3477ffe79401bb",
+      "private": true,
+      "step": 403,
+      "optimizer_included": false
+    }
+  },
+  "audit": {
+    "repo_id": "moziwang/cs329h-humanlm-research-archive",
+    "revision": "b1291093050ac9734dfb6a5a139adaf99dcec762",
+    "path": "reproduction_audit_20261129",
+    "private": true,
+    "files": {
+      "audit_source.tar.gz": {
+        "bytes": 3523694,
+        "sha256": "beb63a628443960059e726b1407aa591d6e8a8b7449853d4eb5b9f4847e30cb4"
+      },
+      "audit_data_evidence.tar.gz": {
+        "bytes": 1460114508,
+        "sha256": "04d637480d233d85a7e59644e14c3237b7d4e2bde7866ec269d61e6a5560888a"
+      }
+    }
+  },
+  "public_models": {
+    "base": {
+      "repo_id": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "files": {
+        "config.json": {
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "etag": "d46195ac87f837ad233d02b2f80f148bf7c005e0"
+        },
+        "LICENSE": {
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "etag": "6634c8cc3133b3848ec74b9f275acaaa1ea618ab"
+        },
+        "README.md": {
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "etag": "ecc3ebd0849aa08d9484bd911dddfd5261b10d30"
+        },
+        ".gitattributes": {
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "etag": "52373fe24473b1aa44333d318f578ae6bf04b49b"
+        },
+        "generation_config.json": {
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "etag": "20a8a9156fc8c3f25295ca067f61fdf120d517c5"
+        },
+        "merges.txt": {
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "etag": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+        },
+        "model.safetensors.index.json": {
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "etag": "2b85c00f1b118961cd7a477e2bba0fe197a4ce1a"
+        },
+        "tokenizer_config.json": {
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "etag": "417d038a63fa3de29cfde265caedae14d1a58d92"
+        },
+        "vocab.json": {
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "etag": "4783fe10ac3adce15ac8f358ef5462739852c569"
+        },
+        "tokenizer.json": {
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "etag": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        "model-00005-of-00005.safetensors": {
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "etag": "20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff"
+        },
+        "model-00004-of-00005.safetensors": {
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "etag": "b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a"
+        },
+        "model-00001-of-00005.safetensors": {
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "etag": "31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f"
+        },
+        "model-00003-of-00005.safetensors": {
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "etag": "c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836"
+        },
+        "model-00002-of-00005.safetensors": {
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+          "etag": "5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282"
+        }
+      }
+    },
+    "official175": {
+      "repo_id": "snap-stanford/humanlm-opinion",
+      "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+    }
+  }
+}

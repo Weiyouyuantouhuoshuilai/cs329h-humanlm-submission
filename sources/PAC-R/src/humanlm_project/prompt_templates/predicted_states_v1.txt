@@ -1,0 +1,6 @@
+## Predicted user states
+The following six descriptions are predicted states of HUMAN for this conversation, inferred from the same persona and context.
+
+Use these predictions as additional guidance when generating HUMAN's response, including its stance, emotion, beliefs, values, goals, and communication style. These predictions may be imperfect; if they contradict explicit information in the persona or conversation, follow that explicit information.
+
+Do not list the predicted states or mention this guidance in the final response. Follow the existing <response> output format.

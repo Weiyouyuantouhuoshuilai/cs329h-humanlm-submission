@@ -1,0 +1,21 @@
+{
+  "backend": "runpod",
+  "cache_root": "/workspace/humanlm-cache",
+  "physical_cache": "/workspace/humanlm-cache",
+  "expected_gpu_count": 8,
+  "expected_gpu_substring": "A100-SXM",
+  "min_vram_mib": 80000,
+  "minimum_disk_free_gib": 350,
+  "container_disk_gb_recommendation": 80,
+  "volume_disk_gb_recommendation": 1000,
+  "network_volume_required": false,
+  "base_image": "verlai/verl@sha256:ca9db41d4cc3a4510685e55961062851273c862d7f6c3e9752bcb85dbe5e31d8",
+  "primary_selected": true,
+  "shared_total_cap_usd": 450,
+  "gpu_hourly_quote_usd": 17.52,
+  "note": "Quote from user screenshot only. Reconcile remaining shared budget including originalModal before enabling execution. No additional450USD or new24hclock.",
+  "storage_choice_source": "User offered1TBlocalvolume2026-11-28; preparation recommends1000GB",
+  "actual_pod_base": "PyTorch2.8.0+cu129; reconstructpinnedimagePythontreeinplace",
+  "pod_configuration_mutation_forbidden": true,
+  "python_environment": "/workspace/humanlm-env"
+}

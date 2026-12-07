@@ -1,0 +1,462 @@
+{
+  "sources/D-PAC/src/humanlm_project/research_data.py": {
+    "source_sha256": "30d243ad1fc9ce31e5dea9c1f1759634f12feb0b2d8317b61f495467aa24938c",
+    "documented_sha256": "de8e9f88c609b14cd660423ac66b77939572b5f420ebca2556888690a1d626fd",
+    "definitions": [
+      "build_state_cache",
+      "map_samples",
+      "training_messages",
+      "matched_eligibility"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-PAC/src/humanlm_project/research_evaluation.py": {
+    "source_sha256": "2cd94c3ed40d885705b5ea192420a167387541312c91760e49913b263c827f2d",
+    "documented_sha256": "4f0f669e2a8cbb099e06b525ae6c1b7c7562f65bb10f03e20cb1269e3dfdfabf",
+    "definitions": [
+      "requests_for",
+      "generation_manifest"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-PAC/src/humanlm_project/research_scoring.py": {
+    "source_sha256": "6de3508e86b1e078d06514219cd3876f747c6f5eb6e9ec086e2c41f1d81d2c98",
+    "documented_sha256": "17f6cecc42efe33cbb01dcde68b37294911637b72c529199d575129a0f40f4ee",
+    "definitions": [
+      "score_jobs",
+      "scoring_prompt",
+      "parse_result"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-PAC/src/humanlm_project/rq2_d.py": {
+    "source_sha256": "af03bc328963fc626350b87e87d938a3936f18f495e83595186024321f2c8aa4",
+    "documented_sha256": "0490a02108382b760615418f23b997e9dbd7d8c2b8f890cf21779b623cb9bc0b",
+    "definitions": [
+      "validate"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-PAC/src/humanlm_project/training_data.py": {
+    "source_sha256": "d4400e1e0e73f6045f1f963150c177e691c3b8c120f193e5d833973ebfc48c46",
+    "documented_sha256": "a587ef3caa9ed4847f39dec1bf85fb110a83913609b5e99efc463dc11fdc5287",
+    "definitions": [
+      "prepare"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-PAC/src/humanlm_project/rq4/pac.py": {
+    "source_sha256": "5a765ff23e67cb9629679c2157cc2083e1349e3e2f12706acefc98f646c67712",
+    "documented_sha256": "004e0c4d109ca8c85a1112c8fec81403f7bc1758618b42367f761d51f65a2a45",
+    "definitions": [
+      "Controller"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-PAC/src/humanlm_project/rq4/tac/projection.py": {
+    "source_sha256": "a1f7b0bdbac15b9b33a59e1560bd73e1b4ca8e793dac2eca117cc5c2b6d4f211",
+    "documented_sha256": "7a3da31aa7836e390c4786de2b91f041457c982966a358088c9c45c3d072fb48",
+    "definitions": [
+      "FSDPGradientProjector",
+      "actor_projection"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-R/src/humanlm_project/research_data.py": {
+    "source_sha256": "30d243ad1fc9ce31e5dea9c1f1759634f12feb0b2d8317b61f495467aa24938c",
+    "documented_sha256": "de8e9f88c609b14cd660423ac66b77939572b5f420ebca2556888690a1d626fd",
+    "definitions": [
+      "build_state_cache",
+      "map_samples",
+      "training_messages",
+      "matched_eligibility"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-R/src/humanlm_project/research_evaluation.py": {
+    "source_sha256": "2cd94c3ed40d885705b5ea192420a167387541312c91760e49913b263c827f2d",
+    "documented_sha256": "4f0f669e2a8cbb099e06b525ae6c1b7c7562f65bb10f03e20cb1269e3dfdfabf",
+    "definitions": [
+      "requests_for",
+      "generation_manifest"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-R/src/humanlm_project/research_scoring.py": {
+    "source_sha256": "6de3508e86b1e078d06514219cd3876f747c6f5eb6e9ec086e2c41f1d81d2c98",
+    "documented_sha256": "17f6cecc42efe33cbb01dcde68b37294911637b72c529199d575129a0f40f4ee",
+    "definitions": [
+      "score_jobs",
+      "scoring_prompt",
+      "parse_result"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-R/src/humanlm_project/rq2_d.py": {
+    "source_sha256": "af03bc328963fc626350b87e87d938a3936f18f495e83595186024321f2c8aa4",
+    "documented_sha256": "0490a02108382b760615418f23b997e9dbd7d8c2b8f890cf21779b623cb9bc0b",
+    "definitions": [
+      "validate"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-R/src/humanlm_project/training_data.py": {
+    "source_sha256": "d4400e1e0e73f6045f1f963150c177e691c3b8c120f193e5d833973ebfc48c46",
+    "documented_sha256": "a587ef3caa9ed4847f39dec1bf85fb110a83913609b5e99efc463dc11fdc5287",
+    "definitions": [
+      "prepare"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-R-J200/src/humanlm_project/research_data.py": {
+    "source_sha256": "30d243ad1fc9ce31e5dea9c1f1759634f12feb0b2d8317b61f495467aa24938c",
+    "documented_sha256": "de8e9f88c609b14cd660423ac66b77939572b5f420ebca2556888690a1d626fd",
+    "definitions": [
+      "build_state_cache",
+      "map_samples",
+      "training_messages",
+      "matched_eligibility"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-R-J200/src/humanlm_project/research_evaluation.py": {
+    "source_sha256": "2cd94c3ed40d885705b5ea192420a167387541312c91760e49913b263c827f2d",
+    "documented_sha256": "4f0f669e2a8cbb099e06b525ae6c1b7c7562f65bb10f03e20cb1269e3dfdfabf",
+    "definitions": [
+      "requests_for",
+      "generation_manifest"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-R-J200/src/humanlm_project/research_scoring.py": {
+    "source_sha256": "6de3508e86b1e078d06514219cd3876f747c6f5eb6e9ec086e2c41f1d81d2c98",
+    "documented_sha256": "17f6cecc42efe33cbb01dcde68b37294911637b72c529199d575129a0f40f4ee",
+    "definitions": [
+      "score_jobs",
+      "scoring_prompt",
+      "parse_result"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-R-J200/src/humanlm_project/rq2_d.py": {
+    "source_sha256": "2299666672990dc04b640e58769c3a4718faf0c2ba0f56cd668dd137a94d6890",
+    "documented_sha256": "8113535cdd4ca3a8e4cef11230b45bf81254f828347b3ee95b768b023d97aa9d",
+    "definitions": [
+      "validate"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-R-J200/src/humanlm_project/training_data.py": {
+    "source_sha256": "d4400e1e0e73f6045f1f963150c177e691c3b8c120f193e5d833973ebfc48c46",
+    "documented_sha256": "a587ef3caa9ed4847f39dec1bf85fb110a83913609b5e99efc463dc11fdc5287",
+    "definitions": [
+      "prepare"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-S/src/humanlm_project/research_data.py": {
+    "source_sha256": "30d243ad1fc9ce31e5dea9c1f1759634f12feb0b2d8317b61f495467aa24938c",
+    "documented_sha256": "de8e9f88c609b14cd660423ac66b77939572b5f420ebca2556888690a1d626fd",
+    "definitions": [
+      "build_state_cache",
+      "map_samples",
+      "training_messages",
+      "matched_eligibility"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-S/src/humanlm_project/research_evaluation.py": {
+    "source_sha256": "2cd94c3ed40d885705b5ea192420a167387541312c91760e49913b263c827f2d",
+    "documented_sha256": "4f0f669e2a8cbb099e06b525ae6c1b7c7562f65bb10f03e20cb1269e3dfdfabf",
+    "definitions": [
+      "requests_for",
+      "generation_manifest"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-S/src/humanlm_project/research_scoring.py": {
+    "source_sha256": "6de3508e86b1e078d06514219cd3876f747c6f5eb6e9ec086e2c41f1d81d2c98",
+    "documented_sha256": "17f6cecc42efe33cbb01dcde68b37294911637b72c529199d575129a0f40f4ee",
+    "definitions": [
+      "score_jobs",
+      "scoring_prompt",
+      "parse_result"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-S/src/humanlm_project/rq2_d.py": {
+    "source_sha256": "af03bc328963fc626350b87e87d938a3936f18f495e83595186024321f2c8aa4",
+    "documented_sha256": "0490a02108382b760615418f23b997e9dbd7d8c2b8f890cf21779b623cb9bc0b",
+    "definitions": [
+      "validate"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-S/src/humanlm_project/training_data.py": {
+    "source_sha256": "d4400e1e0e73f6045f1f963150c177e691c3b8c120f193e5d833973ebfc48c46",
+    "documented_sha256": "a587ef3caa9ed4847f39dec1bf85fb110a83913609b5e99efc463dc11fdc5287",
+    "definitions": [
+      "prepare"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-TAC/src/humanlm_project/research_data.py": {
+    "source_sha256": "30d243ad1fc9ce31e5dea9c1f1759634f12feb0b2d8317b61f495467aa24938c",
+    "documented_sha256": "de8e9f88c609b14cd660423ac66b77939572b5f420ebca2556888690a1d626fd",
+    "definitions": [
+      "build_state_cache",
+      "map_samples",
+      "training_messages",
+      "matched_eligibility"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-TAC/src/humanlm_project/research_evaluation.py": {
+    "source_sha256": "2cd94c3ed40d885705b5ea192420a167387541312c91760e49913b263c827f2d",
+    "documented_sha256": "4f0f669e2a8cbb099e06b525ae6c1b7c7562f65bb10f03e20cb1269e3dfdfabf",
+    "definitions": [
+      "requests_for",
+      "generation_manifest"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-TAC/src/humanlm_project/research_scoring.py": {
+    "source_sha256": "6de3508e86b1e078d06514219cd3876f747c6f5eb6e9ec086e2c41f1d81d2c98",
+    "documented_sha256": "17f6cecc42efe33cbb01dcde68b37294911637b72c529199d575129a0f40f4ee",
+    "definitions": [
+      "score_jobs",
+      "scoring_prompt",
+      "parse_result"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-TAC/src/humanlm_project/rq2_d.py": {
+    "source_sha256": "af03bc328963fc626350b87e87d938a3936f18f495e83595186024321f2c8aa4",
+    "documented_sha256": "0490a02108382b760615418f23b997e9dbd7d8c2b8f890cf21779b623cb9bc0b",
+    "definitions": [
+      "validate"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-TAC/src/humanlm_project/training_data.py": {
+    "source_sha256": "d4400e1e0e73f6045f1f963150c177e691c3b8c120f193e5d833973ebfc48c46",
+    "documented_sha256": "a587ef3caa9ed4847f39dec1bf85fb110a83913609b5e99efc463dc11fdc5287",
+    "definitions": [
+      "prepare"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-TAC/src/humanlm_project/rq4/pac.py": {
+    "source_sha256": "4d4cbb7bf34983941dcfab87c48a2f778c340e28f4acb5974fccdaf3d6ea3d14",
+    "documented_sha256": "9651c247878f70d0757a0b5e0ac4a6db11b657e0016401001112cdd1bc402894",
+    "definitions": [
+      "Controller"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/D-TAC/src/humanlm_project/rq4/tac/projection.py": {
+    "source_sha256": "a1f7b0bdbac15b9b33a59e1560bd73e1b4ca8e793dac2eca117cc5c2b6d4f211",
+    "documented_sha256": "7a3da31aa7836e390c4786de2b91f041457c982966a358088c9c45c3d072fb48",
+    "definitions": [
+      "FSDPGradientProjector",
+      "actor_projection"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/E/scripts/prepare_e_responder.py": {
+    "source_sha256": "14e08d6fdf41e355984146b8e0ebfdf8f9192437ed7f2b62188e95d9f6f2cf5c",
+    "documented_sha256": "a12fc0b117cf94066dabcdd68d890b1e84f4d7169caccf15645979778263e933",
+    "definitions": [
+      "prepare_expert",
+      "freeze_cache",
+      "bind_training"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/E/src/humanlm_project/research_data.py": {
+    "source_sha256": "30d243ad1fc9ce31e5dea9c1f1759634f12feb0b2d8317b61f495467aa24938c",
+    "documented_sha256": "de8e9f88c609b14cd660423ac66b77939572b5f420ebca2556888690a1d626fd",
+    "definitions": [
+      "build_state_cache",
+      "map_samples",
+      "training_messages",
+      "matched_eligibility"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/E/src/humanlm_project/research_evaluation.py": {
+    "source_sha256": "2cd94c3ed40d885705b5ea192420a167387541312c91760e49913b263c827f2d",
+    "documented_sha256": "4f0f669e2a8cbb099e06b525ae6c1b7c7562f65bb10f03e20cb1269e3dfdfabf",
+    "definitions": [
+      "requests_for",
+      "generation_manifest"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/E/src/humanlm_project/research_scoring.py": {
+    "source_sha256": "71a999857e8b95f3c4d4cde9e23f27fcd7292104efe223aa706214f8ceb10f17",
+    "documented_sha256": "22f3d1e087b20b554ec09090ce6b7f3f17bfa83360ee5878e04b0972d967de65",
+    "definitions": [
+      "score_jobs",
+      "scoring_prompt",
+      "parse_result"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/E/src/humanlm_project/training_data.py": {
+    "source_sha256": "d4400e1e0e73f6045f1f963150c177e691c3b8c120f193e5d833973ebfc48c46",
+    "documented_sha256": "a587ef3caa9ed4847f39dec1bf85fb110a83913609b5e99efc463dc11fdc5287",
+    "definitions": [
+      "prepare"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/J-orig/src/humanlm_project/research_data.py": {
+    "source_sha256": "30d243ad1fc9ce31e5dea9c1f1759634f12feb0b2d8317b61f495467aa24938c",
+    "documented_sha256": "de8e9f88c609b14cd660423ac66b77939572b5f420ebca2556888690a1d626fd",
+    "definitions": [
+      "build_state_cache",
+      "map_samples",
+      "training_messages",
+      "matched_eligibility"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/J-orig/src/humanlm_project/research_evaluation.py": {
+    "source_sha256": "2cd94c3ed40d885705b5ea192420a167387541312c91760e49913b263c827f2d",
+    "documented_sha256": "4f0f669e2a8cbb099e06b525ae6c1b7c7562f65bb10f03e20cb1269e3dfdfabf",
+    "definitions": [
+      "requests_for",
+      "generation_manifest"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/J-orig/src/humanlm_project/research_scoring.py": {
+    "source_sha256": "6de3508e86b1e078d06514219cd3876f747c6f5eb6e9ec086e2c41f1d81d2c98",
+    "documented_sha256": "17f6cecc42efe33cbb01dcde68b37294911637b72c529199d575129a0f40f4ee",
+    "definitions": [
+      "score_jobs",
+      "scoring_prompt",
+      "parse_result"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/J-orig/src/humanlm_project/rq2_d.py": {
+    "source_sha256": "d627b0ca7da45bd6876019675d978142481bc9b4f42eebd4b79f8c8344ae73f2",
+    "documented_sha256": "5ffab394d47aa1332717d70309718d7028fcdd012d650e953e0f749c2181bc78",
+    "definitions": [
+      "validate"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/J-orig/src/humanlm_project/training_data.py": {
+    "source_sha256": "d4400e1e0e73f6045f1f963150c177e691c3b8c120f193e5d833973ebfc48c46",
+    "documented_sha256": "a587ef3caa9ed4847f39dec1bf85fb110a83913609b5e99efc463dc11fdc5287",
+    "definitions": [
+      "prepare"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/PAC-R/src/humanlm_project/research_data.py": {
+    "source_sha256": "30d243ad1fc9ce31e5dea9c1f1759634f12feb0b2d8317b61f495467aa24938c",
+    "documented_sha256": "de8e9f88c609b14cd660423ac66b77939572b5f420ebca2556888690a1d626fd",
+    "definitions": [
+      "build_state_cache",
+      "map_samples",
+      "training_messages",
+      "matched_eligibility"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/PAC-R/src/humanlm_project/research_evaluation.py": {
+    "source_sha256": "2cd94c3ed40d885705b5ea192420a167387541312c91760e49913b263c827f2d",
+    "documented_sha256": "4f0f669e2a8cbb099e06b525ae6c1b7c7562f65bb10f03e20cb1269e3dfdfabf",
+    "definitions": [
+      "requests_for",
+      "generation_manifest"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/PAC-R/src/humanlm_project/research_scoring.py": {
+    "source_sha256": "6de3508e86b1e078d06514219cd3876f747c6f5eb6e9ec086e2c41f1d81d2c98",
+    "documented_sha256": "17f6cecc42efe33cbb01dcde68b37294911637b72c529199d575129a0f40f4ee",
+    "definitions": [
+      "score_jobs",
+      "scoring_prompt",
+      "parse_result"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/PAC-R/src/humanlm_project/rq2_d.py": {
+    "source_sha256": "af03bc328963fc626350b87e87d938a3936f18f495e83595186024321f2c8aa4",
+    "documented_sha256": "0490a02108382b760615418f23b997e9dbd7d8c2b8f890cf21779b623cb9bc0b",
+    "definitions": [
+      "validate"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/PAC-R/src/humanlm_project/training_data.py": {
+    "source_sha256": "d4400e1e0e73f6045f1f963150c177e691c3b8c120f193e5d833973ebfc48c46",
+    "documented_sha256": "a587ef3caa9ed4847f39dec1bf85fb110a83913609b5e99efc463dc11fdc5287",
+    "definitions": [
+      "prepare"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/TAC-R/scripts/prepare_e_responder.py": {
+    "source_sha256": "14e08d6fdf41e355984146b8e0ebfdf8f9192437ed7f2b62188e95d9f6f2cf5c",
+    "documented_sha256": "a12fc0b117cf94066dabcdd68d890b1e84f4d7169caccf15645979778263e933",
+    "definitions": [
+      "prepare_expert",
+      "freeze_cache",
+      "bind_training"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/TAC-R/src/humanlm_project/research_data.py": {
+    "source_sha256": "30d243ad1fc9ce31e5dea9c1f1759634f12feb0b2d8317b61f495467aa24938c",
+    "documented_sha256": "de8e9f88c609b14cd660423ac66b77939572b5f420ebca2556888690a1d626fd",
+    "definitions": [
+      "build_state_cache",
+      "map_samples",
+      "training_messages",
+      "matched_eligibility"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/TAC-R/src/humanlm_project/research_evaluation.py": {
+    "source_sha256": "2cd94c3ed40d885705b5ea192420a167387541312c91760e49913b263c827f2d",
+    "documented_sha256": "4f0f669e2a8cbb099e06b525ae6c1b7c7562f65bb10f03e20cb1269e3dfdfabf",
+    "definitions": [
+      "requests_for",
+      "generation_manifest"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/TAC-R/src/humanlm_project/research_scoring.py": {
+    "source_sha256": "71a999857e8b95f3c4d4cde9e23f27fcd7292104efe223aa706214f8ceb10f17",
+    "documented_sha256": "22f3d1e087b20b554ec09090ce6b7f3f17bfa83360ee5878e04b0972d967de65",
+    "definitions": [
+      "score_jobs",
+      "scoring_prompt",
+      "parse_result"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/TAC-R/src/humanlm_project/rq2_d.py": {
+    "source_sha256": "af03bc328963fc626350b87e87d938a3936f18f495e83595186024321f2c8aa4",
+    "documented_sha256": "0490a02108382b760615418f23b997e9dbd7d8c2b8f890cf21779b623cb9bc0b",
+    "definitions": [
+      "validate"
+    ],
+    "executable_ast": "identical"
+  },
+  "sources/TAC-R/src/humanlm_project/training_data.py": {
+    "source_sha256": "d4400e1e0e73f6045f1f963150c177e691c3b8c120f193e5d833973ebfc48c46",
+    "documented_sha256": "a587ef3caa9ed4847f39dec1bf85fb110a83913609b5e99efc463dc11fdc5287",
+    "definitions": [
+      "prepare"
+    ],
+    "executable_ast": "identical"
+  }
+}

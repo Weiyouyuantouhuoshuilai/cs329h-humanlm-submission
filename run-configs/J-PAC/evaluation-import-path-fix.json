@@ -1,0 +1,12 @@
+{
+  "time": 1796510071.8256164,
+  "failure": "Deployment omitted infra/research_modal_backend.py; project root also absent from Python import path",
+  "fix": "Copied byte-identical existing F1 evaluation adapter and root PYTHONPATH",
+  "adapter_source": "/workspace/cs329h-f1-response-20261205/infra/research_modal_backend.py",
+  "adapter_sha256": "9707ef0d68d533d172852f636cd714484e366c4822652453b81151d42ca29e46",
+  "training_restarted": false,
+  "model_or_Judge_change": false,
+  "budget_clock_reset": false,
+  "previous_pid": 667979,
+  "new_pid": 692594
+}

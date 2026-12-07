@@ -1,0 +1,34 @@
+{
+  "run_id": "four-gpu-opinion-20261128",
+  "status": "authorized_short_performance_test",
+  "dataset_candidate": "opinion-50p",
+  "seed": 0,
+  "gpu_type": "A100-80GB",
+  "gpu_count": 4,
+  "initial_model": "Qwen/Qwen3-8B",
+  "initial_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "initial_model_local": "/cache/models/qwen3-8b",
+  "schedule_horizon_steps": 4133,
+  "execution_stop_step": 8,
+  "timeout_seconds": 1800,
+  "api_cap_usd": 1.5,
+  "max_remote_invocations": 2,
+  "methodology_pending": [
+    "Original author full horizon/revision/subset unresolved; not formal Blog/Paper reproduction",
+    "4GPU capacity and warm throughput are the purpose of this short test"
+  ],
+  "budget_request": {
+    "total_cap_usd": 10,
+    "gpu_max_seconds": 1920,
+    "gpu_upper_usd": 5.33333334,
+    "api_usd": 1.5,
+    "cpu_ram_build_storage_usd": 1.5,
+    "safety_usd": 1.16666666
+  },
+  "authorization_file": "configs/four_gpu.authorization.json",
+  "retention_policy": "Performance-only short run: no new checkpoint/export or evaluation; persist logs and GPU samples.",
+  "startup_failure_reserved_gpu_seconds": 0,
+  "authorization_scope": "four-gpu-performance",
+  "runtime_overlay": "artifacts/training-bootstrap/runtime-v7",
+  "preflight_dir": "artifacts/four-gpu-bootstrap"
+}

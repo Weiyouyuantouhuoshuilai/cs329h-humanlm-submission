@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "stage_id": "open-judge-calibration-20261201",
+  "approved": true,
+  "authorization": "User approved both selected Judges, no manual review, complete in one pass within2-3h; conservative USD15 within proposed15-20 range",
+  "cap_usd": 15,
+  "created_unix": 1796135381.565803,
+  "deadline_unix": 1796144381.5658042,
+  "judges": [
+    "qwen32",
+    "gptoss120"
+  ],
+  "manual_review": false,
+  "source_stage": "rq1-public-qh-20261130",
+  "panel_size": 500,
+  "policies": [
+    "Q",
+    "H"
+  ],
+  "metrics": [
+    "R",
+    "S_six",
+    "D_six"
+  ],
+  "repeat_samples": 50,
+  "new_policy_generation": false,
+  "training": false,
+  "local_raw_payloads": false,
+  "workers": 96,
+  "rpm": 240
+}

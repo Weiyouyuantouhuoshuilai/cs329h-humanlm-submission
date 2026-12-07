@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "run_id": "research-com-native60-ossm-v1",
+  "condition": "Com-native",
+  "science": {
+    "initial_model": {
+      "repository": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "reference_model": {
+      "repository": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "recipe_revision": "6a7dbd3f143fc0a9af599ed7a458fc503341f846",
+    "verl_revision": "32705dc135c9a4a06f359361b3d394610ad07e0c",
+    "active_tasks": [
+      "communication"
+    ],
+    "conditioning": false,
+    "batch_size": 32,
+    "group_size": 4,
+    "global_mini_trajectories": 16,
+    "horizon": 60,
+    "learning_rate": 1e-06,
+    "warmup_steps": 0,
+    "scheduler": "constant",
+    "engine_max_tokens": 1024,
+    "penalty": null,
+    "identity_manifest_sha256": null,
+    "training_manifest_sha256": null,
+    "state_cache_sha256": null,
+    "seed": 0,
+    "judge_protocol": "humanlm-research-gptoss120-medium-v1",
+    "judges_sha256": "ad61fe250b3d9bf666fd0bab11bd9a5c847e528d07aa00bdea0b774579c1e8ae"
+  },
+  "resources": {
+    "gpu_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "tensor_parallel": 1,
+    "sequence_parallel": 1,
+    "evaluation_backend": "modal",
+    "storage_root": "/workspace/humanlm-cache/research"
+  },
+  "execution": {
+    "execute": false,
+    "stop_step": 60
+  }
+}

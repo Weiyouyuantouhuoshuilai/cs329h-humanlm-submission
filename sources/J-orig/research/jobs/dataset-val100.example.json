@@ -1,0 +1,6 @@
+{
+  "project_root": "/workspace/cs329h-research",
+  "split": "val",
+  "panel_size": 100,
+  "output": "/workspace/humanlm-cache/research/raw-val100"
+}

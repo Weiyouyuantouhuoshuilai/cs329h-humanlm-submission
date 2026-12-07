@@ -1,0 +1,3 @@
+# Extra source-audit dependencies used with an existing CPU torch environment.
+torchdata==0.11.0
+python-dotenv==1.1.1

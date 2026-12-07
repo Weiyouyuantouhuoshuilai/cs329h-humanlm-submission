@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-03",
+  "status": "proposal_only_not_authorized",
+  "paid_calls_this_task": 0,
+  "scope": {
+    "E1_steps": 100,
+    "E2_steps": 100,
+    "E_R_H_steps": 100,
+    "E_R_Q_steps": 100,
+    "responder_order": [
+      "H",
+      "Q"
+    ],
+    "formal_expert_horizon": 275,
+    "new_training_steps": 400,
+    "responder_gpu_count": 8
+  },
+  "prices_usd": {
+    "a100_sxm_80_gpu_hour": 2.19,
+    "running_storage_gb_month": 0.1,
+    "stopped_volume_gb_month": 0.2,
+    "modal_storage_gib_month": 0.09,
+    "training_input_per_million": 0.35,
+    "training_output_per_million": 0.75,
+    "eval_input_per_million": 0.05,
+    "eval_output_per_million": 0.25,
+    "api_fee_buffer": 1.06,
+    "observed_400step_training_judge_extrapolation": 23.203427223038553
+  },
+  "hardware": {
+    "preferred_same_host_gpus": "A100 SXM 80GB",
+    "volume_disk_gb": 2000,
+    "container_disk_gb": 100,
+    "ram_gib_recommended_min": 512,
+    "ray_cpus_per_four_gpu_run": 16,
+    "new_ssh_namespace": "RUNPOD_RQ3_SSH_*; do not overwrite old Pod settings"
+  },
+  "alternatives": {
+    "eight_gpu_parallel_experts": {
+      "gpu_count": 8,
+      "total_cpu_vcpu_recommended_min": 64,
+      "expert_schedule": "4+4 parallel",
+      "responder_schedule": "H then Q, each on all eight GPUs; global batch/group/mini unchanged",
+      "expected_lease_hours": [
+        10,
+        14
+      ],
+      "proposed_lease_cap_hours": 18,
+      "gpu_usd_per_hour": 17.52,
+      "gpu_cap_usd": 315.36,
+      "expected_execution_usd": [
+        220,
+        335
+      ],
+      "execution_cap_usd": 450,
+      "budget_lines_caps": {
+        "gpu": 315.36,
+        "running_disk": 6,
+        "modal_eval_gpu_cpu": 35,
+        "training_judge": 60,
+        "validation_judge": 12,
+        "cpu_capacity_probe": 2,
+        "transfer": 5,
+        "contingency": 14.64
+      },
+      "responder_eight_gpu_step_seconds_measured": false,
+      "expected_lease_hours_note": "Prior conservative range retained, not a measured eight-GPU responder forecast; revise after real prefix"
+    },
+    "four_gpu_serial_experts": {
+      "gpu_count": 4,
+      "total_cpu_vcpu_recommended_min": 32,
+      "expert_schedule": "E1 then E2",
+      "responder_schedule": "H then Q",
+      "expected_lease_hours": [
+        12,
+        17
+      ],
+      "proposed_lease_cap_hours": 20,
+      "gpu_usd_per_hour": 8.76,
+      "gpu_cap_usd": 175.2,
+      "expected_execution_usd": [
+        145,
+        240
+      ],
+      "execution_cap_usd": 300,
+      "budget_lines_caps": {
+        "gpu": 175.2,
+        "running_disk": 6,
+        "modal_eval_gpu_cpu": 35,
+        "training_judge": 60,
+        "validation_judge": 12,
+        "cpu_capacity_probe": 2,
+        "transfer": 5,
+        "contingency": 4.8
+      },
+      "status": "historical comparison, not selected after user clarification"
+    }
+  },
+  "workload": {
+    "nominal_training_group_judge_calls": 12800,
+    "policy_candidates_per_group_call": 4,
+    "training_rollout_sequences": 51200,
+    "expert_train_cache_rows": 4096,
+    "expert_train_cache_sequences": 24576,
+    "new_validation_D_calls": 4200,
+    "new_validation_response_RS_calls": 5600,
+    "new_validation_judge_calls": 9800,
+    "new_validation_response_sequences": 2800,
+    "new_validation_state_sequences": 4200,
+    "new_offline_generation_sequences": 31576
+  },
+  "validation_schedule": {
+    "experts": {
+      "25": 100,
+      "75": 100,
+      "100": 500
+    },
+    "fixed_H_with_expert_bundle": {
+      "25": 100,
+      "75": 100,
+      "100": 500
+    },
+    "H_responder": {
+      "0": "reuse selected expert-bundle fixed-H evaluation",
+      "25": 100,
+      "50": 100,
+      "75": 100,
+      "100": 500
+    },
+    "Q_responder": {
+      "0": 500,
+      "25": 100,
+      "50": 100,
+      "75": 100,
+      "100": 500
+    },
+    "additional_export_without_immediate_eval": [
+      50
+    ],
+    "no_automatic_expert_extension_or_checkpoint_cartesian_grid": true
+  },
+  "storage": {
+    "full_training_checkpoints": 8,
+    "estimated_full_checkpoint_gb": 98.3,
+    "inference_exports": 16,
+    "estimated_inference_export_gb": 16.4,
+    "checkpoint_and_export_gb": 1048.8,
+    "working_peak_gb": [
+      1200,
+      1500
+    ],
+    "optional_remote_archive_to_end_December_cap_usd": 100,
+    "archive_envelope_decimal_gb": 1200,
+    "archive_billing_days_envelope": 29,
+    "HF_identity_is_pro": false,
+    "HF_free_private_storage_not_assumed_sufficient": true,
+    "eight_gpu_execution_plus_archive_cap_usd": 550,
+    "four_gpu_execution_plus_archive_cap_usd": 400
+  },
+  "test_optional_not_in_core_quote": {
+    "example_panel_rows": 3364,
+    "systems": "H0/H100/Q0/Q100 with the identical selected expert bundle",
+    "expert_state_sequences": 20184,
+    "response_sequences": 13456,
+    "RS_judge_calls": 26912,
+    "additional_cap_usd": 100,
+    "needs_frozen_test_ids_and_protocol_before_execution": true,
+    "no_extra_direct_D_test_scoring_in_this_add_on": true
+  },
+  "throughput": {
+    "old_Pod_estimated_training_RPM": 49.0,
+    "new_eight_gpu_experts_RPM_range": [
+      42.7,
+      54.9
+    ],
+    "combined_training_RPM_range": [
+      92,
+      105
+    ],
+    "desired_combined_capacity_with_headroom_RPM": 150,
+    "rough_token_demand_per_minute": [
+      400000,
+      700000
+    ],
+    "cross_Pod_rate_gate_exists": false,
+    "local_gate_accounts_for_TPM": false,
+    "CEREBRAS_API_KEY_present": false,
+    "CPU_probe_only_after_approval": {
+      "distinct_recorded_groups": [
+        300,
+        500
+      ],
+      "minutes": [
+        5,
+        10
+      ],
+      "budget_usd": 2,
+      "purpose": "realized sustained capacity, not headline RPM or guaranteed SLA"
+    },
+    "eight_gpu_responder_demand_formula": "32 * 60 / measured_step_seconds group RPM; do not infer twofold speedup or change group count",
+    "BYOK_CPU_probe_passed": true,
+    "validated_unique_groups": 500,
+    "validated_max_mixed_group_RPM": 119.58052586619466,
+    "reported_probe_usd_all_attempts": 0.8612884000000003,
+    "old_shared_pool_fixed": false,
+    "actual_new_key_env": "OPENROUTER_API_KEY_BYOK",
+    "initial_training_min_spacing_seconds": 0.75,
+    "initial_training_shared_RPM": 80
+  },
+  "conditions": [
+    "No new Pod, Judge invocation or cloud upload during local proposal work",
+    "Exact new Pod quote supersedes public list price; no credits deducted from estimates",
+    "No fee budget re-used from existing JCN run",
+    "Direct Cerebras adapter and account capacity not validated; no automatic provider or Judge change",
+    "Lease clock starts at Pod creation; stopping a trainer does not stop GPU billing",
+    "No automatic stop/terminate authority assumed; agree a stop mechanism before execution",
+    "Training, raw data, weights and analyses stay on remote hosts; local code/docs/small metadata only"
+  ],
+  "sources": {
+    "runpod_pricing": "https://www.runpod.io/pricing",
+    "runpod_storage": "https://docs.runpod.io/pods/storage/types",
+    "modal_pricing": "https://modal.com/pricing",
+    "cerebras_limits": "https://inference-docs.cerebras.ai/support/rate-limits",
+    "training_provider_price": "https://openrouter.ai/provider/cerebras",
+    "HF_storage": "https://huggingface.co/docs/hub/storage-limits"
+  }
+}

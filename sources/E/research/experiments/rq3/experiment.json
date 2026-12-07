@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "experiment_id": "rq3-q0-core200-v3",
+  "status": "offline_checked_ready_for_review",
+  "spec": "SPEC_CORE200_V3_ZH.md",
+  "run_namespace": "rq3-",
+  "remote_storage_namespace": "/workspace/humanlm-cache/research/rq3",
+  "entry": "python -m humanlm_project.rq3.core200",
+  "initial_expert_stop": 200,
+  "formal_expert_horizon": 276,
+  "default_responder": "Q_proposed_deferred",
+  "baseline": "compatible native-identity Q0 endpoint; no dependency on J training completion",
+  "expert_groups": {
+    "E1": [
+      "stance",
+      "value",
+      "goal"
+    ],
+    "E2": [
+      "emotion",
+      "belief",
+      "communication"
+    ]
+  },
+  "optional_extensions": [],
+  "paid_execution_approved": false,
+  "local_acceptance": "artifacts/rq3-local-acceptance.json",
+  "new_paid_calls": 0,
+  "responder_adaptation": {
+    "initial_model": {
+      "repository": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "status": "deferred_not_scheduled",
+    "order": [],
+    "horizon_per_run": null,
+    "execution_target_per_run": null,
+    "same_frozen_expert_cache": true,
+    "paid_execution_approved": false
+  },
+  "identity_fix": false,
+  "panel_size": 500,
+  "common_baseline_document": "docs/J_ORIG_SHARED_BASELINE_20261204_ZH.md",
+  "training_order": [
+    "E1",
+    "E2"
+  ],
+  "training_gpu_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "expert_initial_model": {
+    "repository": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+  },
+  "KL_reference": {
+    "repository": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+  },
+  "evaluation_steps": [
+    0,
+    25,
+    75,
+    125,
+    175,
+    200
+  ],
+  "evaluation_tasks": [
+    "response",
+    "stance",
+    "emotion",
+    "belief",
+    "value",
+    "goal",
+    "communication"
+  ],
+  "metrics": [
+    "R",
+    "S_six",
+    "D_six"
+  ]
+}

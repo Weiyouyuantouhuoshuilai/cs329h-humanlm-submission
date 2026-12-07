@@ -1,0 +1,111 @@
+{
+  "source_receipt": "verification/rq4_tac_source.json",
+  "step0": "Reused existing J-orig J0 scores.",
+  "endpoints": {
+    "J-TAC/025": {
+      "accepted_score_jobs": 3993,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": false,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 3500
+    },
+    "J-TAC/075": {
+      "accepted_score_jobs": 4000,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": false,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 3500
+    },
+    "J-TAC/125": {
+      "accepted_score_jobs": 3996,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": false,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 3500
+    },
+    "J-TAC/175": {
+      "accepted_score_jobs": 3998,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": false,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 3500
+    },
+    "J-TAC/200": {
+      "accepted_score_jobs": 3999,
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": false,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 3500
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "run-configs/D-PAC/archived-control/bindings.json": {
+    "archive": "04_RQ4/F1_DPAC/Pod1.tar.gz",
+    "member": "rq4-dpac-after-d-response-control-20261204/bindings.json",
+    "sha256": "47e0ca9a7af1bcea12f180b7f3a269b4b76b232b955bbceb5e3b61f2e76108bc"
+  },
+  "run-configs/D-PAC/archived-control/resolved.json": {
+    "archive": "04_RQ4/F1_DPAC/Pod1.tar.gz",
+    "member": "rq4-dpac-after-d-response-control-20261204/resolved.json",
+    "sha256": "05942d0a835557dd8b99aa8e944fe88be6835173b38ad58196407071669e6fc1"
+  },
+  "run-configs/D-PAC/archived-control/stage.json": {
+    "archive": "04_RQ4/F1_DPAC/Pod1.tar.gz",
+    "member": "rq4-dpac-after-d-response-control-20261204/stage.json",
+    "sha256": "7d7344784ba93490506c917a8fd3ed6e5af78a233f83980cb925454d4e1d7692"
+  },
+  "run-configs/D-PAC/archived-control/training200_completion_proof.json": {
+    "archive": "04_RQ4/F1_DPAC/Pod1.tar.gz",
+    "member": "rq4-dpac-after-d-response-control-20261204/training200_completion_proof.json",
+    "sha256": "f0965b96c370dfc745f4b778475a3e4154e209c1de6512a120e32531e53a689d"
+  },
+  "run-configs/D-TAC/archived-control/active_invocation.json": {
+    "archive": "04_RQ4/D_TAC/Pod2.tar.gz",
+    "member": "rq4-tac-v1/runs/rq4-tac-q-native-v1/active_invocation.json",
+    "sha256": "bde40e8fe4a78482c2fedd31b4b9e65a693301ee33006f4fba57e9d43cb386f0"
+  },
+  "run-configs/D-TAC/archived-control/latest_checkpointed_iteration.txt": {
+    "archive": "04_RQ4/D_TAC/Pod2.tar.gz",
+    "member": "rq4-tac-v1/runs/rq4-tac-q-native-v1/latest_checkpointed_iteration.txt",
+    "sha256": "0f8ef3377b30fc47f96b48247f463a726a802f62f3faa03d56403751d2f66c67"
+  },
+  "run-configs/D-TAC/archived-control/research_run_identity.json": {
+    "archive": "04_RQ4/D_TAC/Pod2.tar.gz",
+    "member": "rq4-tac-v1/runs/rq4-tac-q-native-v1/research_run_identity.json",
+    "sha256": "e13dbe784e57936895a7b016147ba7f23f86c13d0d3bdc5cb4ede121c11e6216"
+  }
+}

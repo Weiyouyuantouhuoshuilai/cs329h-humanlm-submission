@@ -1,0 +1,21 @@
+{
+  "approved": false,
+  "judge_protocol": "humanlm-research-gptoss120-medium-v1",
+  "judges_sha256": "ad61fe250b3d9bf666fd0bab11bd9a5c847e528d07aa00bdea0b774579c1e8ae",
+  "B_status": "paused_pending_shared_second_stage_prompt_discussion",
+  "new_training_steps": 0,
+  "quote_checked_date": "2026-12-02",
+  "quote_sources": [
+    "https://openrouter.ai/openai/gpt-oss-120b",
+    "https://modal.com/pricing"
+  ],
+  "scope": "A_completed_cached_results",
+  "new_API_calls": 0,
+  "new_GPU_calls": 0,
+  "new_cloud_CPU_calls": 0,
+  "total_new_cost_usd": 0,
+  "requires_Pod": false,
+  "entry": "scripts/report_A_baseline.py",
+  "optional_remote_replay_cap_usd": 1,
+  "optional_remote_replay_note": "Not required for A completion; separate unapproved CPU-only proposal."
+}

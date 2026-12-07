@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "scope": "humanlm-research-stage",
+  "approved": true,
+  "stage_id": "rq4_dpac_v11",
+  "total_cap_usd": 1000000000.0,
+  "deadline_unix": 1796541817.707529,
+  "pod_lease_excluded_from_cap": true,
+  "storage_ceiling_usd": 3,
+  "max_api_requests": 48000,
+  "training_stop_ceiling_by_run": {
+    "rq4-dpac-q-native-v11": 200
+  },
+  "training_rpm": 600,
+  "evaluation_rpm": 600,
+  "modal_volume_name": "cs329h-humanlm-training",
+  "ledger_path": "/workspace/humanlm-cache/research/rq4-dpac-v11/shared/rq4_dpac_v11_total_budget.json",
+  "evaluation_compute_ceiling_by_target": {},
+  "actions": {
+    "train/rq4-dpac-q-native-v11": "1885df12e9a4255b2337c2c8bcb30ca9476b4b221ceaaa250aeb3f33b7b722f4",
+    "preflight/rq4-dpac-q-native-v11": "1885df12e9a4255b2337c2c8bcb30ca9476b4b221ceaaa250aeb3f33b7b722f4",
+    "export/rq4-dpac-q-native-v11": "1885df12e9a4255b2337c2c8bcb30ca9476b4b221ceaaa250aeb3f33b7b722f4",
+    "rq4-evaluation/rq4-dpac-q-native-v11": "80b7004e9696a1ce9286acce055dcda49e54a79760f133f48b8133b68e950db8",
+    "model/snap-stanford/humanlm-opinion": "ebd581f613d85db6718f3b82ab930e2011aa547dc34c05a5172af3243900ecda"
+  },
+  "rq4_evaluation": {
+    "run": "rq4-dpac-q-native-v11",
+    "science_sha256": "86375a5dc38e6c25ff0abb434f700006652dd289b81c829a156ec3c30180cc84",
+    "direct_steps": [
+      25,
+      75,
+      125,
+      175,
+      200
+    ],
+    "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+    "conditioned_model": {
+      "repository": "snap-stanford/humanlm-opinion",
+      "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+    },
+    "control": "d-state-q-native-20261204-v1"
+  },
+  "export_steps_by_run": {
+    "rq4-dpac-q-native-v11": [
+      25,
+      75,
+      125,
+      175,
+      200
+    ]
+  },
+  "budget_unlimited": true,
+  "human_budget_cap_usd": null,
+  "started_unix": 1796455417.707529,
+  "authorization_source": "User authorized serial D-PAC after D response; experiment budget unlimited; source v1.1 semantics unchanged"
+}

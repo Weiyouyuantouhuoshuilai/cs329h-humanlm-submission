@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "scope": "humanlm-research-stage",
+  "stage_id": "e_core200_h100_20261204_v1",
+  "approved": true,
+  "total_cap_usd": 450,
+  "started_unix": 1796408677.1014273,
+  "deadline_unix": 1796451877.1014273,
+  "max_api_requests": 200000,
+  "pod_lease_excluded_from_cap": true,
+  "storage_ceiling_usd": 10,
+  "ledger_path": "/workspace/humanlm-cache/research/e-core200-v3/shared/e_core200_h100_20261204_v1_total_budget.json",
+  "rate_state_path": "/workspace/humanlm-cache/research/e-core200-v3/shared/training_api_rate.json",
+  "modal_volume_name": "cs329h-humanlm-training",
+  "evaluation_workers": 64,
+  "evaluation_rpm": 600,
+  "allowed_runs": [
+    "rq3-e1-q0-core200-v3",
+    "rq3-e2-q0-core200-v3"
+  ],
+  "actions": {
+    "preflight/rq3-e1-q0-core200-v3": "dbb38ee33e03f45c2c7096e2a643bbd62b5fa1e8fe7bea77eb7d32acc7c04915",
+    "train/rq3-e1-q0-core200-v3": "dbb38ee33e03f45c2c7096e2a643bbd62b5fa1e8fe7bea77eb7d32acc7c04915",
+    "export/rq3-e1-q0-core200-v3": "dbb38ee33e03f45c2c7096e2a643bbd62b5fa1e8fe7bea77eb7d32acc7c04915",
+    "eval/E1_175": "d94366051486cd1ae237a48c5f1a3642a9572e0d87ca0418d731a38c65f02ed9",
+    "score/E1_175": "d94366051486cd1ae237a48c5f1a3642a9572e0d87ca0418d731a38c65f02ed9",
+    "eval/E1_200": "2de6c89627c504f0591d44d70a643e04b404fb21ad89440889cdedc069762c93",
+    "score/E1_200": "2de6c89627c504f0591d44d70a643e04b404fb21ad89440889cdedc069762c93"
+  },
+  "training_stop_ceiling_by_run": {
+    "rq3-e1-q0-core200-v3": 200,
+    "rq3-e2-q0-core200-v3": 200
+  },
+  "export_steps_by_run": {
+    "rq3-e1-q0-core200-v3": [
+      25,
+      75,
+      125,
+      175,
+      200
+    ],
+    "rq3-e2-q0-core200-v3": [
+      25,
+      75,
+      125,
+      175,
+      200
+    ]
+  },
+  "note": "User approved E1/E2 serial 8xH100 each200, same500 fullRSD; US450/12h excludes Pod. No responder. No clock reset.",
+  "evaluation_rate_state_path": "/workspace/humanlm-cache/research/e-core200-v3/shared/all_evaluation_api_rate.json",
+  "endpoint_workers": 4,
+  "evaluation_compute_ceiling_by_target": {
+    "E1_175": 6.0,
+    "E1_200": 6.0
+  }
+}

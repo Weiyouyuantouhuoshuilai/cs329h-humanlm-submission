@@ -1,0 +1,27 @@
+{
+  "approved": false,
+  "judge_protocol": "humanlm-research-gptoss120-medium-v1",
+  "judges_sha256": "ad61fe250b3d9bf666fd0bab11bd9a5c847e528d07aa00bdea0b774579c1e8ae",
+  "B_status": "paused_pending_shared_second_stage_prompt_discussion",
+  "new_training_steps": 0,
+  "quote_checked_date": "2026-12-02",
+  "quote_sources": [
+    "https://openrouter.ai/openai/gpt-oss-120b",
+    "https://modal.com/pricing"
+  ],
+  "scope": "four_candidate_validation_only",
+  "groups": 56,
+  "candidates_per_group": 4,
+  "nominal_calls": 168,
+  "maximum_API_attempts": 504,
+  "API_service_storage_reserve_cap_usd": 5,
+  "expected_API_scenario_usd": 0.2856,
+  "scenario_note": "Assumed 4k input + 6k output tokens per call including reasoning; not measured group cost.",
+  "coordinator": "Prepared Pod CPU entry; 2vCPU / 8GiB is enough; no new policy GPU or judge weight download.",
+  "pod_actual_whole_lease_usd_per_hour": null,
+  "lease_max_hours": 1,
+  "lease_ceiling_usd": null,
+  "total_proposed_cap_usd": null,
+  "no_dedicated_8GPU_Pod_recommended": true,
+  "next_gate": "Bind an actual coordinator quote and total budget before paid execution; do not reuse old authorizations."
+}

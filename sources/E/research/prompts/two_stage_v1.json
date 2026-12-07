@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "protocol": {
+    "version": "humanlm-explicit-state-guidance-v1",
+    "instructions_sha256": "975ef0d9e0b57c775f80bc344cccec739346b963b13a5c3a494ac91f3e1b4e3e",
+    "placement": "append_to_original_system_prompt",
+    "serialization": "json.ensure_ascii_false.sort_keys_true",
+    "fields": [
+      "belief",
+      "communication",
+      "emotion",
+      "goal",
+      "stance",
+      "value"
+    ],
+    "approval_date": "2026-12-02"
+  },
+  "approved_by_user": true,
+  "approval_date": "2026-12-02",
+  "official_commit": "6a7dbd3f143fc0a9af599ed7a458fc503341f846",
+  "stage1": {
+    "stance": {
+      "source": "system_prompts/sebvgcr_stance.txt",
+      "sha256": "f4fe7cb5ed6ac690f9a5dfcbb4fa8f6cb400a7f8769fdf4fb295d7b655de600b",
+      "document_snapshot": "docs/prompts/two_stage_v1/stage1_stance.txt",
+      "thinking": false
+    },
+    "emotion": {
+      "source": "system_prompts/sebvgcr_emotion.txt",
+      "sha256": "9f732467b747cecf8ecc5a43c8d5d0da16add47d53cf7c3f170e64a1adb9d0a4",
+      "document_snapshot": "docs/prompts/two_stage_v1/stage1_emotion.txt",
+      "thinking": false
+    },
+    "belief": {
+      "source": "system_prompts/sebvgcr_belief.txt",
+      "sha256": "05d8d5a6e5c2f94664686733177c693e1736873fed2bb7e782aba570aa4e0049",
+      "document_snapshot": "docs/prompts/two_stage_v1/stage1_belief.txt",
+      "thinking": false
+    },
+    "value": {
+      "source": "system_prompts/sebvgcr_value.txt",
+      "sha256": "56b31f6713b3ab8ff13c11587a3f65ed438be4d17e4ede22bb6e7678c6f846e0",
+      "document_snapshot": "docs/prompts/two_stage_v1/stage1_value.txt",
+      "thinking": false
+    },
+    "goal": {
+      "source": "system_prompts/sebvgcr_goal.txt",
+      "sha256": "6e1fce7a8dea5d62303fb82719da13377390b5085374995114bf06e8bf18dc0c",
+      "document_snapshot": "docs/prompts/two_stage_v1/stage1_goal.txt",
+      "thinking": false
+    },
+    "communication": {
+      "source": "system_prompts/sebvgcr_communication.txt",
+      "sha256": "0e36728231e8771ff76861ceccc6b73b50ddb418848523b855fd8492eb1c3c78",
+      "document_snapshot": "docs/prompts/two_stage_v1/stage1_communication.txt",
+      "thinking": false
+    }
+  },
+  "stage2": {
+    "evaluation_base_sources": [
+      "system_prompts/base.txt",
+      "state_config/r.json"
+    ],
+    "training_base_source": "system_prompts/sebvgcr_response.txt",
+    "instructions_source": "src/humanlm_project/prompt_templates/predicted_states_v1.txt",
+    "thinking": true,
+    "train_and_eval_bodies_unmodified": true,
+    "field_order": [
+      "belief",
+      "communication",
+      "emotion",
+      "goal",
+      "stance",
+      "value"
+    ]
+  },
+  "cache": {
+    "stage1_request_protocol_changed": false,
+    "prefer_existing_H_validation_six_states": true,
+    "target_reply_in_policy_inputs": false
+  },
+  "D_design_status": "pending_user_confirmation",
+  "RQ3_status": "state_training_interfaces_only_conditioned_response_extension_not_yet_scheduled",
+  "official_repository": "https://github.com/zou-group/humanlm",
+  "official_source_sha256": {
+    "system_prompts/base.txt": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+    "state_config/r.json": "9950e0c9f5cc9bb429b1ec1bb77d1f5f6d71e77e55cc7df82452398428ec7617",
+    "system_prompts/sebvgcr_response.txt": "d81c65d567e477056f3d050986b680a148c7122207660f53502174d05ee6bfa6"
+  }
+}

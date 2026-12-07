@@ -1,0 +1,44 @@
+{
+  "status": "verified_saved_scores",
+  "run": "D-TAC",
+  "step": 200,
+  "source_scores": "Pod2/d-tac-20261204/endpoints/evaluations/TAC_200/scores.jsonl",
+  "source_scores_sha256": "3f65a5782bbbffe57bb0667c92dcefa0b133080e00d3335e7fe2c941e32f77bd",
+  "source_summary_sha256": "0ff6556b54c81f62968fe0c84941c3a3d2b1936e8e062fc4ee815c65d0af5388",
+  "validation_raw_sha256": "8e62c6b03320e67bafc2d1e53ec31dd93d617ae866cd8bbf96c6ee483658e877",
+  "validation_ordered_id_sha256": "7ff03e86911e685239eebc22a0070cfcde9af5fcc3a9ed675db7ee64ef57906c",
+  "requested_score_jobs": 4000,
+  "accepted_score_jobs": 3995,
+  "missing_score_jobs": [
+    {
+      "panel_index_0_based": 48,
+      "score_job": "response_states"
+    },
+    {
+      "panel_index_0_based": 153,
+      "score_job": "response_states"
+    },
+    {
+      "panel_index_0_based": 217,
+      "score_job": "response"
+    },
+    {
+      "panel_index_0_based": 234,
+      "score_job": "response_states"
+    },
+    {
+      "panel_index_0_based": 263,
+      "score_job": "response_states"
+    }
+  ],
+  "missing_counts_by_job": {
+    "response_states": 4,
+    "response": 1
+  },
+  "valid_samples": {
+    "R": 499,
+    "S": 496,
+    "D": 500
+  },
+  "missing_value_in_portable_inputs": null
+}

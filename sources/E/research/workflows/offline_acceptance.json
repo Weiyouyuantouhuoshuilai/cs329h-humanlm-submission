@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-01 America/Toronto",
+  "scope": "RQ2 A/B/C/N/D local source preparation",
+  "cpu_tests": {
+    "run": 50,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0
+  },
+  "resolved_shell_hydra_cases": 8,
+  "resource_arithmetic_profiles": [
+    2,
+    4,
+    8
+  ],
+  "runtime_profiles": [
+    "sequential4",
+    "candidate4plus4"
+  ],
+  "all_workflow_references_checked": "synthetic_receipts_only",
+  "project_source_sha256": "030b4d55ae2eb66585978922d9d4d23859642feca80df33613c9e74fab3bd12f",
+  "training_or_model_or_judge_or_cloud_calls": 0,
+  "raw_data_downloaded": false,
+  "actual_parquet_tokenizer_gpu_update": "pending_new_Pod_acceptance",
+  "new_financial_authorization": false,
+  "independent_of_P0_Jfix_conclusions": true
+}

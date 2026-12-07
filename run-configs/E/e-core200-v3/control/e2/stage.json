@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "scope": "humanlm-research-stage",
+  "stage_id": "e_core200_h100_20261204_v1",
+  "approved": true,
+  "total_cap_usd": 450,
+  "started_unix": 1796408677.1014273,
+  "deadline_unix": 1796457600.0,
+  "max_api_requests": 200000,
+  "pod_lease_excluded_from_cap": true,
+  "storage_ceiling_usd": 10,
+  "ledger_path": "/workspace/humanlm-cache/research/e-core200-v3/shared/e_core200_h100_20261204_v1_total_budget.json",
+  "rate_state_path": "/workspace/humanlm-cache/research/e-core200-v3/shared/training_api_rate.json",
+  "modal_volume_name": "cs329h-humanlm-training",
+  "evaluation_workers": 64,
+  "evaluation_rpm": 600,
+  "allowed_runs": [
+    "rq3-e1-q0-core200-v3",
+    "rq3-e2-q0-core200-v3"
+  ],
+  "actions": {
+    "preflight/rq3-e2-q0-core200-v3": "b2e46577875497e3286fa3ae73443606177c5d3d85889584986554a93a0b7e4a",
+    "train/rq3-e2-q0-core200-v3": "b2e46577875497e3286fa3ae73443606177c5d3d85889584986554a93a0b7e4a",
+    "export/rq3-e2-q0-core200-v3": "b2e46577875497e3286fa3ae73443606177c5d3d85889584986554a93a0b7e4a",
+    "eval/E2_25": "c975792b16fad3b6b10add55b65b432e32469d7d36324b1faf8202365f693192",
+    "score/E2_25": "c975792b16fad3b6b10add55b65b432e32469d7d36324b1faf8202365f693192",
+    "eval/E2_75": "64f15bc4d85e4a1bf34f0f77adf685081023f6805e5cf8982e4c433a2d6fd0fe",
+    "score/E2_75": "64f15bc4d85e4a1bf34f0f77adf685081023f6805e5cf8982e4c433a2d6fd0fe",
+    "eval/E2_125": "152dd6d8994284736ab22ccd6e57ba80ae7e44f3c5e7694044d416b9919c278c",
+    "score/E2_125": "152dd6d8994284736ab22ccd6e57ba80ae7e44f3c5e7694044d416b9919c278c",
+    "eval/E2_175": "b665741689291f545ca60fcbfaa980f17e5fca96df8a71192f373f49a5b8aeda",
+    "score/E2_175": "b665741689291f545ca60fcbfaa980f17e5fca96df8a71192f373f49a5b8aeda",
+    "eval/E2_200": "a1f54b53d54c70706aaa5d1c612a2540b72bd0c8528c2d4905ea0dac0c11ced8",
+    "score/E2_200": "a1f54b53d54c70706aaa5d1c612a2540b72bd0c8528c2d4905ea0dac0c11ced8"
+  },
+  "training_stop_ceiling_by_run": {
+    "rq3-e1-q0-core200-v3": 200,
+    "rq3-e2-q0-core200-v3": 200
+  },
+  "export_steps_by_run": {
+    "rq3-e1-q0-core200-v3": [
+      25,
+      75,
+      125,
+      175,
+      200
+    ],
+    "rq3-e2-q0-core200-v3": [
+      25,
+      75,
+      125,
+      175,
+      200
+    ]
+  },
+  "note": "User approved E1/E2 serial 8xH100 each200, same500 fullRSD; US450/12h excludes Pod. No responder. No clock reset.",
+  "evaluation_rate_state_path": "/workspace/humanlm-cache/research/e-core200-v3/shared/all_evaluation_api_rate.json",
+  "endpoint_workers": 4,
+  "evaluation_compute_ceiling_by_target": {
+    "E2_25": 6.0,
+    "E2_75": 6.0,
+    "E2_125": 6.0,
+    "E2_175": 6.0,
+    "E2_200": 6.0
+  },
+  "original_deadline_unix": 1796451877.1014273
+}

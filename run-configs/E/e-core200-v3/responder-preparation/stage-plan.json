@@ -1,0 +1,64 @@
+{
+  "initialization": {
+    "repository": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+  },
+  "training_steps": 200,
+  "checkpoint_steps": [
+    0,
+    25,
+    75,
+    125,
+    175,
+    200
+  ],
+  "eval_mode": "same fixed500 R/S (conditioned), own D (direct), six dimensions, existing J0 D reuse",
+  "expert_nodes": {
+    "E1": 200,
+    "E2": 200
+  },
+  "prediction_routes": {
+    "E1": [
+      "stance",
+      "value",
+      "goal"
+    ],
+    "E2": [
+      "emotion",
+      "belief",
+      "communication"
+    ]
+  },
+  "train_pool_rows": 8192,
+  "train_pool": "/workspace/humanlm-cache/research/e-core200-v3/responder-preparation/train-pool8192",
+  "nominal_cache_generations": 49152,
+  "paid_calls_this_preparation": 0,
+  "validated": {
+    "valid_plan": true,
+    "execution_ready": false,
+    "missing_assets": [
+      "identity_manifest_sha256",
+      "training_manifest_sha256",
+      "state_cache_sha256"
+    ],
+    "science_sha256": "13e6e8a3c33137d442c3ddb5697e503562730a56d2e6a8418cc84f78c1e9b9d9",
+    "resources_sha256": "ee0081755f27f25f21234da02b5f90eefe2146622684e26904496c57cdbfe161",
+    "rollouts_per_step": 128,
+    "optimizer_updates_per_step": 8,
+    "training_prompt_exposures": 6400,
+    "explicit_group_tasks": [
+      "response"
+    ],
+    "full_reward_schema": [
+      "stance",
+      "emotion",
+      "belief",
+      "value",
+      "goal",
+      "communication",
+      "response"
+    ],
+    "gpu_profile_status": "arithmetic_only_not_gpu_validated"
+  },
+  "formal_horizon": 200
+}

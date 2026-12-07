@@ -1,0 +1,19 @@
+{
+  "run_id": "gate-a-opinion-20261127",
+  "scientific_config_sha256": "a489dfdaf271bae045f46939f1c3cd31ee17921f426bf29c1da801b2e085f6eb",
+  "authorization_basis": "User reaffirmed continuous execution; redistribute engineering limits within existing USD50/3600s, no new financial authorization claimed",
+  "cap_usd": 50,
+  "max_remote_invocations": 3,
+  "timeout_seconds": 1000,
+  "startup_timeout_seconds": 60,
+  "prior_metered_gpu_seconds": 1501.3507032,
+  "prior_gpu_seconds_ceiling": 1600,
+  "startup_failure_reserved_seconds": 900,
+  "gpu_total_seconds_cap": 3600,
+  "checkpoint_frequency": 10000,
+  "validation_frequency": 10000,
+  "native_gpu_forward_step": 2,
+  "validation_size": 3,
+  "model_data_optimizer_horizon_changed": false,
+  "billing_snapshot": "artifacts/training-bootstrap/modal_billing_report.json"
+}

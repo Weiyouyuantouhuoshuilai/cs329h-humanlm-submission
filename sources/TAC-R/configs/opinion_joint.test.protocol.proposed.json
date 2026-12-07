@@ -1,0 +1,63 @@
+{
+  "status": "included_in_current_scope_budget_not_authorized",
+  "scope": "Single-run HumanLM-Opinion joint reproduction; one final held-out evaluation",
+  "parent_run_id": "opinion-joint-276-eight-gpu-20261128",
+  "dataset": {
+    "repository": "snap-stanford/humanual-opinion",
+    "revision": "26afa1a5cfbc2d4318be56ffe0851c29e1b38b81",
+    "split": "test",
+    "all_rows": true,
+    "expected_rows_from_metadata": 3364,
+    "content_downloaded_for_this_proposal": false
+  },
+  "checkpoint_selection": {
+    "rule": "fixed_step175_before_any_test_scores",
+    "step": 175,
+    "reason": "Author explicitly selected step175 after full276-step run; match released-checkpoint position",
+    "evaluate_step276_as_additional_test_model": false,
+    "validation_best_can_be_reported_descriptively_but_not_silently_substituted": true
+  },
+  "decoding": {
+    "enable_thinking": true,
+    "temperature": 0.4,
+    "top_p": 1.0,
+    "top_k": -1,
+    "n": 1,
+    "max_new_tokens": 1024,
+    "no_repeat_ngram_size": 4,
+    "same_official_template_and_response_prompt_as_blog": true,
+    "seed": 0
+  },
+  "judge": {
+    "model": "anthropic/claude-haiku-4.5",
+    "canonical_model": "anthropic/claude-4.5-haiku-20251001",
+    "upstream_provider": "Anthropic",
+    "max_tokens": 4096,
+    "input_usd_per_million": 1,
+    "output_usd_per_million": 5,
+    "temperature": 0
+  },
+  "metrics": [
+    "overall_response_alignment",
+    "belief",
+    "goal",
+    "value",
+    "stance",
+    "emotion",
+    "communication"
+  ],
+  "scoring": {
+    "one_overall_call_and_one_joint_six_state_call_per_example": true,
+    "rubric_source": "pinned HumanLM state_reward and state_reward_on_response",
+    "no_test_based_model_prompt_or_training_tuning": true,
+    "technical_failures_not_fake_zero": true,
+    "report_missing_invalid_and_coverage": true,
+    "primary_aggregation": "Per-example mean on official0-to1 scores; also report times100 in Paper tables; distinguish alignment score from accuracy",
+    "incomplete_coverage_not_claimed_as_complete_test_reproduction": true
+  },
+  "test_authorization_file": "configs/opinion_joint.test.authorization.json",
+  "requires_explicit_approval_including_test": true,
+  "freeze_produced_export_identity_before_evaluation": true,
+  "budget_reference": "configs/opinion_joint.proposed.json",
+  "validation_protocol": "configs/opinion_joint.evaluation.protocol.proposed.json"
+}

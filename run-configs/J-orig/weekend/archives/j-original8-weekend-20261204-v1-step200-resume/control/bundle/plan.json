@@ -1,0 +1,24 @@
+{
+  "run_id": "j-original8-weekend-20261204-v1",
+  "runtime_profile": "weekend-v8",
+  "identity_fix": false,
+  "gpus": 8,
+  "horizon": 276,
+  "execute_stop": 200,
+  "native_dataset": true,
+  "engine_cap_added": false,
+  "extra_training_or_probe": false,
+  "evaluation_nodes": [
+    25,
+    75,
+    125,
+    175,
+    200
+  ],
+  "panel_size": 500,
+  "output": "/workspace/j-original8-control/bundle",
+  "asset_paths_are_examples": false,
+  "historical_reference": "/workspace/cs329h-runpod/artifacts/runpod-bootstrap/resolved_config.json",
+  "paid_actions_started": false,
+  "authorization_required_before_preflight_or_training": true
+}

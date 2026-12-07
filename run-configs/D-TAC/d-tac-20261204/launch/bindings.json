@@ -1,0 +1,22 @@
+{
+  "model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+  "train_file": "/workspace/humanlm-cache/research/d-tac-20261204/data/train.parquet",
+  "val_file": "/workspace/humanlm-cache/research/d-tac-20261204/data/validation500.parquet",
+  "validation_size": 500,
+  "ray_cpus": 32,
+  "object_store_bytes": 12884901888,
+  "checkpoint_frequency": 25,
+  "checkpoint_keep": 2,
+  "project_root": "/workspace/cs329h-tac",
+  "runtime_root": "/workspace/cs329h-tac/runtime",
+  "ray_ports": {
+    "head": 18379,
+    "node_manager": 18401,
+    "object_manager": 18402,
+    "dashboard": 18403,
+    "metrics": 18404,
+    "worker_min": 18500,
+    "worker_max": 18699
+  },
+  "tac_manifest": "/workspace/humanlm-cache/research/d-tac-20261204/data/manifest.json"
+}

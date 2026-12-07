@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "parameter_delta_probe": {
+    "status": "passed",
+    "checked_values": 748,
+    "changed_values": 201,
+    "max_abs_difference": 0.0001220703125,
+    "scope": "sampled parameter evidence, not a full tensor equality test"
+  },
+  "model": {
+    "kind": "training_export",
+    "run_id": "rq3-e2-q0-core200-v3",
+    "step": 200,
+    "source_science_sha256": "392491b8884f38675b9fd9d6c632bb8ebffe06650fd9697210eb544c7cc6bc4e",
+    "weights_manifest_sha256": "c4aea5ab2d044cce541751071bc8a104db022cf0e5e08696bb0ac2606ec09d71",
+    "path": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e2-q0-core200-v3/export_step_200"
+  },
+  "model_identity": "8ee14a4fbbed14557fd34b9aa244ef44544ba118a8a29d7b2e99e9d3ad566031",
+  "files": {
+    "added_tokens.json": {
+      "bytes": 707,
+      "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+    },
+    "chat_template.jinja": {
+      "bytes": 4168,
+      "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8"
+    },
+    "config.json": {
+      "bytes": 1538,
+      "sha256": "e737c8751cd662e8e3047ea128f733a559e224f44b3b0e5f46dbb6129a8d2036"
+    },
+    "generation_config.json": {
+      "bytes": 214,
+      "sha256": "d3e057bbca66b92f33a8bdc6a1301014e0e4ab69b3b3fd2e442d9fe0c69f3431"
+    },
+    "merges.txt": {
+      "bytes": 1671853,
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+    },
+    "model-00001-of-00004.safetensors": {
+      "bytes": 4597152000,
+      "sha256": "23422bd13a07634c64e88d719615d83f04941c5c3621e01d5011845e30f6a35a"
+    },
+    "model-00002-of-00004.safetensors": {
+      "bytes": 4969423616,
+      "sha256": "c9cfcb9cf743adbab2a3e2c901a138053890023052106c068f1b7868ce1f9977"
+    },
+    "model-00003-of-00004.safetensors": {
+      "bytes": 4907554240,
+      "sha256": "a50191d59826fa8992a9bbb5e697450f7be0c04a8d271beee79c5946f58a903a"
+    },
+    "model-00004-of-00004.safetensors": {
+      "bytes": 1907386944,
+      "sha256": "26b292ebd8b308656c7ab7f606787ea8fddbf42a4a71b77fa9dcc3c3d5e88deb"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 32914,
+      "sha256": "f93e61f96f204c0fe8d8b21add0e0443a8bdbb3230f9cc2db79951b3150c83bc"
+    },
+    "special_tokens_map.json": {
+      "bytes": 613,
+      "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+    },
+    "tokenizer.json": {
+      "bytes": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    "tokenizer_config.json": {
+      "bytes": 5404,
+      "sha256": "443bfa629eb16387a12edbf92a76f6a6f10b2af3b53d87ba1550adfcf45f7fa0"
+    },
+    "vocab.json": {
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "full_checkpoint_receipt_sha256": "4c4db2838c2f17f8085ac48b828a4bcda4a4a7aa13b810e2317244bc21ddca46"
+}

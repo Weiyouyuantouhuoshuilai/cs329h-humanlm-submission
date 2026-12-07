@@ -1,0 +1,21 @@
+{
+  "runtime_root": "/workspace/cs329h-j-pac7-v1/runtime",
+  "project_root": "/workspace/cs329h-j-pac7-v1",
+  "model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+  "train_file": "/workspace/humanlm-cache/research/weekend/data/j-original8-weekend-20261204-v1/train.parquet",
+  "val_file": "/workspace/humanlm-cache/research/weekend/data/j-original8-weekend-20261204-v1/validation500.parquet",
+  "validation_size": 500,
+  "ray_cpus": 32,
+  "object_store_bytes": 12884901888,
+  "ray_ports": {
+    "head": 19379,
+    "node_manager": 19401,
+    "object_manager": 19402,
+    "dashboard": 19403,
+    "metrics": 19404,
+    "worker_min": 19500,
+    "worker_max": 19699
+  },
+  "checkpoint_frequency": 25,
+  "checkpoint_keep": 1
+}

@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "parameter_delta_probe": {
+    "status": "passed",
+    "checked_values": 748,
+    "changed_values": 201,
+    "max_abs_difference": 0.000244140625,
+    "scope": "sampled parameter evidence, not a full tensor equality test"
+  },
+  "model": {
+    "kind": "training_export",
+    "run_id": "d-state-q-native-20261204-v1",
+    "step": 200,
+    "source_science_sha256": "28b429b3fc1420b95253d64d3c08da2657d9aea7b1a387f049539979af8d693d",
+    "weights_manifest_sha256": "3432c1c9294369eccffabfe74a72d9e624f6521b32676373de1c781accfb6adb",
+    "path": "/workspace/humanlm-cache/research/d-native-20261204/runs/d-state-q-native-20261204-v1/export_step_200"
+  },
+  "model_identity": "1dbf690047f25de74674db35d5573ad6974a015418cbce0360ee356085f46cb5",
+  "files": {
+    "added_tokens.json": {
+      "bytes": 707,
+      "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+    },
+    "chat_template.jinja": {
+      "bytes": 4168,
+      "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8"
+    },
+    "config.json": {
+      "bytes": 1538,
+      "sha256": "e737c8751cd662e8e3047ea128f733a559e224f44b3b0e5f46dbb6129a8d2036"
+    },
+    "generation_config.json": {
+      "bytes": 214,
+      "sha256": "d3e057bbca66b92f33a8bdc6a1301014e0e4ab69b3b3fd2e442d9fe0c69f3431"
+    },
+    "merges.txt": {
+      "bytes": 1671853,
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+    },
+    "model-00001-of-00004.safetensors": {
+      "bytes": 4969350008,
+      "sha256": "df703d068fd863205532a95beee63ca8caa1ac1e64dda75312258dd847d64ac9"
+    },
+    "model-00002-of-00004.safetensors": {
+      "bytes": 4932726448,
+      "sha256": "2677b0fa3bba0e5595cea4b2168586f1663752ce58aa0f7f2b3c1e6de84fe531"
+    },
+    "model-00003-of-00004.safetensors": {
+      "bytes": 4504901088,
+      "sha256": "70c3cb5b5adaf497d06a9143286d8dc19af846e85321f12a37ec13c116322eaa"
+    },
+    "model-00004-of-00004.safetensors": {
+      "bytes": 1974539264,
+      "sha256": "69b6ce2b38538eca79eaa106222e0e3aeace9cbf047d72d9c8b61b2c07490a8b"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 32914,
+      "sha256": "75ab44045b2be8a792edcf4cc0fdbeb1b28fafb18457698759e0cae4c79b3bf3"
+    },
+    "special_tokens_map.json": {
+      "bytes": 613,
+      "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+    },
+    "tokenizer.json": {
+      "bytes": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    "tokenizer_config.json": {
+      "bytes": 5404,
+      "sha256": "443bfa629eb16387a12edbf92a76f6a6f10b2af3b53d87ba1550adfcf45f7fa0"
+    },
+    "vocab.json": {
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "full_checkpoint_receipt_sha256": "e471e22e536fcf61e521571c0a56c79368dfc66e262e126b7555c1110bfd36fa"
+}

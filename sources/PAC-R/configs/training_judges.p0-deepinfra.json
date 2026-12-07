@@ -1,0 +1,43 @@
+{
+  "schema": 2,
+  "protocol_id": "humanlm-p0-gptoss120-medium-deepinfra-bf16-v1",
+  "status": "P0 provider switch explicitly approved20261202; first5stepsCrusoe_thenDeepInfra",
+  "scope": [
+    "P0"
+  ],
+  "rubrics": "pinned_official_unchanged",
+  "training": {
+    "model": "openai/gpt-oss-120b",
+    "canonical_model": "openai/gpt-oss-120b",
+    "transport": "openrouter",
+    "upstream_provider": "DeepInfra",
+    "provider_slug": "deepinfra",
+    "quantization": "bf16",
+    "reasoning_effort": "medium",
+    "require_reasoning_evidence": true,
+    "max_tokens": 16384,
+    "input_usd_per_million": 0.037,
+    "output_usd_per_million": 0.17,
+    "temperature": 0,
+    "allow_fallbacks": false,
+    "fee_buffer": 1.06,
+    "timeout_seconds": 300
+  },
+  "evaluation": {
+    "model": "openai/gpt-oss-120b",
+    "canonical_model": "openai/gpt-oss-120b",
+    "transport": "openrouter",
+    "upstream_provider": "DeepInfra",
+    "provider_slug": "deepinfra",
+    "quantization": "bf16",
+    "reasoning_effort": "medium",
+    "require_reasoning_evidence": true,
+    "max_tokens": 16384,
+    "input_usd_per_million": 0.037,
+    "output_usd_per_million": 0.17,
+    "temperature": 0,
+    "allow_fallbacks": false,
+    "fee_buffer": 1.06,
+    "timeout_seconds": 300
+  }
+}

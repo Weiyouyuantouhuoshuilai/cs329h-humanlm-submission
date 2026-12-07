@@ -1,0 +1,10 @@
+{
+  "project_root": "/workspace/cs329h-research",
+  "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+  "config_file": "/workspace/cs329h-research/research/configs/J-fix.json",
+  "bindings_file": "/workspace/cs329h-research/research/bindings/slot-a.example.json",
+  "model_receipt": "/workspace/humanlm-cache/models/Qwen3-8B.export_receipt.json",
+  "training_manifest": "/workspace/humanlm-cache/research/data/jfix/manifest.json",
+  "output": "/workspace/humanlm-cache/research/runs/research-j-fix/preflight.json",
+  "judge_probe_receipt": "/workspace/humanlm-cache/research/api-probe/probe_receipt.json"
+}

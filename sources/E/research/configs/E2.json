@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "run_id": "research-e2-weekend-v1",
+  "condition": "E2",
+  "science": {
+    "initial_model": {
+      "repository": "snap-stanford/humanlm-opinion",
+      "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+    },
+    "reference_model": {
+      "repository": "snap-stanford/humanlm-opinion",
+      "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+    },
+    "recipe_revision": "6a7dbd3f143fc0a9af599ed7a458fc503341f846",
+    "verl_revision": "32705dc135c9a4a06f359361b3d394610ad07e0c",
+    "active_tasks": [
+      "emotion",
+      "belief",
+      "communication"
+    ],
+    "conditioning": false,
+    "batch_size": 32,
+    "group_size": 4,
+    "global_mini_trajectories": 16,
+    "horizon": 25,
+    "learning_rate": 1e-06,
+    "warmup_steps": 0,
+    "scheduler": "constant",
+    "engine_max_tokens": null,
+    "penalty": null,
+    "identity_manifest_sha256": null,
+    "training_manifest_sha256": null,
+    "state_cache_sha256": null,
+    "seed": 0,
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "runtime_profile": "weekend-v8",
+    "identity_fix": false
+  },
+  "resources": {
+    "gpu_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "tensor_parallel": 1,
+    "sequence_parallel": 1,
+    "evaluation_backend": "modal",
+    "storage_root": "/workspace/humanlm-cache/research"
+  },
+  "execution": {
+    "execute": false,
+    "stop_step": 5
+  },
+  "status": "legacy_not_active",
+  "active_entry": "/home/ruich/workspace/repos/cs329h-research-rq3/research/experiments/rq3/core200.bundle"
+}

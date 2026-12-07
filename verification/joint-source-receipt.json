@@ -1,0 +1,231 @@
+{
+  "files": {
+    "run-configs/J-PAC/actual_prefix50_adaptive51_proof.json": {
+      "role": "run archive",
+      "sha256": "c95fa35eb1277d855d80fb7bd09fe0be47b5599615379c2b0f5546af216679ad",
+      "source": "incoming/JPAC7_20261205/evidence/provenance/actual_prefix50_adaptive51_proof.json"
+    },
+    "run-configs/J-PAC/assets.json": {
+      "role": "run archive",
+      "sha256": "6dcbbeb604879231515670867fa2d98cc81776d95009158f5c8c278fd23e66d5",
+      "source": "incoming/JPAC7_20261205/evidence/provenance/assets.json"
+    },
+    "run-configs/J-PAC/bindings.json": {
+      "role": "run archive",
+      "sha256": "743d8177be0e3e95e919ac1aa1c7741ddcfe18ac2f8d6e561722985560fa06df",
+      "source": "incoming/JPAC7_20261205/evidence/provenance/bindings.json"
+    },
+    "run-configs/J-PAC/checkpoint200_completion_proof.json": {
+      "role": "run archive",
+      "sha256": "fb4de9743c56283491bf634f1bf56d22275bdf4e05044b05e93a498e20ea05f8",
+      "source": "incoming/JPAC7_20261205/evidence/provenance/checkpoint200_completion_proof.json"
+    },
+    "run-configs/J-PAC/config.json": {
+      "role": "run archive",
+      "sha256": "1effd32d0d57076bb7ece500296191b2f368559c378dc8beb6ff9363b3162219",
+      "source": "incoming/JPAC7_20261205/evidence/provenance/config.json"
+    },
+    "run-configs/J-PAC/cost-resource-summary.json": {
+      "role": "run archive",
+      "sha256": "6b2eab96736b1dd9a75ff2d10446d2bb14ca37b2052206dd0c01e2f8514c18d7",
+      "source": "incoming/JPAC7_20261205/evidence/analysis/COST_RESOURCE_SUMMARY.json"
+    },
+    "run-configs/J-PAC/entry_import_path_patch.json": {
+      "role": "run archive",
+      "sha256": "dec6b828e2ded762d0774eef5325af8f8be53b83493b0438192a73326f30356e",
+      "source": "incoming/JPAC7_20261205/evidence/provenance/entry_import_path_patch.json"
+    },
+    "run-configs/J-PAC/evaluation-import-path-fix.json": {
+      "role": "run archive",
+      "sha256": "a7953388b5e625c17889e6c55ffed3ae5d6eec2e02b7f25f6538d3fd2528059c",
+      "source": "incoming/JPAC7_20261205/evidence/provenance/evaluation-import-path-fix.json"
+    },
+    "run-configs/J-PAC/evaluation-native-mode-initialization-fix.json": {
+      "role": "run archive",
+      "sha256": "8c5c7cd46161e90b9b42844ed8c4b7267b27bf062f82fdad81203398afdcd360",
+      "source": "incoming/JPAC7_20261205/evidence/provenance/evaluation-native-mode-initialization-fix.json"
+    },
+    "run-configs/J-PAC/local-preparation/resolved.j-pac7.json": {
+      "role": "run archive",
+      "sha256": "dfe92faad2dd7f9452080693f0d8c0d182f546b1229e2ef8bf03fca981681fb7",
+      "source": "incoming/JPAC7_20261205/evidence/source/entrypoints/resolved.j-pac7.json"
+    },
+    "run-configs/J-PAC/preflight.json": {
+      "role": "run archive",
+      "sha256": "2a42590f5049144c6fc7478b712c780b52bb7fcb13045213e670c7a6b3acfd0d",
+      "source": "incoming/JPAC7_20261205/evidence/provenance/preflight.json"
+    },
+    "run-configs/J-PAC/report-readiness.json": {
+      "role": "run archive",
+      "sha256": "5f2992d173ab8e4b835e63796456f9162da4848ebc521853e6263648dae1d469",
+      "source": "incoming/JPAC7_20261205/evidence/analysis/diagnostics/REPORT_READINESS_AUDIT.json"
+    },
+    "run-configs/J-PAC/resolved.json": {
+      "role": "run archive",
+      "sha256": "dfe92faad2dd7f9452080693f0d8c0d182f546b1229e2ef8bf03fca981681fb7",
+      "source": "incoming/JPAC7_20261205/evidence/provenance/resolved.json"
+    },
+    "run-configs/J-PAC/training_judges.json": {
+      "role": "run archive",
+      "sha256": "24ca5583615660a33fd95ea6e1fdd67a7f3ebb747157543a3975a509966ace1e",
+      "source": "incoming/JPAC7_20261205/evidence/provenance/training_judges.json"
+    },
+    "sources/J-PAC/archived-analysis/audit_actual_prefix50_adaptive51.py": {
+      "role": "run archive",
+      "sha256": "5414ab2b4a1db40097995ea05a81c894f874208d0214451de35923e62469c1fb",
+      "source": "incoming/JPAC7_20261205/evidence/source/control/audit_actual_prefix50_adaptive51.py"
+    },
+    "sources/J-PAC/archived-analysis/audit_report_readiness.py": {
+      "role": "run archive",
+      "sha256": "b3566c0880e7c35343b7068fb81b33c2b7305c079d5e42546e77da035d05ad94",
+      "source": "incoming/JPAC7_20261205/evidence/source/control/audit_report_readiness.py"
+    },
+    "sources/J-PAC/archived-analysis/checkpoint_diagnostics.py": {
+      "role": "run archive",
+      "sha256": "e9ffd9322174df23f1c5794ac096f5d5e08156d3247f353aaf2784878e75899b",
+      "source": "incoming/JPAC7_20261205/evidence/source/control/checkpoint_diagnostics.py"
+    },
+    "sources/J-PAC/archived-analysis/plot_report_diagnostics.py": {
+      "role": "run archive",
+      "sha256": "1803a1c3bd6bcfec700f386fc9c59b40667fc5e8ad50dfbabc75f37fe45bcb67",
+      "source": "incoming/JPAC7_20261205/evidence/source/control/plot_report_diagnostics.py"
+    },
+    "sources/J-PAC/archived-analysis/summarize_cost_resource.py": {
+      "role": "run archive",
+      "sha256": "f3bf45ae9befc12bb0e1a1cc2070c6ac088545c1d6f3cb31e789b4f001a6a3a6",
+      "source": "incoming/JPAC7_20261205/evidence/source/control/summarize_cost_resource.py"
+    },
+    "sources/J-PAC/archived-analysis/summarize_sampling_windows.py": {
+      "role": "run archive",
+      "sha256": "d084326c348c0c40e04869e59ce1c11f83553bdd1f07e51f17529e77406ffbcf",
+      "source": "incoming/JPAC7_20261205/evidence/source/control/summarize_sampling_windows.py"
+    },
+    "sources/J-PAC/infra/research_modal_backend.py": {
+      "role": "matched deployment receipt",
+      "sha256": "9707ef0d68d533d172852f636cd714484e366c4822652453b81151d42ca29e46",
+      "source": "sources/PAC-R/infra/research_modal_backend.py"
+    },
+    "sources/J-PAC/research/experiments/rq4/j_pac7/analyze_endpoints.py": {
+      "role": "run archive",
+      "sha256": "f06b445505f0cfc480f3e5f1f8f0818e84f6558727e80ef29cdbabd500a4dfa7",
+      "source": "incoming/JPAC7_20261205/evidence/source/entrypoints/analyze_endpoints.py"
+    },
+    "sources/J-PAC/research/experiments/rq4/j_pac7/entry.py": {
+      "intermediate_cli_patch_sha256": "7a75c67e4909709fff7ea97aa00b57c838e2c3efd583659d0c2cdfd435af8c8f",
+      "note": "Final handoff and worktree agree. The intermediate import-fix receipt records a distinct earlier revision.",
+      "role": "run archive",
+      "sha256": "4226570fd56dfb933fb3bcd2673da8dadf48ee44a0f9a24d297e701af1725cb0",
+      "source": "incoming/JPAC7_20261205/evidence/source/entrypoints/entry.py"
+    },
+    "sources/J-PAC/research/experiments/rq4/j_pac7/j-orig-control.json": {
+      "role": "run archive",
+      "sha256": "f4e041e1a5a515d07f8cbdac30dd72d03c8fb8f2cb496e356444685b3ff55843",
+      "source": "incoming/JPAC7_20261205/evidence/source/entrypoints/j-orig-control.json"
+    },
+    "sources/J-PAC/research/experiments/rq4/j_pac7/test_offline.py": {
+      "role": "run archive",
+      "sha256": "c10cacd5405d5763f803043c6eaeb778b9db715d191c3d3bff0bbffa803f6564",
+      "source": "incoming/JPAC7_20261205/evidence/source/entrypoints/test_offline.py"
+    },
+    "sources/J-PAC/research/experiments/rq4/j_pac7/watch_endpoints.py": {
+      "role": "run archive",
+      "sha256": "90d7497e3eca59a7d1352d1ed0bec341a73d6a3b8ec52fa528b173a4d707ce14",
+      "source": "incoming/JPAC7_20261205/evidence/source/entrypoints/watch_endpoints.py"
+    },
+    "sources/J-PAC/src/humanlm_project/rq4/j_pac7/__init__.py": {
+      "role": "run archive",
+      "sha256": "31141e0f27ee9fc5bb51857f621b63cea211e3b4b9848e757f30185cb245eb25",
+      "source": "incoming/JPAC7_20261205/evidence/source/pipeline/j_pac7/__init__.py"
+    },
+    "sources/J-PAC/src/humanlm_project/rq4/j_pac7/driver.py": {
+      "role": "run archive",
+      "sha256": "5a794cc5944eac082a4cdf7d80b8c91d2ab148a69412a36b4063b28fea1abc44",
+      "source": "incoming/JPAC7_20261205/evidence/source/pipeline/j_pac7/driver.py"
+    },
+    "sources/J-PAC/src/humanlm_project/rq4/j_pac7/evaluate.py": {
+      "role": "run archive",
+      "sha256": "c635eff55842dfbc672efb1d4e9031d0148ef4db604dd96e288840efc4ff73b0",
+      "source": "incoming/JPAC7_20261205/evidence/source/pipeline/j_pac7/evaluate.py"
+    },
+    "sources/J-PAC/src/humanlm_project/rq4/j_pac7/launch.py": {
+      "role": "run archive",
+      "sha256": "27ee514b6335912edd74bb9efdcdb7596bfecb87e8662451bd5103b562312211",
+      "source": "incoming/JPAC7_20261205/evidence/source/pipeline/j_pac7/launch.py"
+    },
+    "sources/J-PAC/src/humanlm_project/rq4/j_pac7/runtime.py": {
+      "role": "run archive",
+      "sha256": "d0ab56e17280d64c76800be77744eb20101efca9dbae46772480dd0298e3355e",
+      "source": "incoming/JPAC7_20261205/evidence/source/pipeline/j_pac7/runtime.py"
+    },
+    "sources/J-PAC/src/humanlm_project/rq4/j_pac7/sampling.py": {
+      "role": "run archive",
+      "sha256": "b2d26d334238964bf904035f085bf5994d087c0b22545c96dcd0fd8da7f022df",
+      "source": "incoming/JPAC7_20261205/evidence/source/pipeline/j_pac7/sampling.py"
+    },
+    "sources/J-TAC/infra/runpod/fsdp_dynamic_batch_dp_sync.py": {
+      "role": "existing synchronization helper for the behavior described in deployed-runtime.json",
+      "sha256": "23bf67da53b4035d460560112603e62208fd20a995c93aa2a439c89ddcf957ef",
+      "source": "sources/PAC-R/infra/runpod/fsdp_dynamic_batch_dp_sync.py"
+    },
+    "sources/J-TAC/research/experiments/rq4/jtac/entry.py": {
+      "role": "retained worktree source",
+      "sha256": "29aefa0ba501d8cff6c7ecc47fced540be5d21ba511f95f3d76279f120a0b7b9",
+      "source": "cs329h-research-rq4/research/experiments/rq4/jtac/entry.py"
+    },
+    "sources/J-TAC/research/experiments/rq4/jtac/jorig-baseline.json": {
+      "role": "retained worktree source",
+      "sha256": "67675bcf92eaa606da35ed643a8dd80869728cfe0292b93e954db263afd16f75",
+      "source": "cs329h-research-rq4/research/experiments/rq4/jtac/jorig-baseline.json"
+    },
+    "sources/J-TAC/research/experiments/rq4/jtac/test_offline.py": {
+      "role": "retained worktree source",
+      "sha256": "81fb382beb75e0420e03605665cb42775f11f9b2a08539ed04fd4cd2cdf69519",
+      "source": "cs329h-research-rq4/research/experiments/rq4/jtac/test_offline.py"
+    },
+    "sources/J-TAC/scripts/queue_jtac_after_tac_response.py": {
+      "role": "retained worktree source",
+      "sha256": "95f553db2dac1dff3c2aeee210a65f7dc3e68e9867f63ceec6789dca6fd85f64",
+      "source": "cs329h-research-rq4/scripts/queue_jtac_after_tac_response.py"
+    },
+    "sources/J-TAC/src/humanlm_project/research.py": {
+      "role": "retained worktree source",
+      "sha256": "a02b616b96215161938b2877fa203c02bc0b0ec095dc8f1726d2c20bde366010",
+      "source": "cs329h-research-rq4/src/humanlm_project/research.py"
+    },
+    "sources/J-TAC/src/humanlm_project/research_runtime.py": {
+      "role": "retained worktree source",
+      "sha256": "3490978ff8bab85693cd518cc87f903019e611cde5e82e4516d565869f299c35",
+      "source": "cs329h-research-rq4/src/humanlm_project/research_runtime.py"
+    },
+    "sources/J-TAC/src/humanlm_project/rq4/jtac/__init__.py": {
+      "role": "retained worktree source",
+      "sha256": "681ae8edd434193ecccb927f38675e5cb8bfe5d3ae98804c6bf830579bbc50c3",
+      "source": "cs329h-research-rq4/src/humanlm_project/rq4/jtac/__init__.py"
+    },
+    "sources/J-TAC/src/humanlm_project/rq4/jtac/config.py": {
+      "role": "retained worktree source",
+      "sha256": "3cdba6fb3dc5e7368ff034c682ecf75c339f412bb8b659b8396eee792b6314d5",
+      "source": "cs329h-research-rq4/src/humanlm_project/rq4/jtac/config.py"
+    },
+    "sources/J-TAC/src/humanlm_project/rq4/jtac/driver.py": {
+      "role": "retained worktree source",
+      "sha256": "abbd1264a56a5b0e3613a01a23119424f64e98a742fad3556a095e0e73bf6773",
+      "source": "cs329h-research-rq4/src/humanlm_project/rq4/jtac/driver.py"
+    },
+    "sources/J-TAC/src/humanlm_project/rq4/jtac/evaluation.py": {
+      "role": "retained worktree source",
+      "sha256": "c35803618f4b3e3a00d8989ff26341c3774baf3e6c9f4a0ae01a83803f8cddbd",
+      "source": "cs329h-research-rq4/src/humanlm_project/rq4/jtac/evaluation.py"
+    },
+    "sources/J-TAC/src/humanlm_project/rq4/jtac/launch.py": {
+      "role": "retained worktree source",
+      "sha256": "fad6e4425d51fba3e971b3547bfc400ee2b045b2228703d4979e3befc1030044",
+      "source": "cs329h-research-rq4/src/humanlm_project/rq4/jtac/launch.py"
+    },
+    "sources/J-TAC/src/humanlm_project/rq4/jtac/sampling.py": {
+      "role": "retained worktree source",
+      "sha256": "abddb7ba4f86f70315239925d7d6262c97b6037fdc8ce8e1889c7e1cbe3182b4",
+      "source": "cs329h-research-rq4/src/humanlm_project/rq4/jtac/sampling.py"
+    }
+  }
+}

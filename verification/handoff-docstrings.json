@@ -1,0 +1,101 @@
+{
+  "replay/reproduce.py": {
+    "definitions": [
+      "load",
+      "experiment_results",
+      "main"
+    ],
+    "documented_sha256": "26c70d51dbcab467a9190bd90a6382807e5a850249a7fe2064b3260e92fc5cff",
+    "executable_ast": "identical",
+    "source_sha256": "57b64269c1dae906505b469d32903792cf1c128db8a0b33941e4e22be41737bf"
+  },
+  "sources/D-TAC/src/humanlm_project/rq4/tac/controller.py": {
+    "definitions": [
+      "new_controller",
+      "observe"
+    ],
+    "documented_sha256": "17ddc64c9c4aaacfa87416d108365faf9039b174a2203f75996b1bc8447cd706",
+    "executable_ast": "identical",
+    "source_sha256": "d6425fa7b4abc12ef56052c4a19b30b5f612d4617b8b52469a2e58fa2529446b"
+  },
+  "sources/E/src/humanlm_project/rq3/cache.py": {
+    "definitions": [
+      "partial_cache",
+      "verify_partial",
+      "routes"
+    ],
+    "documented_sha256": "e5e7eae9b9bf36d0475dedd16fcb67e5c20317141a78712caec954f64f00702c",
+    "executable_ast": "identical",
+    "source_sha256": "3d059c094c50cd2e804be39d0b1e2d012fcd704312cc660fc4547ee5931307d7"
+  },
+  "sources/E/src/humanlm_project/rq3/core200.py": {
+    "definitions": [
+      "prepare"
+    ],
+    "documented_sha256": "f1b68837374e740741f72308e37e9c071f6afa35abd33d3fe0408f117b48931e",
+    "executable_ast": "identical",
+    "source_sha256": "9b0d46caf130f747d3325269113e71e4fb104a38102824df18d34f3812d92066"
+  },
+  "sources/J-PAC/src/humanlm_project/rq4/j_pac7/evaluate.py": {
+    "definitions": [
+      "reuse_base",
+      "endpoint"
+    ],
+    "documented_sha256": "a5953a097add840dc6e1e8f0933f4e26d48fa168c9e9010c7bb1252a753d2a0f",
+    "executable_ast": "identical",
+    "source_sha256": "c635eff55842dfbc672efb1d4e9031d0148ef4db604dd96e288840efc4ff73b0"
+  },
+  "sources/J-PAC/src/humanlm_project/rq4/j_pac7/launch.py": {
+    "definitions": [
+      "freeze_sampler",
+      "verify_resolved",
+      "prepare"
+    ],
+    "documented_sha256": "426c46aded6de05e23faad168f36100cf55b8e191f35dbd4bda9265e02968b5f",
+    "executable_ast": "identical",
+    "source_sha256": "27ee514b6335912edd74bb9efdcdb7596bfecb87e8662451bd5103b562312211"
+  },
+  "sources/J-PAC/src/humanlm_project/rq4/j_pac7/sampling.py": {
+    "definitions": [
+      "uniform_quota",
+      "Controller",
+      "Controller.allocate",
+      "Controller.update",
+      "SamplingState",
+      "SamplingState.next_batch",
+      "SamplingState.commit"
+    ],
+    "documented_sha256": "c05c867d5b9b5c91f23f528f43b26d7e68590d7d8894fc5c87483dffd6547fda",
+    "executable_ast": "identical",
+    "source_sha256": "b2d26d334238964bf904035f085bf5994d087c0b22545c96dcd0fd8da7f022df"
+  },
+  "sources/J-TAC/src/humanlm_project/rq4/jtac/evaluation.py": {
+    "definitions": [
+      "verify_panel",
+      "prepare_endpoint"
+    ],
+    "documented_sha256": "b77e20b5c997a2c731ee7556693f2116c6be2168d7a3f5e069bc15763f42e47f",
+    "executable_ast": "identical",
+    "source_sha256": "c35803618f4b3e3a00d8989ff26341c3774baf3e6c9f4a0ae01a83803f8cddbd"
+  },
+  "sources/J-TAC/src/humanlm_project/rq4/jtac/launch.py": {
+    "definitions": [
+      "build_runtime",
+      "verify_resolved",
+      "prepare"
+    ],
+    "documented_sha256": "bb35c634d5b2006ac4c5795902e7890fa2983d9fe8a84c85a87107f573d42df8",
+    "executable_ast": "identical",
+    "source_sha256": "fad6e4425d51fba3e971b3547bfc400ee2b045b2228703d4979e3befc1030044"
+  },
+  "sources/J-TAC/src/humanlm_project/rq4/jtac/sampling.py": {
+    "definitions": [
+      "JointSchedule",
+      "JointSchedule.begin",
+      "JointSchedule.commit"
+    ],
+    "documented_sha256": "1c4bc84a2ffafdcc5976afa59c6874a758552fdce2a3267cbfae6510392c44c3",
+    "executable_ast": "identical",
+    "source_sha256": "abddb7ba4f86f70315239925d7d6262c97b6037fdc8ce8e1889c7e1cbe3182b4"
+  }
+}

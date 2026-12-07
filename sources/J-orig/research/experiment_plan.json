@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "plan_id": "rq123-ossm-20261202",
+  "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+  "judge_protocol": "humanlm-research-gptoss120-medium-v1",
+  "training_and_evaluation_same_judge": true,
+  "official_rubrics_unchanged": true,
+  "comparison_to_official": "research adaptation with changed Judge, not strict numerical recipe reproduction",
+  "sequence": [
+    "four_candidate_diagnostics",
+    "A_cached_only_B_prompt_discussion_before_AB",
+    "P0_and_Jfix_early",
+    "CN_matched_50",
+    "Jfix_276_continuation",
+    "D_and_RQ3_evidence_dependent"
+  ],
+  "RQ1": {
+    "measurements": [
+      "R",
+      "S_six",
+      "D_six"
+    ],
+    "Jfix_formal_horizon": 276,
+    "public_QH_endpoints_reuse": true
+  },
+  "RQ2": {
+    "core": [
+      "A",
+      "B",
+      "C",
+      "N"
+    ],
+    "AB_workflow": "research/workflows/ab-ossm.json",
+    "full_workflow": "research/experiments/rq2/abcn.json",
+    "AB_waits_for_Jfix": false,
+    "A_and_H_state_cache_reuse_expected": true,
+    "current_workflow": "research/workflows/a-reuse-ossm.json",
+    "B_status": "prompt_approved_entry_ready_pending_paid_budget",
+    "A_status": "completed_full500_cached_medium_results",
+    "conditioning_prompt": {
+      "status": "approved_20261202",
+      "first_stage": "persona/context + task rubric -> six explicit states, independent prediction",
+      "second_stage": "persona/context + six explicit predicted states -> response",
+      "shared_scope": [
+        "B",
+        "C",
+        "D0",
+        "D-R",
+        "RQ3_corresponding_conditioned_response_conditions"
+      ],
+      "implementation_note": "Official eval_only and training bodies retained separately; same approved additive instructions for conditioned response paths.",
+      "protocol": {
+        "version": "humanlm-explicit-state-guidance-v1",
+        "instructions_sha256": "975ef0d9e0b57c775f80bc344cccec739346b963b13a5c3a494ac91f3e1b4e3e",
+        "placement": "append_to_original_system_prompt",
+        "serialization": "json.ensure_ascii_false.sort_keys_true",
+        "fields": [
+          "belief",
+          "communication",
+          "emotion",
+          "goal",
+          "stance",
+          "value"
+        ],
+        "approval_date": "2026-12-02"
+      }
+    },
+    "D_design_status": "from_C_final_step0_then_train_unresolved_predictor_and_steps",
+    "D_contract": "research/experiments/rq2/D.json"
+  },
+  "RQ3": {
+    "conditions": [
+      "U",
+      "E1",
+      "E2"
+    ],
+    "status": "interfaces_reserved_not_authorized"
+  },
+  "paid_execution_approved": false,
+  "current_scope": "B_entry_prepared_not_executed",
+  "development_worktrees": {
+    "rq3": "/home/ruich/workspace/repos/cs329h-research-rq3",
+    "rq4": "/home/ruich/workspace/repos/cs329h-research-rq4"
+  },
+  "P0_disposition": {
+    "assets_deleted": true,
+    "reason": "User closed P0; no clear length-penalty benefit; do not reopen as prerequisite",
+    "include_in_final_analysis": false
+  },
+  "current_execution": {
+    "no_length_penalty": true,
+    "documentation": "docs/JCN_EXECUTION_20261203_ZH.md",
+    "CN_optional_steps": 100,
+    "snapshots": "research/launches/JCN-20261203",
+    "CN_main_steps": 50,
+    "Jfix_target": 276
+  }
+}

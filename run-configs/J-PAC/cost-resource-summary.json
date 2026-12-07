@@ -1,0 +1,77 @@
+{
+  "completed_steps": 200,
+  "sum_logged_step_seconds": 14351.10979654573,
+  "sum_logged_step_hours": 3.9864193879293697,
+  "eight_GPU_training_step_hours": 31.891355103434957,
+  "mean_step_seconds": 71.75554898272866,
+  "median_step_seconds": 67.09540022100555,
+  "stage_start_includes_preparation": 1796507404.510816,
+  "first_completed_update_unix": 1796507765.171226,
+  "last_completed_update_unix": 1796522095.4900007,
+  "cost_ledger": {
+    "storage_transfer": {
+      "entries": 1,
+      "settled_recorded_USD": 0.0,
+      "open_reserved_USD": 15.0
+    },
+    "judge": {
+      "entries": 26489,
+      "settled_recorded_USD": 134.22325662799958,
+      "open_reserved_USD": 0.29023966
+    },
+    "modal_compute_upper": {
+      "entries": 5,
+      "settled_recorded_USD": 0.0,
+      "open_reserved_USD": 30.0
+    }
+  },
+  "GPU_sampled_over_driver_lifetime": {
+    "0": {
+      "samples": 2919,
+      "max_memory_MiB": 52065.0,
+      "mean_sampled_GPU_util_percent": 50.4566632408359
+    },
+    "1": {
+      "samples": 2919,
+      "max_memory_MiB": 52299.0,
+      "mean_sampled_GPU_util_percent": 49.78383007879411
+    },
+    "2": {
+      "samples": 2919,
+      "max_memory_MiB": 52299.0,
+      "mean_sampled_GPU_util_percent": 49.90613223706749
+    },
+    "3": {
+      "samples": 2919,
+      "max_memory_MiB": 52299.0,
+      "mean_sampled_GPU_util_percent": 50.12230215827338
+    },
+    "4": {
+      "samples": 2919,
+      "max_memory_MiB": 52299.0,
+      "mean_sampled_GPU_util_percent": 50.40698869475848
+    },
+    "5": {
+      "samples": 2919,
+      "max_memory_MiB": 52299.0,
+      "mean_sampled_GPU_util_percent": 50.08153477218225
+    },
+    "6": {
+      "samples": 2919,
+      "max_memory_MiB": 52299.0,
+      "mean_sampled_GPU_util_percent": 49.758136348064404
+    },
+    "7": {
+      "samples": 2919,
+      "max_memory_MiB": 52155.0,
+      "mean_sampled_GPU_util_percent": 49.234669407331275
+    }
+  },
+  "limits": [
+    "Pod rental excluded from API/Modal ledger; GPU hours above cover logged steps, not all setup/idle/evaluation",
+    "Recorded API/Modal ledger values are not a provider invoice",
+    "Open reservations are ceilings, not settled charges",
+    "Sampled GPU mean includes generation/Judge waiting/update/startup, not peak utilization"
+  ],
+  "new_model_or_Judge_calls": 0
+}

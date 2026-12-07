@@ -1,0 +1,113 @@
+{
+  "science": {
+    "initial_model": {
+      "repository": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "reference_model": {
+      "repository": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "recipe_revision": "6a7dbd3f143fc0a9af599ed7a458fc503341f846",
+    "verl_revision": "32705dc135c9a4a06f359361b3d394610ad07e0c",
+    "active_tasks": [
+      "stance",
+      "emotion",
+      "belief",
+      "value",
+      "goal",
+      "communication",
+      "response"
+    ],
+    "conditioning": false,
+    "batch_size": 32,
+    "group_size": 4,
+    "global_mini_trajectories": 16,
+    "horizon": 276,
+    "seed": 0,
+    "learning_rate": 1e-06,
+    "warmup_steps": 0,
+    "scheduler": "constant",
+    "runtime_profile": "weekend-v8",
+    "engine_max_tokens": null,
+    "identity_fix": false,
+    "penalty": null,
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "identity_manifest_sha256": "863fe18f32070bb9b8f3d009367303a3e4915047e8cf638814bc09a6700a8e5d",
+    "training_manifest_sha256": "0c4de0d7cd5b5ed427221fc8f8bec005d5f404da0163f47df362993fc8a45d0f",
+    "state_cache_sha256": null
+  },
+  "resources": {
+    "gpu_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "tensor_parallel": 1,
+    "sequence_parallel": 1,
+    "evaluation_backend": "modal",
+    "storage_root": "/workspace/humanlm-cache/research/weekend"
+  },
+  "tac": {
+    "upstream": "26c4150db34c29255c8ce7c554c983f97f233aae",
+    "sampling_seed": 32,
+    "warmup_rounds": 5,
+    "lr": 0.3,
+    "ucb_coef": 0.2,
+    "temperature": 0.85,
+    "method": "boltzmann",
+    "objective": "adv",
+    "initial_distribution": "frequency",
+    "transfer": {
+      "type": "grad_cosine",
+      "beta": 0.2,
+      "grad_param_subset": "last_n_layers:4",
+      "grad_projection_dim": 4096,
+      "grad_projection_seed": 3407,
+      "grad_projection_method": "rademacher_jl",
+      "grad_ema_decay": 0.8,
+      "grad_compare_frequency": 2,
+      "grad_scale_by_log_len": false,
+      "grad_normalize_before_ema": true,
+      "t_smooth_decay": 0.8,
+      "t_cross_method": "minmax",
+      "t_cross_std_floor": 0.01,
+      "r_normalizer": {
+        "type": "ema_zscore",
+        "ema_decay": 0.8,
+        "warmup_steps": 12
+      },
+      "t_normalizer": {
+        "type": "identity",
+        "ema_decay": 0.8,
+        "warmup_steps": 12
+      }
+    }
+  },
+  "bindings": {
+    "model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+    "train_file": "/workspace/humanlm-cache/research/weekend/data/j-original8-weekend-20261204-v1/train.parquet",
+    "val_file": "/workspace/humanlm-cache/research/weekend/data/j-original8-weekend-20261204-v1/validation500.parquet",
+    "validation_size": 500,
+    "ray_cpus": 32,
+    "object_store_bytes": 12884901888,
+    "checkpoint_frequency": 25,
+    "checkpoint_keep": 2
+  },
+  "assets": {
+    "Q_model_receipt": "/workspace/humanlm-cache/models/Qwen3-8B.export_receipt.json",
+    "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+    "base_evaluation": "/workspace/restored-j-orig/evaluations/Jorig0"
+  },
+  "evaluation_panel": {
+    "size": 500,
+    "sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+    "sample_order_sha256": "9348737d065fbe498e15d9bb82d817661336c627a95c02c54645b786286e14d6"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "project_root": "/workspace/cs329h-research",
+  "model": {
+    "repository": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+  },
+  "output": "/workspace/humanlm-cache/models/Qwen3-8B"
+}

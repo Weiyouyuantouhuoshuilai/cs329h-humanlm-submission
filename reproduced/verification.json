@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "manuscript_tables": 5,
+  "draft_numeric_checks": 154,
+  "archived_metric_checks": 2030,
+  "figures": [
+    "figure_rq1_joint_trajectories.png",
+    "figure_rq2_conditioning.png",
+    "figure_rq3_expert_comparison.png",
+    "figure_rq4_allocation.png"
+  ],
+  "bootstrap_replicates": 5000,
+  "seed": 329,
+  "elapsed_seconds": 150.59
+}

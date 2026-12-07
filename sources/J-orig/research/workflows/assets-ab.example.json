@@ -1,0 +1,36 @@
+{
+  "project_root": "/workspace/cs329h-research",
+  "runtime_root": "/workspace/cs329h-research/runtime",
+  "recipe": "/workspace/cs329h-research/external/humanlm/humanlm",
+  "storage_root": "/workspace/humanlm-cache/research/rq2-ab-ossm-v1-statev1",
+  "workflow_root": "/workspace/humanlm-cache/research/rq2-ab-ossm-v1-statev1/workflow",
+  "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+  "Q_model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+  "H_model_path": "/workspace/humanlm-cache/models/humanlm-opinion-175",
+  "Q_model_receipt": "/workspace/humanlm-cache/models/Qwen3-8B.export_receipt.json",
+  "H_model_receipt": "/workspace/humanlm-cache/models/humanlm-opinion-175.export_receipt.json",
+  "train_samples": "/workspace/humanlm-cache/research/inputs/train-half/samples.json",
+  "train_source_manifest": "/workspace/humanlm-cache/research/inputs/train-half/source_manifest.json",
+  "validation_samples": "/workspace/humanlm-cache/research/inputs/historical-validation500/samples.json",
+  "validation_source_manifest": "/workspace/humanlm-cache/research/inputs/historical-validation500/source_manifest.json",
+  "deadline_unix": null,
+  "reuse": {
+    "H_validation": {
+      "generations": [],
+      "scores": [],
+      "public_h_reuse": {
+        "source_directory": "/workspace/humanlm-cache/research/rq1-public-qh-20261130/v500/H",
+        "calibration_directory": "/workspace/humanlm-cache/research/open-judge-thinking-20261201/gptoss120_medium"
+      }
+    }
+  },
+  "binding_status": "example_paths_not_restored_assets; replace deadline after stage budget confirmation",
+  "completed_AB": {
+    "A": "/workspace/humanlm-cache/research/B500-statev1/A",
+    "B": "/workspace/humanlm-cache/research/B500-statev1/B"
+  },
+  "completed_AB_scores_sha256": {
+    "A": "bc07d3368fca6fa66be5bd39750bd86db8f3fd6eedc90e506f3ce3c258e70ca1",
+    "B": "c66063438400f62ea89af324e6a7547f6102b6314ea2a0dd62c8dd9df514b1c1"
+  }
+}

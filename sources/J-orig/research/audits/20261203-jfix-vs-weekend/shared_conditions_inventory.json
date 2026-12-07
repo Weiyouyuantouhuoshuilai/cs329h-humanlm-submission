@@ -1,0 +1,314 @@
+{
+  "scope": "static local config/code inventory; no claim of actual future runtime",
+  "conditions": {
+    "C_actual": {
+      "path": "/home/ruich/workspace/repos/cs329h-research/research/closed_jcn_20261203/control/C.json",
+      "sha256": "b0f3711f300da44cf64432bf93e5f99b63d124a46eb4c6248bf732e051e91ef0",
+      "run_id": "closed-c150-20261203-v2",
+      "tasks": [
+        "response"
+      ],
+      "conditioning": true,
+      "initial_model": {
+        "repository": "snap-stanford/humanlm-opinion",
+        "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+      },
+      "reference_model": {
+        "repository": "snap-stanford/humanlm-opinion",
+        "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+      },
+      "horizon": 150,
+      "stop": 150,
+      "gpus": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "penalty": null,
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "judge_hash": "78ec5e44688acaad8b79207bf81b975d01aa68274e209f6d409fecf26dc9e0b7"
+    },
+    "N_actual": {
+      "path": "/home/ruich/workspace/repos/cs329h-research/research/closed_jcn_20261203/control/N.json",
+      "sha256": "c96a4d303accb7a6bc5e60bf5e5a57ffe539a3ad2ca8293e619f1aa3ac45faa8",
+      "run_id": "closed-n50-20261203-v1",
+      "tasks": [
+        "response"
+      ],
+      "conditioning": false,
+      "initial_model": {
+        "repository": "snap-stanford/humanlm-opinion",
+        "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+      },
+      "reference_model": {
+        "repository": "snap-stanford/humanlm-opinion",
+        "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+      },
+      "horizon": 50,
+      "stop": 50,
+      "gpus": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "penalty": null,
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "judge_hash": "78ec5e44688acaad8b79207bf81b975d01aa68274e209f6d409fecf26dc9e0b7"
+    },
+    "C_template": {
+      "path": "/home/ruich/workspace/repos/cs329h-research/research/configs/C.json",
+      "sha256": "16b2a4e2cd9b1bb9d47c7c06b16a893a5d9e46a35b54aedc987ddf1beb43ea75",
+      "run_id": "research-c-ossm-v1-statev1",
+      "tasks": [
+        "response"
+      ],
+      "conditioning": true,
+      "initial_model": {
+        "repository": "snap-stanford/humanlm-opinion",
+        "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+      },
+      "reference_model": {
+        "repository": "snap-stanford/humanlm-opinion",
+        "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+      },
+      "horizon": 50,
+      "stop": 5,
+      "gpus": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "penalty": null,
+      "judge_protocol": "humanlm-research-gptoss120-medium-v1",
+      "judge_hash": "ad61fe250b3d9bf666fd0bab11bd9a5c847e528d07aa00bdea0b774579c1e8ae"
+    },
+    "N_template": {
+      "path": "/home/ruich/workspace/repos/cs329h-research/research/configs/N.json",
+      "sha256": "7d031f08bbcb9453dffd151a6691ddb1d9dee2334f98fd82428e7bbb8bc78239",
+      "run_id": "research-n-ossm-v1",
+      "tasks": [
+        "response"
+      ],
+      "conditioning": false,
+      "initial_model": {
+        "repository": "snap-stanford/humanlm-opinion",
+        "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+      },
+      "reference_model": {
+        "repository": "snap-stanford/humanlm-opinion",
+        "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+      },
+      "horizon": 50,
+      "stop": 5,
+      "gpus": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "penalty": null,
+      "judge_protocol": "humanlm-research-gptoss120-medium-v1",
+      "judge_hash": "ad61fe250b3d9bf666fd0bab11bd9a5c847e528d07aa00bdea0b774579c1e8ae"
+    },
+    "D_predictor": {
+      "path": "/home/ruich/workspace/repos/cs329h-research/research/experiments/rq2/d/predictor.json",
+      "sha256": "a5f069abc9ab0ada16a92a891d84683c061e56e07017447f0be64587979eefe6",
+      "run_id": "rq2-d-state-q276-v1",
+      "tasks": [
+        "stance",
+        "emotion",
+        "belief",
+        "value",
+        "goal",
+        "communication"
+      ],
+      "conditioning": false,
+      "initial_model": {
+        "repository": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "reference_model": {
+        "repository": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "horizon": 276,
+      "stop": 276,
+      "gpus": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "penalty": null,
+      "judge_protocol": "humanlm-research-gptoss120-cerebras-train-crusoe-eval-v2",
+      "judge_hash": "f832c5b92dc4b7c54a4fc7e9fa47d8636a73c9a55aebcbb2739eda8a6200c87d"
+    },
+    "D_response": {
+      "path": "/home/ruich/workspace/repos/cs329h-research/research/experiments/rq2/d/response.pending.json",
+      "sha256": "d20e4d7423d189a2208a3b92a2658fe15635d8c86b1632892e76e8a1e42d18e4",
+      "run_id": "rq2-d-response-v1",
+      "tasks": [
+        "response"
+      ],
+      "conditioning": true,
+      "initial_model": null,
+      "reference_model": null,
+      "horizon": null,
+      "stop": null,
+      "gpus": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "penalty": null,
+      "judge_protocol": "humanlm-research-gptoss120-cerebras-train-crusoe-eval-v2",
+      "judge_hash": "f832c5b92dc4b7c54a4fc7e9fa47d8636a73c9a55aebcbb2739eda8a6200c87d"
+    },
+    "E1": {
+      "path": "/home/ruich/workspace/repos/cs329h-research-rq3/research/experiments/rq3/configs/E1.json",
+      "sha256": "92205fce661eb3f0b91fcbef711a7326ea4d19e3914916b8f75225ee1262126c",
+      "run_id": "rq3-e1-ossm-v2",
+      "tasks": [
+        "stance",
+        "value",
+        "goal"
+      ],
+      "conditioning": false,
+      "initial_model": {
+        "repository": "snap-stanford/humanlm-opinion",
+        "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+      },
+      "reference_model": {
+        "repository": "snap-stanford/humanlm-opinion",
+        "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+      },
+      "horizon": 275,
+      "stop": 100,
+      "gpus": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "penalty": null,
+      "judge_protocol": "humanlm-research-gptoss120-medium-v1",
+      "judge_hash": "ad61fe250b3d9bf666fd0bab11bd9a5c847e528d07aa00bdea0b774579c1e8ae"
+    },
+    "E2": {
+      "path": "/home/ruich/workspace/repos/cs329h-research-rq3/research/experiments/rq3/configs/E2.json",
+      "sha256": "9663350182003d319065709b918c3e7f1e3a36b0edc98fb4a3888cc592186548",
+      "run_id": "rq3-e2-ossm-v2",
+      "tasks": [
+        "emotion",
+        "belief",
+        "communication"
+      ],
+      "conditioning": false,
+      "initial_model": {
+        "repository": "snap-stanford/humanlm-opinion",
+        "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+      },
+      "reference_model": {
+        "repository": "snap-stanford/humanlm-opinion",
+        "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+      },
+      "horizon": 275,
+      "stop": 100,
+      "gpus": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "penalty": null,
+      "judge_protocol": "humanlm-research-gptoss120-medium-v1",
+      "judge_hash": "ad61fe250b3d9bf666fd0bab11bd9a5c847e528d07aa00bdea0b774579c1e8ae"
+    },
+    "E-R-H": {
+      "path": "/home/ruich/workspace/repos/cs329h-research-rq3/research/experiments/rq3/configs/E-R-H.json",
+      "sha256": "48b9b93cded64b17bbde5b1550e269f2d3d3f37f8cef5271278183ebf3a27977",
+      "run_id": "rq3-er-h-ossm-v2",
+      "tasks": [
+        "response"
+      ],
+      "conditioning": true,
+      "initial_model": {
+        "repository": "snap-stanford/humanlm-opinion",
+        "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+      },
+      "reference_model": {
+        "repository": "snap-stanford/humanlm-opinion",
+        "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+      },
+      "horizon": 100,
+      "stop": 100,
+      "gpus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "penalty": null,
+      "judge_protocol": "humanlm-research-gptoss120-medium-v1",
+      "judge_hash": "ad61fe250b3d9bf666fd0bab11bd9a5c847e528d07aa00bdea0b774579c1e8ae"
+    },
+    "E-R-Q": {
+      "path": "/home/ruich/workspace/repos/cs329h-research-rq3/research/experiments/rq3/configs/E-R-Q.json",
+      "sha256": "fba30188c4b447d0aa949226f6d6cf139567b4e495171a3a73f7cc4d1986443e",
+      "run_id": "rq3-er-q-ossm-v2",
+      "tasks": [
+        "response"
+      ],
+      "conditioning": true,
+      "initial_model": {
+        "repository": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "reference_model": {
+        "repository": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "horizon": 100,
+      "stop": 100,
+      "gpus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "penalty": null,
+      "judge_protocol": "humanlm-research-gptoss120-medium-v1",
+      "judge_hash": "ad61fe250b3d9bf666fd0bab11bd9a5c847e528d07aa00bdea0b774579c1e8ae"
+    }
+  },
+  "shared_builders": {
+    "main": {
+      "engine_budget_patch_present": true,
+      "penalty_hook_installed": true,
+      "outer_retry_changed_to1": true,
+      "dp_sync_patch_in_shared_builder": false,
+      "adapter_sha256": "283c16c536f015534b497584d559566740159e2b452b762894918f79ebedac47"
+    },
+    "E": {
+      "engine_budget_patch_present": true,
+      "penalty_hook_installed": true,
+      "outer_retry_changed_to1": false,
+      "dp_sync_patch_in_shared_builder": false,
+      "adapter_sha256": "283c16c536f015534b497584d559566740159e2b452b762894918f79ebedac47"
+    }
+  },
+  "network_calls": 0,
+  "training_configs_modified": false
+}

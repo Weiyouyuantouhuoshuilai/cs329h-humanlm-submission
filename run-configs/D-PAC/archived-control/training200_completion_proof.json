@@ -1,0 +1,22 @@
+{
+  "step": 200,
+  "native_records": 200,
+  "continuous_1_to_200": true,
+  "all_grad_norms_finite": true,
+  "diag_records": 200,
+  "groups": 6400,
+  "unique_sample_task_pairs": 6400,
+  "rollout_count_values": [
+    4
+  ],
+  "native_marker": "200",
+  "model_shards": 8,
+  "optimizer_shards": 8,
+  "extra_state_shards": 8,
+  "data_pt": true,
+  "full200_bytes": 98308009496,
+  "step50_preserved": true,
+  "step200_source_protected": true,
+  "recovery_hash_receipt_exists": true,
+  "unix_time": 1796472964.2022433
+}

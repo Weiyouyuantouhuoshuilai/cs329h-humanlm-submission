@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "run_id": "j-original8-weekend-20261204-v1",
+  "condition": "J-fix",
+  "science": {
+    "initial_model": {
+      "repository": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "reference_model": {
+      "repository": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "recipe_revision": "6a7dbd3f143fc0a9af599ed7a458fc503341f846",
+    "verl_revision": "32705dc135c9a4a06f359361b3d394610ad07e0c",
+    "active_tasks": [
+      "stance",
+      "emotion",
+      "belief",
+      "value",
+      "goal",
+      "communication",
+      "response"
+    ],
+    "conditioning": false,
+    "batch_size": 32,
+    "group_size": 4,
+    "global_mini_trajectories": 16,
+    "horizon": 276,
+    "seed": 0,
+    "learning_rate": 1e-06,
+    "warmup_steps": 0,
+    "scheduler": "constant",
+    "runtime_profile": "weekend-v8",
+    "engine_max_tokens": null,
+    "identity_fix": false,
+    "penalty": null,
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "identity_manifest_sha256": "863fe18f32070bb9b8f3d009367303a3e4915047e8cf638814bc09a6700a8e5d",
+    "training_manifest_sha256": "0c4de0d7cd5b5ed427221fc8f8bec005d5f404da0163f47df362993fc8a45d0f",
+    "state_cache_sha256": null
+  },
+  "resources": {
+    "gpu_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "tensor_parallel": 1,
+    "sequence_parallel": 1,
+    "evaluation_backend": "modal",
+    "storage_root": "/workspace/humanlm-cache/research/weekend"
+  },
+  "execution": {
+    "execute": false,
+    "stop_step": 75
+  }
+}

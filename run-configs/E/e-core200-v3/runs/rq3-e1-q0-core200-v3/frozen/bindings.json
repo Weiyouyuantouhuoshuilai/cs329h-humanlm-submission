@@ -1,0 +1,19 @@
+{
+  "runtime_root": "/workspace/cs329h-rq3/runtime",
+  "project_root": "/workspace/cs329h-rq3",
+  "model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+  "train_file": "/workspace/humanlm-cache/research/e-core200-v3/data/e1/train.parquet",
+  "val_file": "/workspace/humanlm-cache/research/e-core200-v3/data/e1/validation500.parquet",
+  "validation_size": 500,
+  "ray_cpus": 32,
+  "object_store_bytes": 12884901888,
+  "ray_ports": {
+    "head": 16379,
+    "node_manager": 16401,
+    "object_manager": 16402,
+    "dashboard": 16403,
+    "metrics": 16404,
+    "worker_min": 16500,
+    "worker_max": 16699
+  }
+}

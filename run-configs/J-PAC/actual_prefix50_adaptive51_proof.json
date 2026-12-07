@@ -1,0 +1,26 @@
+{
+  "checked_unix": 1796511665.6845684,
+  "native_prefix50_ordered_sha256": "cf06a7d8c7ecb84c0946ad73d2f6865016184a990ff14fba044320f80d1b8fdd",
+  "matches_frozen_Jorig_ordered_prefix": true,
+  "groups": 1600,
+  "rollout_groups_observed_match_plans_all50": true,
+  "four_candidates_each_group": true,
+  "full50_required_files": 25,
+  "full50_all_nonempty": true,
+  "full50_bytes": 98292117619,
+  "adaptive51_allocation": {
+    "stance": 5,
+    "emotion": 4,
+    "belief": 4,
+    "value": 3,
+    "goal": 4,
+    "communication": 5,
+    "response": 7
+  },
+  "adaptive51_uniform": 12,
+  "adaptive51_thompson": 20,
+  "adaptive51_draws": 20,
+  "adaptive51_observed_matches_plan": true,
+  "new_model_or_Judge_calls": 0,
+  "actual_GPU_resume_test": false
+}

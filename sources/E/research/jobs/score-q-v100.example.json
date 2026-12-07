@@ -1,0 +1,6 @@
+{
+  "project_root": "/workspace/cs329h-research",
+  "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+  "recipe": "/workspace/cs329h-research/external/humanlm/humanlm",
+  "directory": "/workspace/humanlm-cache/research/evaluations/q-v100"
+}

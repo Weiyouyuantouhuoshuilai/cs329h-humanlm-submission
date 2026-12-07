@@ -1,0 +1,29 @@
+{
+  "status": "preparation_only_not_paid_authorization",
+  "scope": "Evolution Blog Figures1-3",
+  "published_comparison_steps": [
+    25,
+    75,
+    125,
+    175,
+    200,
+    225
+  ],
+  "figure3_steps": [
+    25,
+    125,
+    175
+  ],
+  "fixed_validation_size": 500,
+  "training_termination_interpretation": "Author states full Opinion run276steps and selection175;225 is only public figure comparison window. Candidate constant scheduler horizon276 is declared, not recovered author LR configuration.",
+  "candidate_scheduler_horizon": 276,
+  "scheduler": "constant_lr_no_warmup",
+  "author_total_horizon_confirmed": true,
+  "initialization_revision_author_confirmed": false,
+  "source": "https://humanlm.stanford.edu/pictures/evolution_graphs/1_opinion_response.png",
+  "paper_inherits_blog_window": false,
+  "gate_a_current_configuration_unchanged": true,
+  "author_full_training_steps": 276,
+  "author_lr_scheduler_confirmed": false,
+  "author_full_run_source": "https://github.com/zou-group/humanlm/issues/1#issuecomment-4306103521"
+}

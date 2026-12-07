@@ -1,0 +1,24 @@
+{
+  "project_root": "/workspace/cs329h-research",
+  "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+  "samples_file": "/workspace/humanlm-cache/research/raw-val100/samples.json",
+  "model": {
+    "repository": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "path": "/workspace/humanlm-cache/models/Qwen3-8B"
+  },
+  "split": "validation",
+  "recipe": "/workspace/cs329h-research/external/humanlm/humanlm",
+  "tasks": [
+    "response",
+    "stance",
+    "emotion",
+    "belief",
+    "value",
+    "goal",
+    "communication"
+  ],
+  "target": "q-v100",
+  "deadline_unix": null,
+  "output": "/workspace/humanlm-cache/research/evaluations/q-v100"
+}

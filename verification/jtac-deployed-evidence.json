@@ -1,0 +1,40 @@
+{
+  "archive_sha256": "61b84ff4843736dfcf44e20d23f9d7481f6ee6d5d911bd24d0510a4ac8e37ed8",
+  "files": {
+    "run-configs/J-TAC/deployed-runtime.json": {
+      "source": "Modal:cs329h-humanlm-training/research/final-panel-evidence-20261206/evidence-61b84ff48437.tar.gz::provenance/J-TAC-runtime.json",
+      "role": "deployed evidence",
+      "sha256": "965021dc170caa5455e74468f4dd767e5a7a6845fcc25410b5456cf43460a7a6"
+    },
+    "sources/J-TAC/archived-analysis/summarize_jtac_endpoints.py": {
+      "source": "Modal:cs329h-humanlm-training/research/final-panel-evidence-20261206/evidence-61b84ff48437.tar.gz::analysis/J-TAC/summarize_jtac_endpoints.py",
+      "role": "deployed evidence",
+      "sha256": "d600d785262e4fbd11ff21e093bdc1193c79be2e88eb1b406513333c1de6553f"
+    },
+    "run-configs/J-TAC/evaluation-manifests/step-025.json": {
+      "source": "Modal:cs329h-humanlm-training/research/final-panel-evidence-20261206/evidence-61b84ff48437.tar.gz::evaluations/J-TAC/025/manifest.json",
+      "role": "deployed evidence",
+      "sha256": "9ac1c27609bc8cb568850330fd6d31771fb43fe33a9157343687c20a426447ce"
+    },
+    "run-configs/J-TAC/evaluation-manifests/step-075.json": {
+      "source": "Modal:cs329h-humanlm-training/research/final-panel-evidence-20261206/evidence-61b84ff48437.tar.gz::evaluations/J-TAC/075/manifest.json",
+      "role": "deployed evidence",
+      "sha256": "8f68aa8151b82b3ba537ccc72ffbf1d0280b5894371db178e1daca359590d99d"
+    },
+    "run-configs/J-TAC/evaluation-manifests/step-125.json": {
+      "source": "Modal:cs329h-humanlm-training/research/final-panel-evidence-20261206/evidence-61b84ff48437.tar.gz::evaluations/J-TAC/125/manifest.json",
+      "role": "deployed evidence",
+      "sha256": "ab1515e51ae32d440a9d24f09c68a141a3279fdc18e4e43370ae776c748fa976"
+    },
+    "run-configs/J-TAC/evaluation-manifests/step-175.json": {
+      "source": "Modal:cs329h-humanlm-training/research/final-panel-evidence-20261206/evidence-61b84ff48437.tar.gz::evaluations/J-TAC/175/manifest.json",
+      "role": "deployed evidence",
+      "sha256": "c23164a70fcf5c5fe1f12157d58eab1bbd043872c5ebb7acadfc598c7e5fb12a"
+    },
+    "run-configs/J-TAC/evaluation-manifests/step-200.json": {
+      "source": "Modal:cs329h-humanlm-training/research/final-panel-evidence-20261206/evidence-61b84ff48437.tar.gz::evaluations/J-TAC/200/manifest.json",
+      "role": "deployed evidence",
+      "sha256": "292ceb2e5d4bee0caaa90e18f496e7c2dd04832aa6a8696aea287dcd85a94ddd"
+    }
+  }
+}

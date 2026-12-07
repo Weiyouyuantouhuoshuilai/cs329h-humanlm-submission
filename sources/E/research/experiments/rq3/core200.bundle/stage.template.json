@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "scope": "humanlm-research-stage",
+  "stage_id": "e_core200_NEW_STAGE",
+  "approved": false,
+  "total_cap_usd": null,
+  "started_unix": null,
+  "deadline_unix": null,
+  "max_api_requests": null,
+  "pod_lease_excluded_from_cap": true,
+  "storage_ceiling_usd": null,
+  "ledger_path": "/workspace/humanlm-cache/research/e-core200-v3/shared/e_core200_NEW_STAGE_total_budget.json",
+  "rate_state_path": "/workspace/humanlm-cache/research/e-core200-v3/shared/api_rate.json",
+  "modal_volume_name": "cs329h-humanlm-training",
+  "evaluation_workers": 32,
+  "evaluation_rpm": 600,
+  "allowed_runs": [
+    "rq3-e1-q0-core200-v3",
+    "rq3-e2-q0-core200-v3"
+  ],
+  "actions": {},
+  "training_stop_ceiling_by_run": {
+    "rq3-e1-q0-core200-v3": 200,
+    "rq3-e2-q0-core200-v3": 200
+  },
+  "export_steps_by_run": {
+    "rq3-e1-q0-core200-v3": [
+      25,
+      75,
+      125,
+      175,
+      200
+    ],
+    "rq3-e2-q0-core200-v3": [
+      25,
+      75,
+      125,
+      175,
+      200
+    ]
+  },
+  "note": "Template only; fill a new user-approved combined budget/deadline after new Pod binding."
+}

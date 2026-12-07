@@ -1,0 +1,11 @@
+{
+  "recipe": "/workspace/cs329h-rq3/external/humanlm/humanlm",
+  "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+  "train_samples": "/workspace/humanlm-cache/research/inputs/train-half/samples.json",
+  "train_source_manifest": "/workspace/humanlm-cache/research/inputs/train-half/source_manifest.json",
+  "validation_samples": "/workspace/humanlm-cache/research/weekend/inputs/validation500/samples.json",
+  "training_eligibility_file": "/workspace/humanlm-cache/research/rq3/panels/state-train.json",
+  "model_receipt": "/workspace/humanlm-cache/models/humanlm-opinion-175.export_receipt.json",
+  "judge_probe_receipt": "/workspace/humanlm-cache/research/rq3/api-probe/probe.json",
+  "identity_fix": false
+}

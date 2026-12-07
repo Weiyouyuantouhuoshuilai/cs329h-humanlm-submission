@@ -1,0 +1,44 @@
+{
+  "protocol_version": "baseline-v2-official-runtime-cap",
+  "model": {
+    "repository": "snap-stanford/humanlm-opinion",
+    "revision": "4065187f3747cd1730d8fdd6a0b065b687cf3d72"
+  },
+  "dataset": {
+    "repository": "snap-stanford/humanual-opinion",
+    "revision": "26afa1a5cfbc2d4318be56ffe0851c29e1b38b81"
+  },
+  "gpu": "L40S",
+  "generation": {
+    "temperature": 0.4,
+    "top_p": 1.0,
+    "top_k": 0,
+    "response_max_new_tokens": 1024,
+    "state_max_new_tokens": 1024,
+    "no_repeat_ngram_size": 4,
+    "seed": 329,
+    "max_prompt_tokens": 5120
+  },
+  "judge": {
+    "provider": "anthropic",
+    "model": "claude-haiku-4-5-20251001",
+    "temperature": 0,
+    "max_tokens": 4096,
+    "max_attempts": 2,
+    "timeout_seconds": 90,
+    "input_usd_per_million": 1.0,
+    "output_usd_per_million": 5.0
+  },
+  "budget": {
+    "authorization_usd": 25.0,
+    "safety_reserve_usd": 3.0,
+    "storage_reserve_usd": 2.0,
+    "max_gpu_attempts": 3,
+    "gpu_timeout_seconds": 2400,
+    "gpu_usd_per_second": 0.000542,
+    "cpu_cores": 2,
+    "cpu_usd_per_second": 1.31e-05,
+    "memory_gib": 32,
+    "memory_usd_per_gib_second": 2.22e-06
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "project_root": "/workspace/cs329h-research",
+  "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+  "recipe": "/workspace/cs329h-research/external/humanlm/humanlm",
+  "samples_file": "/workspace/humanlm-cache/research/raw-train/samples.json",
+  "validation_samples_file": "/workspace/humanlm-cache/research/raw-val100/samples.json",
+  "active_tasks": [
+    "communication"
+  ],
+  "conditioning": false,
+  "source_manifest": {
+    "repository": "snap-stanford/humanual-opinion",
+    "revision": "26afa1a5cfbc2d4318be56ffe0851c29e1b38b81",
+    "train_subset_percent": 50,
+    "subset_seed": 42
+  },
+  "output": "/workspace/humanlm-cache/research/data/p0-com60"
+}

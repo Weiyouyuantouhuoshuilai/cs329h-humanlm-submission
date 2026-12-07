@@ -1,0 +1,6 @@
+{
+  "Q_model_receipt": "/workspace/humanlm-cache/models/Qwen3-8B.export_receipt.json",
+  "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+  "validation_samples": "/workspace/humanlm-cache/research/weekend/inputs/validation500/samples.json",
+  "base_eval": "/workspace/humanlm-cache/research/weekend-original/evaluations/Jorig0"
+}

@@ -1,0 +1,17 @@
+{
+  "project_root": "/workspace/cs329h-rq3",
+  "storage_root": "/workspace/humanlm-cache/research/e-core200-v3",
+  "training_recipe": "/workspace/cs329h-rq3/runtime/recipe/humanlm",
+  "evaluation_recipe": "/workspace/cs329h-rq3/external/humanlm/humanlm",
+  "recipe": "/workspace/cs329h-rq3/runtime/recipe/humanlm",
+  "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+  "train_samples": "/workspace/restored-j-orig/train-source/samples.json",
+  "train_source_manifest": "/workspace/restored-j-orig/train-source/source_manifest.json",
+  "weekend_training_manifest": "/workspace/research-recovered/reference_original/data/training/opinion-50p/manifest.json",
+  "validation_samples": "/workspace/restored-j-orig/validation500/samples.json",
+  "model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+  "model_receipt": "/workspace/humanlm-cache/models/Qwen3-8B.export_receipt.json",
+  "base_eval_directory": "/workspace/restored-j-orig/evaluations/Jorig0",
+  "identity_fix": false,
+  "binding_status": "remote_example_paths_restore_and_bind_on_new_pod_no_local_data"
+}

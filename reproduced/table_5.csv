@@ -1,0 +1,6 @@
+Judge configuration,Primary scoring,Additional repeats,Confirmed API total
+Haiku 4.5,40.430285,,40.430285
+"Qwen3-32B, no thinking",1.89251676,0.18868896,2.08120572
+"gpt-oss-120b, low",1.69711995,0.16691295,1.8640329
+"Qwen3-32B, thinking",11.18880958,1.0851478,12.273957379999999
+"gpt-oss-120b, medium",2.51031845,0.2492252,2.7595436500000003

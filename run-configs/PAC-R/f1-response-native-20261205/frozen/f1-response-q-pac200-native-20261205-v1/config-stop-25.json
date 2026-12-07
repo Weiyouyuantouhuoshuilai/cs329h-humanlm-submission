@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "run_id": "f1-response-q-pac200-native-20261205-v1",
+  "condition": "D-response",
+  "science": {
+    "initial_model": {
+      "repository": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "reference_model": {
+      "repository": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "conditioning_prompt": {
+      "version": "humanlm-explicit-state-guidance-v1",
+      "instructions_sha256": "975ef0d9e0b57c775f80bc344cccec739346b963b13a5c3a494ac91f3e1b4e3e",
+      "placement": "append_to_original_system_prompt",
+      "serialization": "json.ensure_ascii_false.sort_keys_true",
+      "fields": [
+        "belief",
+        "communication",
+        "emotion",
+        "goal",
+        "stance",
+        "value"
+      ],
+      "approval_date": "2026-12-02"
+    },
+    "recipe_revision": "6a7dbd3f143fc0a9af599ed7a458fc503341f846",
+    "verl_revision": "32705dc135c9a4a06f359361b3d394610ad07e0c",
+    "active_tasks": [
+      "response"
+    ],
+    "conditioning": true,
+    "batch_size": 32,
+    "group_size": 4,
+    "global_mini_trajectories": 16,
+    "horizon": 276,
+    "seed": 0,
+    "learning_rate": 1e-06,
+    "warmup_steps": 0,
+    "scheduler": "constant",
+    "runtime_profile": "weekend-v8",
+    "engine_max_tokens": null,
+    "identity_fix": false,
+    "penalty": null,
+    "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+    "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+    "identity_manifest_sha256": "863fe18f32070bb9b8f3d009367303a3e4915047e8cf638814bc09a6700a8e5d",
+    "training_manifest_sha256": "7dccdb4bc1965320163a714a524939f269aa1acc66bab1b6624534a49b5de8e7",
+    "state_cache_sha256": "8fe453d07206b9af68955147ef9510f5206ead80c78a01a28480c91d272dc5dd"
+  },
+  "resources": {
+    "gpu_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "tensor_parallel": 1,
+    "sequence_parallel": 1,
+    "evaluation_backend": "modal",
+    "storage_root": "/workspace/humanlm-cache/research/f1-response-native-20261205"
+  },
+  "execution": {
+    "execute": false,
+    "stop_step": 25
+  },
+  "experiment_family": "rq2-D",
+  "response_selection": {
+    "initialization": "Q",
+    "choices": [
+      "C-50",
+      "C-100",
+      "Q"
+    ],
+    "optimizer_policy": "fresh"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "stage_id": "open-judge-thinking-20261201",
+  "approved": false,
+  "execution_status": "completed_with_provider_missingness",
+  "authorization": "User approved Qwen3-32B thinking and gpt-oss-120b medium, full fixed500 R/S/D and six dimensions reusing existing outputs/Haiku. USD25 ceiling from preceding two-model proposal; no235B/new policy generation/training.",
+  "cap_usd": 25,
+  "compute_storage_reserved_usd": 3,
+  "created_unix": 1796146435.5567684,
+  "deadline_unix": 1796162635.5567684,
+  "judges": [
+    "qwen32_thinking",
+    "gptoss120_medium"
+  ],
+  "judge_configurations": {
+    "qwen32_thinking": {
+      "model": "qwen/qwen3-32b",
+      "provider": "SiliconFlow",
+      "provider_slug": "siliconflow",
+      "quantization": "fp8",
+      "input": 0.14,
+      "output": 0.57,
+      "reasoning": {
+        "enabled": true
+      },
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "max_tokens": 16384,
+      "require_reasoning_evidence": true
+    },
+    "gptoss120_medium": {
+      "model": "openai/gpt-oss-120b",
+      "provider": "Crusoe",
+      "provider_slug": "crusoe",
+      "quantization": "bf16",
+      "input": 0.05,
+      "output": 0.25,
+      "reasoning": {
+        "effort": "medium"
+      },
+      "temperature": 0,
+      "max_tokens": 16384,
+      "require_reasoning_evidence": true
+    }
+  },
+  "manual_review": false,
+  "source_stage": "rq1-public-qh-20261130",
+  "panel_size": 500,
+  "policies": [
+    "Q",
+    "H"
+  ],
+  "metrics": [
+    "R",
+    "S_six",
+    "D_six"
+  ],
+  "repeat_samples": 50,
+  "new_policy_generation": false,
+  "training": false,
+  "local_raw_payloads": false,
+  "workers": 160,
+  "rpm": 240,
+  "max_api_attempts": 21000,
+  "prior_stage_confirmed_api_usd_for_reporting_only": 5.9980545,
+  "adoption_policy": "Affordable Judge with disclosed deviations; Haiku agreement diagnostic, not human ground truth or mandatory equivalence.",
+  "provider_migration": {
+    "from": {
+      "model": "qwen/qwen3-32b",
+      "provider": "DeepInfra",
+      "provider_slug": "deepinfra",
+      "quantization": "fp8",
+      "input": 0.08,
+      "output": 0.28,
+      "reasoning": {
+        "enabled": true
+      },
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0,
+      "max_tokens": 16384,
+      "require_reasoning_evidence": true
+    },
+    "to": {
+      "model": "qwen/qwen3-32b",
+      "provider": "SiliconFlow",
+      "provider_slug": "siliconflow",
+      "quantization": "fp8",
+      "input": 0.14,
+      "output": 0.57,
+      "reasoning": {
+        "enabled": true
+      },
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "max_tokens": 16384,
+      "require_reasoning_evidence": true
+    },
+    "reason": "Persistent upstream shared pool429 despite rate reduction; preserve prior spend, archive all old Qwen scores and rerun Qwen only on one fixed new backend"
+  },
+  "time_extension": {
+    "approved": true,
+    "old_deadline_unix": 1796157235.5567684,
+    "new_deadline_unix": 1796162635.5567684,
+    "authorization": "User explicitly approved extending total time to4.5h, still USD25 on2026-12-01"
+  },
+  "completed_unix": 1796155634.637738,
+  "completion_note": "gpt-oss all8000+800; Qwen7943+798, remaining57 S all5 HTTP429; no further model calls authorized on this completed stage"
+}

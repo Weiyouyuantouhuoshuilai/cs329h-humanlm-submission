@@ -1,0 +1,12 @@
+{
+  "project_root": "/workspace/cs329h-weekend",
+  "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+  "identity_fix": false,
+  "recipe": "/workspace/cs329h-weekend/runtime/recipe/humanlm",
+  "config_file": "/workspace/humanlm-cache/research/weekend/frozen/j-original8-weekend-20261204-v1/config-stop-200.json",
+  "bindings_file": "/workspace/humanlm-cache/research/weekend/frozen/j-original8-weekend-20261204-v1/bindings.json",
+  "model_receipt": "/workspace/humanlm-cache/models/Qwen3-8B.export_receipt.json",
+  "training_manifest": "/workspace/humanlm-cache/research/weekend/data/j-original8-weekend-20261204-v1/manifest.json",
+  "checks_during_training": true,
+  "output": "/workspace/humanlm-cache/research/weekend/runs/j-original8-weekend-20261204-v1/preflight.json"
+}

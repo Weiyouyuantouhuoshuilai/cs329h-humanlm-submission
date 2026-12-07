@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "scope": "B500-two-stage-state-v1",
+  "approved": true,
+  "conditioning_prompt": {
+    "version": "humanlm-explicit-state-guidance-v1",
+    "instructions_sha256": "975ef0d9e0b57c775f80bc344cccec739346b963b13a5c3a494ac91f3e1b4e3e",
+    "placement": "append_to_original_system_prompt",
+    "serialization": "json.ensure_ascii_false.sort_keys_true",
+    "fields": [
+      "belief",
+      "communication",
+      "emotion",
+      "goal",
+      "stance",
+      "value"
+    ],
+    "approval_date": "2026-12-02"
+  },
+  "judges_sha256": "ad61fe250b3d9bf666fd0bab11bd9a5c847e528d07aa00bdea0b774579c1e8ae",
+  "source": "/workspace/humanlm-cache/research/rq1-public-qh-20261130",
+  "output": "/workspace/humanlm-cache/research/B500-statev1",
+  "cap_usd": 20,
+  "deadline_unix": 1796261306.4813662,
+  "proposed_wall_time_hours": 3,
+  "max_api_attempts": 5000,
+  "fixed_compute_storage_reserved_usd": 10,
+  "budget_breakdown_usd": {
+    "single_Modal_A10080_with_CPU_RAM_max2h": 7.5,
+    "CPU_storage_transfer_reserved": 2.5,
+    "Judge_API_fee_retry_and_unknown_reserve": 10
+  },
+  "nominal_new_response_generations": 500,
+  "nominal_new_Judge_calls": 1000,
+  "first_stage_new_generations": 0,
+  "A_new_calls": 0,
+  "new_D_calls": 0,
+  "training_steps": 0,
+  "requires_RunPod": false,
+  "B_entry": "scripts/run_B_endpoint.py",
+  "D_design_status": "pending_user_confirmation",
+  "execution_source_sha256": {
+    "src/humanlm_project/research_b_endpoint.py": "2a436a43c0a99a394611075bef553d12d7a379b52403d37dcc0dd424aa4d52f3",
+    "src/humanlm_project/research_evaluation.py": "2cd94c3ed40d885705b5ea192420a167387541312c91760e49913b263c827f2d",
+    "src/humanlm_project/research_reuse.py": "9549ad123e1aa405926b1446c2f8cab417b904b13a9e8aa6957a17cff411233d",
+    "src/humanlm_project/conditioning_prompt.py": "790f96b908e9267e115b92f1b8f8edb3826006c127dc5d4bab35480ae6af254b",
+    "src/humanlm_project/research_scoring.py": "66bb55e9aaed0e649d38866ba8cdbd1fb5e6a18de3701d1c14b44c8f7fb8611e",
+    "src/humanlm_project/training_reward.py": "a51c874d898a14d38ded11aeda2034b428dfcae867f7a8ee4525d578397c87ca",
+    "src/humanlm_project/protocol.py": "0023fcd5b0c0ca33728577bbadd673f769b6cc490af8f108aca2b48dd3154167",
+    "src/humanlm_project/identity.py": "e6be3e2fad6add676b9f7b46b7bfe71755a89ddf1f98539eedfccbd8161e2da4",
+    "src/humanlm_project/official_judge.py": "9d532e28c9663e0083259c0e6af39c5074282d122ce1df3bcfc1390824412438",
+    "evaluation/continuation_worker.py": "5249c4862267db80d6f0a69901232c5bfd7a6272f82b45e72d18e8230488aea0",
+    "src/humanlm_project/research.py": "937230d66428d04582305d031408586f96408957fd4f0cb1300ef4babf7db297",
+    "src/humanlm_project/research_parallel_scoring.py": "246bda52c3a261aa443a16ff37c939e398ca63fbce985792c6b1dba271aeaa81"
+  },
+  "evaluation_workers": 8,
+  "authorized_start_unix": 1796250506.4813662,
+  "authorization_source": "User explicitly approved B US$20 / 3 hours after minimal cleanup and acceptance; no training, D or test"
+}

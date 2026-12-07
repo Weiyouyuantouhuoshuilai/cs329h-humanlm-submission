@@ -1,0 +1,404 @@
+{
+  "status": "archived_inputs_verified",
+  "archive": {
+    "volume": "cs329h-humanlm-training",
+    "path": "/research/final-panel-evidence-20261206/evidence-61b84ff48437.tar.gz",
+    "sha256": "61b84ff4843736dfcf44e20d23f9d7481f6ee6d5d911bd24d0510a4ac8e37ed8",
+    "bytes": 91351057,
+    "members": 511
+  },
+  "controls": {
+    "J-orig_verified_steps": [
+      0,
+      25,
+      75,
+      125,
+      175,
+      200
+    ],
+    "D-TAC_predictor_verified_steps": [
+      0,
+      25,
+      75,
+      125,
+      175,
+      200
+    ],
+    "panel_n": 500,
+    "panel_identity": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+    "cluster_partition_matches": true
+  },
+  "JTAC_step0": "Reused existing J-orig J0 scores.",
+  "new_scoring_components": 17,
+  "accepted_score_jobs_by_component": {
+    "J-TAC/025": 3993,
+    "J-TAC/075": 4000,
+    "J-TAC/125": 3996,
+    "J-TAC/175": 3998,
+    "J-TAC/200": 3999,
+    "D-TAC-responder/000R": 997,
+    "D-TAC-responder/000D": 3000,
+    "D-TAC-responder/025R": 997,
+    "D-TAC-responder/025D": 3000,
+    "D-TAC-responder/075R": 999,
+    "D-TAC-responder/075D": 3000,
+    "D-TAC-responder/125R": 997,
+    "D-TAC-responder/125D": 3000,
+    "D-TAC-responder/175R": 997,
+    "D-TAC-responder/175D": 3000,
+    "D-TAC-responder/200R": 996,
+    "D-TAC-responder/200D": 3000
+  },
+  "evaluation_protocols": {
+    "J-TAC/025": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": false,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 3500
+    },
+    "J-TAC/075": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": false,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 3500
+    },
+    "J-TAC/125": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": false,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 3500
+    },
+    "J-TAC/175": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": false,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 3500
+    },
+    "J-TAC/200": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": false,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 3500
+    },
+    "D-TAC-responder/000R": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": true,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 500
+    },
+    "D-TAC-responder/000D": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": false,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 3000
+    },
+    "D-TAC-responder/025R": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": true,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 500
+    },
+    "D-TAC-responder/025D": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": false,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 3000
+    },
+    "D-TAC-responder/075R": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": true,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 500
+    },
+    "D-TAC-responder/075D": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": false,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 3000
+    },
+    "D-TAC-responder/125R": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": true,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 500
+    },
+    "D-TAC-responder/125D": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": false,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 3000
+    },
+    "D-TAC-responder/175R": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": true,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 500
+    },
+    "D-TAC-responder/175D": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": false,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 3000
+    },
+    "D-TAC-responder/200R": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": true,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 500
+    },
+    "D-TAC-responder/200D": {
+      "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+      "judge_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+      "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+      "identity_protocol": "9b2191303412daee93072bf4168cd1c55c9943237e11ce01627ec64f9e10c208",
+      "response_prompt": "standalone_r",
+      "r_template_sha256": "9fa4e9ae8092cd38d37b2e74e86e730fe8dc942710ef94154fc2e6632b27af39",
+      "conditioning": false,
+      "decoding": {
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "top_k": -1,
+        "n": 1,
+        "max_new_tokens": 1024,
+        "seed": 0,
+        "no_repeat_ngram_size": 4
+      },
+      "sample_count": 500,
+      "request_count": 3000
+    }
+  },
+  "verified_comparison_keys": [
+    "JTAC0-Jorig0",
+    "JTAC25-Jorig25",
+    "JTAC75-Jorig75",
+    "JTAC125-Jorig125",
+    "JTAC175-Jorig175",
+    "JTAC200-Jorig200",
+    "TACR:200-DR:200",
+    "TACR200-own0"
+  ]
+}

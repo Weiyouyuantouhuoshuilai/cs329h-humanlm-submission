@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "experiment_id": "rq4-dpac-q-native-v11",
+  "status": "offline_implementation",
+  "run_namespace": "rq4-",
+  "remote_storage_namespace": "/workspace/humanlm-cache/research/rq4-dpac-v11",
+  "source_checkout": "dedicated_worktree",
+  "paid_execution_approved": false
+}

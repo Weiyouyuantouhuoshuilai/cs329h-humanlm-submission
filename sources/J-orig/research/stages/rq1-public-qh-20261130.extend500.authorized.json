@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "approved": true,
+  "scope": "same US$100 public Q/H stage; extend historical first100 to full fixed500",
+  "stage_id": "rq1-public-qh-20261130",
+  "parent_spec_sha256": "a16980fefcb41fa649841def3bd9d59e38c18f82c513ec3899168cb255635297",
+  "panel_size": 500,
+  "reuse_first100": true,
+  "gpu_concurrency": 2,
+  "judge_workers": 12,
+  "judge_rpm": 120,
+  "score_chunk_samples": 50,
+  "total_cap_usd": 100,
+  "deadline_unix": 1796149415.7418144,
+  "authorized_at_unix": 1796071636.730236,
+  "authorization_note": "User explicitly authorized full500, reuse existing100, sameUSD100 cumulative cap, parallel Q/H inference permitted; no retraining."
+}

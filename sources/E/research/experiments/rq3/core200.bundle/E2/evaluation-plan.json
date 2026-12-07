@@ -1,0 +1,46 @@
+{
+  "steps": [
+    0,
+    25,
+    75,
+    125,
+    175,
+    200
+  ],
+  "states": [
+    "stance",
+    "emotion",
+    "belief",
+    "value",
+    "goal",
+    "communication"
+  ],
+  "panel_size": 500,
+  "metrics": [
+    "R",
+    "S_six",
+    "D_six"
+  ],
+  "label_prefix": "E2_",
+  "trained_tasks": [
+    "emotion",
+    "belief",
+    "communication"
+  ],
+  "evaluation_tasks": [
+    "response",
+    "stance",
+    "emotion",
+    "belief",
+    "value",
+    "goal",
+    "communication"
+  ],
+  "response_mode": "official_eval_only_unconditioned_same_expert",
+  "initial_reuse_directory": "/workspace/restored-j-orig/evaluations/Jorig0",
+  "initialization": {
+    "repository": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+  },
+  "identity_fix": false
+}

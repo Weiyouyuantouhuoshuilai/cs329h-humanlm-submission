@@ -1,0 +1,16 @@
+{
+  "project_root": "/workspace/cs329h-research-d",
+  "storage_root": "/workspace/humanlm-cache/research-d",
+  "workflow_root": "/workspace/humanlm-cache/research-d/workflows/rq2-d-cache",
+  "recipe": "/workspace/cs329h-research-d/runtime/recipe/humanlm",
+  "identity_manifest": "/workspace/humanlm-cache/identity/manifest.json",
+  "Q_model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+  "Q_model_receipt": "/workspace/humanlm-cache/models/Qwen3-8B.receipt.json",
+  "predictor_train_samples": "/workspace/humanlm-cache/restored/train/samples.json",
+  "predictor_train_source_manifest": "/workspace/humanlm-cache/restored/train/source_manifest.json",
+  "response_train_samples": "/workspace/humanlm-cache/research-jcn/pools/rq2/samples.json",
+  "response_train_source_manifest": "/workspace/humanlm-cache/research-jcn/pools/rq2/source_manifest.json",
+  "validation_samples": "/workspace/humanlm-cache/restored/validation500/samples.json",
+  "deadline_unix": null,
+  "note": "Example paths only. Bind actual existing J-fix full training source and C/N pool receipts on Pod; no downloads or paid calls."
+}

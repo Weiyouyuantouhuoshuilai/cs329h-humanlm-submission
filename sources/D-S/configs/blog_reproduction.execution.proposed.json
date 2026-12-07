@@ -1,0 +1,37 @@
+{
+  "run_id": "blog-opinion-four-gpu-20261128",
+  "scientific_config_sha256": "e6245de87de39a020cc0d5bbc8e085f3d78278469c39521ccb1e411053897f2d",
+  "authorization_basis": "4GPU resource choice confirmed; USD225 budget proposal pending explicit user approval",
+  "cap_usd": 225,
+  "max_remote_invocations": 8,
+  "timeout_seconds": 28800,
+  "startup_timeout_seconds": 180,
+  "prior_metered_gpu_seconds": 0,
+  "prior_gpu_seconds_ceiling": 0,
+  "startup_failure_reserved_seconds": 0,
+  "gpu_total_seconds_cap": 34200,
+  "checkpoint_frequency": 10000,
+  "validation_frequency": 10000,
+  "validation_size": 500,
+  "native_gpu_forward_step": null,
+  "evaluation_steps": [
+    25,
+    75,
+    125,
+    175,
+    200,
+    225
+  ],
+  "checkpoint_steps": [
+    25,
+    75,
+    125,
+    175,
+    200,
+    225
+  ],
+  "estimated_step_seconds": 100,
+  "checkpoint_reserve_seconds": 220,
+  "validation_reserve_seconds": 1800,
+  "model_data_optimizer_horizon_changed": false
+}

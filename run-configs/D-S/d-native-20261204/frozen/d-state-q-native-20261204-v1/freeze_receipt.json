@@ -1,0 +1,21 @@
+{
+  "config_files": {
+    "25": "/workspace/humanlm-cache/research/d-native-20261204/frozen/d-state-q-native-20261204-v1/config-stop-25.json",
+    "75": "/workspace/humanlm-cache/research/d-native-20261204/frozen/d-state-q-native-20261204-v1/config-stop-75.json",
+    "125": "/workspace/humanlm-cache/research/d-native-20261204/frozen/d-state-q-native-20261204-v1/config-stop-125.json",
+    "175": "/workspace/humanlm-cache/research/d-native-20261204/frozen/d-state-q-native-20261204-v1/config-stop-175.json",
+    "200": "/workspace/humanlm-cache/research/d-native-20261204/frozen/d-state-q-native-20261204-v1/config-stop-200.json",
+    "225": "/workspace/humanlm-cache/research/d-native-20261204/frozen/d-state-q-native-20261204-v1/config-stop-225.json",
+    "250": "/workspace/humanlm-cache/research/d-native-20261204/frozen/d-state-q-native-20261204-v1/config-stop-250.json",
+    "276": "/workspace/humanlm-cache/research/d-native-20261204/frozen/d-state-q-native-20261204-v1/config-stop-276.json"
+  },
+  "bindings_file": "/workspace/humanlm-cache/research/d-native-20261204/frozen/d-state-q-native-20261204-v1/bindings.json",
+  "science_sha256": "28b429b3fc1420b95253d64d3c08da2657d9aea7b1a387f049539979af8d693d",
+  "training_manifest_sha256": "088c99014c2365a0caa8ca1199c20cde51d51dc98c651de1cf4061442e4b4f98",
+  "sample_order_sha256": "ed73c89e863ce4f338f9dd080e2a7d407b1d64076b591b3de801c83f48487770",
+  "exposure_sha256": "1358a73180bac0820318fea8cf8c30a6d2d20f45135a74ca196eb015666f237f",
+  "training_batches_per_epoch": 3542,
+  "formal_horizon": 276,
+  "optimizer_updates": 2208,
+  "actual_gpu_validation": "pending"
+}

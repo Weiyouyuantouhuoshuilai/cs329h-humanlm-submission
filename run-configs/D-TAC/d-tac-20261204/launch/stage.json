@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "scope": "humanlm-research-stage",
+  "stage_id": "d_tac_200",
+  "approved": true,
+  "total_cap_usd": 200,
+  "started_unix": 1796473337.741212,
+  "deadline_unix": 1796509337.741212,
+  "max_api_requests": 40000,
+  "pod_lease_excluded_from_cap": true,
+  "storage_ceiling_usd": 6,
+  "ledger_path": "/workspace/humanlm-cache/research/rq4-tac-v1/shared/d_tac_200_total_budget.json",
+  "rate_state_path": "/workspace/humanlm-cache/research/e-core200-v3/shared/training_api_rate.json",
+  "evaluation_rate_state_path": "/workspace/humanlm-cache/research/e-core200-v3/shared/all_evaluation_api_rate.json",
+  "modal_volume_name": "cs329h-humanlm-training",
+  "evaluation_workers": 64,
+  "evaluation_rpm": 600,
+  "actions": {
+    "preflight/rq4-tac-q-native-v1": "3560b5451d6c66636f84f9e6e1380f08c3f78d9ec73e2c8ad6ff928364a2f9ce",
+    "train/rq4-tac-q-native-v1": "3560b5451d6c66636f84f9e6e1380f08c3f78d9ec73e2c8ad6ff928364a2f9ce",
+    "export/rq4-tac-q-native-v1": "3560b5451d6c66636f84f9e6e1380f08c3f78d9ec73e2c8ad6ff928364a2f9ce",
+    "eval/TAC_25": "b3f6f36204cd05a61e22abb962f55ff4f46483431bb8014b66e141b871268e65",
+    "score/TAC_25": "b3f6f36204cd05a61e22abb962f55ff4f46483431bb8014b66e141b871268e65",
+    "eval/TAC_75": "730ffec4382296cf6447b1ad5e3114b14b83027234f9ba0384ff36dd24cd4fa8",
+    "score/TAC_75": "730ffec4382296cf6447b1ad5e3114b14b83027234f9ba0384ff36dd24cd4fa8",
+    "eval/TAC_125": "c228ff4b2811b581119d971378df1555291cbd70be135b8c68580e84bc0b3e22",
+    "score/TAC_125": "c228ff4b2811b581119d971378df1555291cbd70be135b8c68580e84bc0b3e22",
+    "eval/TAC_175": "873c9d879c99a1103d430569909d50e67aaeeff8f395503367c40c8dd67cd4fe",
+    "score/TAC_175": "873c9d879c99a1103d430569909d50e67aaeeff8f395503367c40c8dd67cd4fe",
+    "eval/TAC_200": "c5608ddd7f6e291356ffe4f497036c815de9482e39890b125254792aa0aaa34e",
+    "score/TAC_200": "c5608ddd7f6e291356ffe4f497036c815de9482e39890b125254792aa0aaa34e"
+  },
+  "allowed_runs": [
+    "rq4-tac-q-native-v1"
+  ],
+  "training_stop_ceiling_by_run": {
+    "rq4-tac-q-native-v1": 200
+  },
+  "export_steps_by_run": {
+    "rq4-tac-q-native-v1": [
+      25,
+      75,
+      125,
+      175,
+      200
+    ]
+  },
+  "evaluation_compute_ceiling_by_target": {
+    "TAC_25": 6.0,
+    "TAC_75": 6.0,
+    "TAC_125": 6.0,
+    "TAC_175": 6.0,
+    "TAC_200": 6.0
+  }
+}

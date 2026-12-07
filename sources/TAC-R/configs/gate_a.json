@@ -1,0 +1,32 @@
+{
+  "run_id": "gate-a-opinion-20261127",
+  "status": "candidate_not_gpu_validated",
+  "dataset_candidate": "opinion-50p",
+  "seed": 0,
+  "gpu_type": "A100-80GB",
+  "gpu_count": 8,
+  "initial_model": "Qwen/Qwen3-8B",
+  "initial_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "initial_model_local": "/cache/models/qwen3-8b",
+  "schedule_horizon_steps": 4133,
+  "execution_stop_step": 20,
+  "timeout_seconds": 1350,
+  "api_cap_usd": 8,
+  "max_remote_invocations": 2,
+  "methodology_pending": [
+    "Author exact model revision/subset/horizon unavailable; independent public-recipe pilot",
+    "GPT-5-mini OpenRouter snapshot and reasoning medium need paid access test",
+    "Prompt length and runtime dataset/sampler compatibility require verification"
+  ],
+  "budget_request": {
+    "total_cap_usd": 50,
+    "gpu_max_seconds": 3600,
+    "gpu_upper_usd": 19.9872,
+    "cpu_ram_build_storage_usd": 12,
+    "api_usd": 8,
+    "safety_usd": 10.0128
+  },
+  "authorization_file": "configs/gate_a.authorization.json",
+  "retention_policy": "Gate A only: keep latest2 complete resumable checkpoints; preserve final inference export. No formal-run retention implied.",
+  "startup_failure_reserved_gpu_seconds": 900
+}

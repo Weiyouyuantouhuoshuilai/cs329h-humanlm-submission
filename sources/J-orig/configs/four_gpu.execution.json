@@ -1,0 +1,22 @@
+{
+  "run_id": "four-gpu-opinion-20261128",
+  "scientific_config_sha256": "37e262e744032a44cc5f83c1e389e2648ea3e3c0798b9b83175812b48f192ada",
+  "authorization_basis": "Explicit user additional10USD4GPU performance test",
+  "cap_usd": 10,
+  "max_remote_invocations": 2,
+  "timeout_seconds": 1800,
+  "startup_timeout_seconds": 120,
+  "prior_metered_gpu_seconds": 0,
+  "prior_gpu_seconds_ceiling": 0,
+  "startup_failure_reserved_seconds": 0,
+  "gpu_total_seconds_cap": 1920,
+  "checkpoint_frequency": -1,
+  "validation_frequency": -1,
+  "validation_size": 3,
+  "native_gpu_forward_step": null,
+  "estimated_step_seconds": 120,
+  "checkpoint_reserve_seconds": 0,
+  "validation_reserve_seconds": 0,
+  "model_data_optimizer_horizon_changed": false,
+  "purpose": "Up to8 real steps, no evaluation/save/export; observe4GPU memory/utilization/warm throughput"
+}

@@ -1,0 +1,9 @@
+{
+  "repository_full_name": "Weiyouyuantouhuoshuilai/cs329h-humanlm-exploration",
+  "clone_url": "https://github.com/Weiyouyuantouhuoshuilai/cs329h-humanlm-exploration.git",
+  "default_branch": "main",
+  "required_visibility": "private",
+  "publication": "audited_committed_source_snapshot",
+  "source_only": true,
+  "new_pod_guide": "docs/GITHUB_NEW_POD_RESTORE_ZH.md"
+}

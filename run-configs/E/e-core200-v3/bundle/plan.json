@@ -1,0 +1,537 @@
+{
+  "version": "E-core200-v3",
+  "runs": [
+    {
+      "expert": "E1",
+      "config": {
+        "schema": 1,
+        "run_id": "rq3-e1-q0-core200-v3",
+        "condition": "E1",
+        "science": {
+          "initial_model": {
+            "repository": "Qwen/Qwen3-8B",
+            "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+          },
+          "reference_model": {
+            "repository": "Qwen/Qwen3-8B",
+            "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+          },
+          "recipe_revision": "6a7dbd3f143fc0a9af599ed7a458fc503341f846",
+          "verl_revision": "32705dc135c9a4a06f359361b3d394610ad07e0c",
+          "active_tasks": [
+            "stance",
+            "value",
+            "goal"
+          ],
+          "conditioning": false,
+          "batch_size": 32,
+          "group_size": 4,
+          "global_mini_trajectories": 16,
+          "horizon": 276,
+          "seed": 0,
+          "learning_rate": 1e-06,
+          "warmup_steps": 0,
+          "scheduler": "constant",
+          "runtime_profile": "weekend-v8",
+          "engine_max_tokens": null,
+          "identity_fix": false,
+          "penalty": null,
+          "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+          "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+          "identity_manifest_sha256": null,
+          "training_manifest_sha256": null,
+          "state_cache_sha256": null,
+          "kl_coefficient": 0.001,
+          "train_temperature": 0.8
+        },
+        "resources": {
+          "gpu_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "tensor_parallel": 1,
+          "sequence_parallel": 1,
+          "evaluation_backend": "modal",
+          "storage_root": "/workspace/humanlm-cache/research/e-core200-v3"
+        },
+        "execution": {
+          "execute": false,
+          "stop_step": 200
+        },
+        "experiment_family": "rq3",
+        "design_version": "3.0",
+        "checkpoints": {
+          "export_steps": [
+            25,
+            75,
+            125,
+            175,
+            200,
+            276
+          ],
+          "keep_latest_full": 2
+        }
+      },
+      "bindings": {
+        "runtime_root": "/workspace/cs329h-rq3/runtime",
+        "project_root": "/workspace/cs329h-rq3",
+        "model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+        "train_file": "/workspace/humanlm-cache/research/e-core200-v3/data/e1/train.parquet",
+        "val_file": "/workspace/humanlm-cache/research/e-core200-v3/data/e1/validation500.parquet",
+        "validation_size": 500,
+        "ray_cpus": 32,
+        "object_store_bytes": 12884901888,
+        "ray_ports": {
+          "head": 16379,
+          "node_manager": 16401,
+          "object_manager": 16402,
+          "dashboard": 16403,
+          "metrics": 16404,
+          "worker_min": 16500,
+          "worker_max": 16699
+        }
+      },
+      "training": {
+        "experiment_family": "rq3",
+        "run_id": "rq3-e1-q0-core200-v3",
+        "formal_horizon": 276,
+        "execution_stop": 200,
+        "resume_step": 0,
+        "nodes": [
+          {
+            "id": "train-200",
+            "command": "train",
+            "job": {
+              "project_root": "/workspace/cs329h-rq3",
+              "recipe": "/workspace/cs329h-rq3/runtime/recipe/humanlm",
+              "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+              "identity_fix": false,
+              "config_file": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e1-q0-core200-v3/frozen/config-stop-200.json",
+              "bindings_file": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e1-q0-core200-v3/frozen/bindings.json",
+              "asset_receipt": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e1-q0-core200-v3/preflight.json"
+            }
+          }
+        ],
+        "ordering": "sequential",
+        "paid_execution_approved": false,
+        "notes": [
+          "Run existing research_jobs with each job; paid actions need stage authorization.",
+          "Weights/data/results stay remote. Export selected weights before continuing."
+        ]
+      },
+      "control": "/workspace/humanlm-cache/research/e-core200-v3/control/e1",
+      "data": "/workspace/humanlm-cache/research/e-core200-v3/endpoints/e1",
+      "evaluation": {
+        "steps": [
+          0,
+          25,
+          75,
+          125,
+          175,
+          200
+        ],
+        "states": [
+          "stance",
+          "emotion",
+          "belief",
+          "value",
+          "goal",
+          "communication"
+        ],
+        "panel_size": 500,
+        "metrics": [
+          "R",
+          "S_six",
+          "D_six"
+        ],
+        "label_prefix": "E1_",
+        "trained_tasks": [
+          "stance",
+          "value",
+          "goal"
+        ],
+        "evaluation_tasks": [
+          "response",
+          "stance",
+          "emotion",
+          "belief",
+          "value",
+          "goal",
+          "communication"
+        ],
+        "response_mode": "official_eval_only_unconditioned_same_expert",
+        "initial_reuse_directory": "/workspace/restored-j-orig/evaluations/Jorig0",
+        "initialization": {
+          "repository": "Qwen/Qwen3-8B",
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+        },
+        "identity_fix": false
+      }
+    },
+    {
+      "expert": "E2",
+      "config": {
+        "schema": 1,
+        "run_id": "rq3-e2-q0-core200-v3",
+        "condition": "E2",
+        "science": {
+          "initial_model": {
+            "repository": "Qwen/Qwen3-8B",
+            "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+          },
+          "reference_model": {
+            "repository": "Qwen/Qwen3-8B",
+            "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+          },
+          "recipe_revision": "6a7dbd3f143fc0a9af599ed7a458fc503341f846",
+          "verl_revision": "32705dc135c9a4a06f359361b3d394610ad07e0c",
+          "active_tasks": [
+            "emotion",
+            "belief",
+            "communication"
+          ],
+          "conditioning": false,
+          "batch_size": 32,
+          "group_size": 4,
+          "global_mini_trajectories": 16,
+          "horizon": 276,
+          "seed": 0,
+          "learning_rate": 1e-06,
+          "warmup_steps": 0,
+          "scheduler": "constant",
+          "runtime_profile": "weekend-v8",
+          "engine_max_tokens": null,
+          "identity_fix": false,
+          "penalty": null,
+          "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+          "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+          "identity_manifest_sha256": null,
+          "training_manifest_sha256": null,
+          "state_cache_sha256": null,
+          "kl_coefficient": 0.001,
+          "train_temperature": 0.8
+        },
+        "resources": {
+          "gpu_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "tensor_parallel": 1,
+          "sequence_parallel": 1,
+          "evaluation_backend": "modal",
+          "storage_root": "/workspace/humanlm-cache/research/e-core200-v3"
+        },
+        "execution": {
+          "execute": false,
+          "stop_step": 200
+        },
+        "experiment_family": "rq3",
+        "design_version": "3.0",
+        "checkpoints": {
+          "export_steps": [
+            25,
+            75,
+            125,
+            175,
+            200,
+            276
+          ],
+          "keep_latest_full": 2
+        }
+      },
+      "bindings": {
+        "runtime_root": "/workspace/cs329h-rq3/runtime",
+        "project_root": "/workspace/cs329h-rq3",
+        "model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+        "train_file": "/workspace/humanlm-cache/research/e-core200-v3/data/e2/train.parquet",
+        "val_file": "/workspace/humanlm-cache/research/e-core200-v3/data/e2/validation500.parquet",
+        "validation_size": 500,
+        "ray_cpus": 32,
+        "object_store_bytes": 12884901888,
+        "ray_ports": {
+          "head": 16379,
+          "node_manager": 16401,
+          "object_manager": 16402,
+          "dashboard": 16403,
+          "metrics": 16404,
+          "worker_min": 16500,
+          "worker_max": 16699
+        }
+      },
+      "training": {
+        "experiment_family": "rq3",
+        "run_id": "rq3-e2-q0-core200-v3",
+        "formal_horizon": 276,
+        "execution_stop": 200,
+        "resume_step": 0,
+        "nodes": [
+          {
+            "id": "data",
+            "command": "prepare-training",
+            "job": {
+              "project_root": "/workspace/cs329h-rq3",
+              "recipe": "/workspace/cs329h-rq3/runtime/recipe/humanlm",
+              "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+              "identity_fix": false,
+              "samples_file": "/workspace/humanlm-cache/research/e-core200-v3/inputs/train-source/samples.json",
+              "source_manifest_file": "/workspace/humanlm-cache/research/e-core200-v3/inputs/train-source/source_manifest.json",
+              "validation_samples_file": "/workspace/humanlm-cache/research/e-core200-v3/inputs/validation500/samples.json",
+              "validation_size": 500,
+              "active_tasks": [
+                "emotion",
+                "belief",
+                "communication"
+              ],
+              "conditioning": false,
+              "output": "/workspace/humanlm-cache/research/e-core200-v3/data/e2",
+              "weekend_training_manifest": "/workspace/research-recovered/reference_original/data/training/opinion-50p/manifest.json"
+            }
+          },
+          {
+            "id": "freeze",
+            "command": "freeze-training",
+            "job": {
+              "project_root": "/workspace/cs329h-rq3",
+              "recipe": "/workspace/cs329h-rq3/runtime/recipe/humanlm",
+              "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+              "identity_fix": false,
+              "config": {
+                "schema": 1,
+                "run_id": "rq3-e2-q0-core200-v3",
+                "condition": "E2",
+                "science": {
+                  "initial_model": {
+                    "repository": "Qwen/Qwen3-8B",
+                    "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+                  },
+                  "reference_model": {
+                    "repository": "Qwen/Qwen3-8B",
+                    "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+                  },
+                  "recipe_revision": "6a7dbd3f143fc0a9af599ed7a458fc503341f846",
+                  "verl_revision": "32705dc135c9a4a06f359361b3d394610ad07e0c",
+                  "active_tasks": [
+                    "emotion",
+                    "belief",
+                    "communication"
+                  ],
+                  "conditioning": false,
+                  "batch_size": 32,
+                  "group_size": 4,
+                  "global_mini_trajectories": 16,
+                  "horizon": 276,
+                  "seed": 0,
+                  "learning_rate": 1e-06,
+                  "warmup_steps": 0,
+                  "scheduler": "constant",
+                  "runtime_profile": "weekend-v8",
+                  "engine_max_tokens": null,
+                  "identity_fix": false,
+                  "penalty": null,
+                  "judge_protocol": "humanlm-research-closed-weekend-20261203-v1",
+                  "judges_sha256": "b049815f2af7aac09eb077fdec911f3d124f79e77b96ab6e786afabffbeae3e4",
+                  "identity_manifest_sha256": null,
+                  "training_manifest_sha256": null,
+                  "state_cache_sha256": null,
+                  "kl_coefficient": 0.001,
+                  "train_temperature": 0.8
+                },
+                "resources": {
+                  "gpu_ids": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7
+                  ],
+                  "tensor_parallel": 1,
+                  "sequence_parallel": 1,
+                  "evaluation_backend": "modal",
+                  "storage_root": "/workspace/humanlm-cache/research/e-core200-v3"
+                },
+                "execution": {
+                  "execute": false,
+                  "stop_step": 200
+                },
+                "experiment_family": "rq3",
+                "design_version": "3.0",
+                "checkpoints": {
+                  "export_steps": [
+                    25,
+                    75,
+                    125,
+                    175,
+                    200,
+                    276
+                  ],
+                  "keep_latest_full": 2
+                }
+              },
+              "bindings": {
+                "runtime_root": "/workspace/cs329h-rq3/runtime",
+                "project_root": "/workspace/cs329h-rq3",
+                "model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+                "train_file": "/workspace/humanlm-cache/research/e-core200-v3/data/e2/train.parquet",
+                "val_file": "/workspace/humanlm-cache/research/e-core200-v3/data/e2/validation500.parquet",
+                "validation_size": 500,
+                "ray_cpus": 32,
+                "object_store_bytes": 12884901888,
+                "ray_ports": {
+                  "head": 16379,
+                  "node_manager": 16401,
+                  "object_manager": 16402,
+                  "dashboard": 16403,
+                  "metrics": 16404,
+                  "worker_min": 16500,
+                  "worker_max": 16699
+                }
+              },
+              "training_manifest": "/workspace/humanlm-cache/research/e-core200-v3/data/e2/manifest.json",
+              "checkpoints": [
+                5,
+                25,
+                75,
+                125,
+                175,
+                200,
+                276
+              ],
+              "output": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e2-q0-core200-v3/frozen"
+            }
+          },
+          {
+            "id": "preflight",
+            "command": "preflight",
+            "job": {
+              "project_root": "/workspace/cs329h-rq3",
+              "recipe": "/workspace/cs329h-rq3/runtime/recipe/humanlm",
+              "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+              "identity_fix": false,
+              "config_file": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e2-q0-core200-v3/frozen/config-stop-200.json",
+              "bindings_file": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e2-q0-core200-v3/frozen/bindings.json",
+              "training_manifest": "/workspace/humanlm-cache/research/e-core200-v3/data/e2/manifest.json",
+              "model_receipt": "/workspace/humanlm-cache/models/Qwen3-8B.export_receipt.json",
+              "checks_during_training": true,
+              "output": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e2-q0-core200-v3/preflight.json"
+            }
+          },
+          {
+            "id": "train-200",
+            "command": "train",
+            "job": {
+              "project_root": "/workspace/cs329h-rq3",
+              "recipe": "/workspace/cs329h-rq3/runtime/recipe/humanlm",
+              "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+              "identity_fix": false,
+              "config_file": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e2-q0-core200-v3/frozen/config-stop-200.json",
+              "bindings_file": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e2-q0-core200-v3/frozen/bindings.json",
+              "asset_receipt": "/workspace/humanlm-cache/research/e-core200-v3/runs/rq3-e2-q0-core200-v3/preflight.json"
+            }
+          }
+        ],
+        "ordering": "sequential",
+        "paid_execution_approved": false,
+        "notes": [
+          "Run existing research_jobs with each job; paid actions need stage authorization.",
+          "Weights/data/results stay remote. Export selected weights before continuing."
+        ]
+      },
+      "control": "/workspace/humanlm-cache/research/e-core200-v3/control/e2",
+      "data": "/workspace/humanlm-cache/research/e-core200-v3/endpoints/e2",
+      "evaluation": {
+        "steps": [
+          0,
+          25,
+          75,
+          125,
+          175,
+          200
+        ],
+        "states": [
+          "stance",
+          "emotion",
+          "belief",
+          "value",
+          "goal",
+          "communication"
+        ],
+        "panel_size": 500,
+        "metrics": [
+          "R",
+          "S_six",
+          "D_six"
+        ],
+        "label_prefix": "E2_",
+        "trained_tasks": [
+          "emotion",
+          "belief",
+          "communication"
+        ],
+        "evaluation_tasks": [
+          "response",
+          "stance",
+          "emotion",
+          "belief",
+          "value",
+          "goal",
+          "communication"
+        ],
+        "response_mode": "official_eval_only_unconditioned_same_expert",
+        "initial_reuse_directory": "/workspace/restored-j-orig/evaluations/Jorig0",
+        "initialization": {
+          "repository": "Qwen/Qwen3-8B",
+          "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+        },
+        "identity_fix": false
+      }
+    }
+  ],
+  "training_order": [
+    "E1",
+    "E2"
+  ],
+  "training_mode": "serial_same_8_gpus_independent_Q_initializations",
+  "formal_horizon": 276,
+  "execute_stop": 200,
+  "panel_sha256": "2597e3c7dabc4c1bda7a16023a278a3d627937f032e00786a1492c3ce8243111",
+  "assets": {
+    "project_root": "/workspace/cs329h-rq3",
+    "storage_root": "/workspace/humanlm-cache/research/e-core200-v3",
+    "training_recipe": "/workspace/cs329h-rq3/runtime/recipe/humanlm",
+    "evaluation_recipe": "/workspace/cs329h-rq3/external/humanlm/humanlm",
+    "recipe": "/workspace/cs329h-rq3/runtime/recipe/humanlm",
+    "identity_manifest": "/workspace/research-recovered/data/identity/manifest.json",
+    "train_samples": "/workspace/humanlm-cache/research/e-core200-v3/inputs/train-source/samples.json",
+    "train_source_manifest": "/workspace/humanlm-cache/research/e-core200-v3/inputs/train-source/source_manifest.json",
+    "weekend_training_manifest": "/workspace/research-recovered/reference_original/data/training/opinion-50p/manifest.json",
+    "validation_samples": "/workspace/humanlm-cache/research/e-core200-v3/inputs/validation500/samples.json",
+    "model_path": "/workspace/humanlm-cache/models/Qwen3-8B",
+    "model_receipt": "/workspace/humanlm-cache/models/Qwen3-8B.export_receipt.json",
+    "base_eval_directory": "/workspace/restored-j-orig/evaluations/Jorig0",
+    "identity_fix": false,
+    "binding_status": "remote_example_paths_restore_and_bind_on_new_pod_no_local_data"
+  },
+  "responder": {
+    "initial_model": {
+      "repository": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "status": "deferred_not_scheduled"
+  },
+  "paid_execution_approved": false
+}

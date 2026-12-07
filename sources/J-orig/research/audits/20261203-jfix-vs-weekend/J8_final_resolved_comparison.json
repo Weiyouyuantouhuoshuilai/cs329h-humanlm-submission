@@ -1,0 +1,209 @@
+{
+  "weekend": {
+    "source": "/home/ruich/workspace/repos/cs329h-runpod/artifacts/runpod-bootstrap/resolved_config.json",
+    "diff": [
+      {
+        "key": "actor_rollout_ref.model.path",
+        "reference": "/workspace/humanlm-cache/models/qwen3-8b",
+        "current": "/workspace/humanlm-cache/models/Qwen3-8B"
+      },
+      {
+        "key": "actor_rollout_ref.rollout.prometheus.served_model_name",
+        "reference": "/workspace/humanlm-cache/models/qwen3-8b",
+        "current": "/workspace/humanlm-cache/models/Qwen3-8B"
+      },
+      {
+        "key": "critic.model.tokenizer_path",
+        "reference": "/workspace/humanlm-cache/models/qwen3-8b",
+        "current": "/workspace/humanlm-cache/models/Qwen3-8B"
+      },
+      {
+        "key": "data.cache_dir",
+        "reference": "/workspace/humanlm-cache/verl_cache",
+        "current": "/workspace/humanlm-cache/research/weekend/verl_cache"
+      },
+      {
+        "key": "data.train_files",
+        "reference": "/workspace/humanlm-cache/data/opinion-50p/train.parquet",
+        "current": "/workspace/humanlm-cache/research/weekend/data/j-identity8-weekend-v1/train.parquet"
+      },
+      {
+        "key": "data.val_files",
+        "reference": "/workspace/humanlm-cache/data/opinion-50p/validation500.parquet",
+        "current": "/workspace/humanlm-cache/research/weekend/data/j-identity8-weekend-v1/validation500.parquet"
+      },
+      {
+        "key": "ray_kwargs.ray_init.address",
+        "reference": "<ABSENT>",
+        "current": "127.0.0.1:16379"
+      },
+      {
+        "key": "trainer.checkpoint_steps",
+        "reference": [
+          25,
+          75,
+          125,
+          175,
+          200,
+          225,
+          276
+        ],
+        "current": "<ABSENT>"
+      },
+      {
+        "key": "trainer.default_local_dir",
+        "reference": "/workspace/humanlm-cache/runs/opinion-joint-276-runpod-20261128",
+        "current": "/workspace/humanlm-cache/research/weekend/runs/j-identity8-weekend-v1"
+      },
+      {
+        "key": "trainer.evaluation_steps",
+        "reference": [],
+        "current": "<ABSENT>"
+      },
+      {
+        "key": "trainer.experiment_name",
+        "reference": "opinion-joint-276-runpod-20261128",
+        "current": "j-identity8-weekend-v1"
+      },
+      {
+        "key": "trainer.max_actor_ckpt_to_keep",
+        "reference": null,
+        "current": 2
+      },
+      {
+        "key": "trainer.resume_from_path",
+        "reference": "/workspace/humanlm-cache/runs/opinion-joint-276-runpod-20261128/global_step_2",
+        "current": ""
+      },
+      {
+        "key": "trainer.resume_mode",
+        "reference": "resume_path",
+        "current": "disable"
+      },
+      {
+        "key": "trainer.validation_data_dir",
+        "reference": "/workspace/humanlm-cache/runs/opinion-joint-276-runpod-20261128/validation",
+        "current": null
+      }
+    ]
+  },
+  "public_recipe": {
+    "source": "/home/ruich/workspace/repos/cs329h-runpod/artifacts/opinion-joint-eight-bootstrap/official_resolved_reference.json",
+    "diff": [
+      {
+        "key": "actor_rollout_ref.model.path",
+        "reference": "/cache/models/qwen3-8b",
+        "current": "/workspace/humanlm-cache/models/Qwen3-8B"
+      },
+      {
+        "key": "actor_rollout_ref.rollout.engine_kwargs.vllm.logits_processors",
+        "reference": "<ABSENT>",
+        "current": [
+          "humanlm_project.vllm_no_repeat:HumanLMNoRepeat"
+        ]
+      },
+      {
+        "key": "actor_rollout_ref.rollout.prometheus.served_model_name",
+        "reference": "/cache/models/qwen3-8b",
+        "current": "/workspace/humanlm-cache/models/Qwen3-8B"
+      },
+      {
+        "key": "critic.model.tokenizer_path",
+        "reference": "/cache/models/qwen3-8b",
+        "current": "/workspace/humanlm-cache/models/Qwen3-8B"
+      },
+      {
+        "key": "data.cache_dir",
+        "reference": "/cache/verl_cache",
+        "current": "/workspace/humanlm-cache/research/weekend/verl_cache"
+      },
+      {
+        "key": "data.train_files",
+        "reference": "/cache/data/reddit_processed_dataset_by_post_dedup/rl/sebvgcr/50p/train.parquet",
+        "current": "/workspace/humanlm-cache/research/weekend/data/j-identity8-weekend-v1/train.parquet"
+      },
+      {
+        "key": "data.val_files",
+        "reference": "/cache/data/reddit_processed_dataset_by_post_dedup/rl/sebvgcr/50p/val.parquet",
+        "current": "/workspace/humanlm-cache/research/weekend/data/j-identity8-weekend-v1/validation500.parquet"
+      },
+      {
+        "key": "data.val_size",
+        "reference": 1500,
+        "current": 500
+      },
+      {
+        "key": "ray_kwargs.ray_init.address",
+        "reference": "<ABSENT>",
+        "current": "127.0.0.1:16379"
+      },
+      {
+        "key": "reward_model.reward_kwargs.eval_push_to_hub",
+        "reference": "snap-stanford/humanlm_grpo_reddit-split_val",
+        "current": null
+      },
+      {
+        "key": "reward_model.reward_kwargs.val_metrics.response.state_reward_on_response.kwargs.config_path",
+        "reference": "<ABSENT>",
+        "current": "./recipe/humanlm/state_config/sebvgc.json"
+      },
+      {
+        "key": "reward_model.reward_kwargs.val_metrics.response.state_reward_on_response.kwargs.model",
+        "reference": "<ABSENT>",
+        "current": "anthropic/claude-haiku-4-5"
+      },
+      {
+        "key": "reward_model.reward_kwargs.val_metrics.response.state_reward_on_response.kwargs.temperature",
+        "reference": "<ABSENT>",
+        "current": 0
+      },
+      {
+        "key": "reward_model.reward_kwargs.val_metrics.response.state_reward_on_response.weight",
+        "reference": "<ABSENT>",
+        "current": 0.0
+      },
+      {
+        "key": "trainer.default_local_dir",
+        "reference": "/cache/runs/official-reference",
+        "current": "/workspace/humanlm-cache/research/weekend/runs/j-identity8-weekend-v1"
+      },
+      {
+        "key": "trainer.experiment_name",
+        "reference": "humanlm_grpo_reddit",
+        "current": "j-identity8-weekend-v1"
+      },
+      {
+        "key": "trainer.log_val_generations",
+        "reference": 20,
+        "current": 0
+      },
+      {
+        "key": "trainer.max_actor_ckpt_to_keep",
+        "reference": null,
+        "current": 2
+      },
+      {
+        "key": "trainer.project_name",
+        "reference": "humanlm",
+        "current": "cs329h-humanlm"
+      },
+      {
+        "key": "trainer.resume_mode",
+        "reference": "auto",
+        "current": "disable"
+      },
+      {
+        "key": "trainer.test_freq",
+        "reference": 25,
+        "current": -1
+      },
+      {
+        "key": "trainer.total_training_steps",
+        "reference": null,
+        "current": 276
+      }
+    ]
+  },
+  "verified_on_cpu": true,
+  "new_paid_calls": 0
+}
